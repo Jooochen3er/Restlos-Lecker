@@ -1,0 +1,150 @@
+{
+  "id": "nov_w4",
+  "month": "November",
+  "monthNum": 11,
+  "week": 4,
+  "title": "Spitzkohl, Möhren & Hähnchen",
+  "intro": "Ein großer Spitzkohl ist günstig, hält eine Woche und kann alles: Wok, Rahmgemüse, Röllchen, Schmorgemüse und Pfannkuchen. Das frische Hähnchen gibt es gleich am ersten Tag.",
+  "shopping": [
+    { "id": "spitzkohl", "name": "Spitzkohl", "qty": "1 Stück (ca. 1 kg)", "amount": 1, "unit": "Stück", "price": 1.79, "section": "Obst & Gemüse" },
+    { "id": "moehren", "name": "Möhren", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 1.29, "section": "Obst & Gemüse" },
+    { "id": "kartoffeln", "name": "Kartoffeln, mehligkochend", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 1.49, "section": "Obst & Gemüse" },
+    { "id": "zitrone", "name": "Bio-Zitrone", "qty": "1 Stück", "amount": 1, "unit": "Stück", "price": 0.69, "section": "Obst & Gemüse" },
+    { "id": "schupfnudeln", "name": "Schupfnudeln", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.49, "section": "Kühlregal" },
+    { "id": "schmand", "name": "Schmand", "qty": "200 g", "amount": 200, "unit": "g", "price": 0.89, "section": "Kühlregal" },
+    { "id": "halloumi", "name": "Halloumi", "qty": "250 g", "amount": 250, "unit": "g", "price": 2.79, "section": "Kühlregal" },
+    { "id": "haehnchen", "name": "Hähnchenbrustfilet", "qty": "400 g", "amount": 400, "unit": "g", "price": 4.99, "section": "Fleisch & Fisch" }
+  ],
+  "pantry": [
+    { "id": "reis", "name": "Basmatireis", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.29, "section": "Trockenware & Konserven" },
+    { "id": "linsen", "name": "Rote Linsen", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.79, "section": "Trockenware & Konserven" },
+    { "id": "sesam", "name": "Sesam", "qty": "100 g", "amount": 100, "unit": "g", "price": 0.99, "section": "Trockenware & Konserven" }
+  ],
+  "meals": [
+    {
+      "id": "nov_w4_1", "day": 1, "label": "Alltag", "type": "fleisch", "time": 30,
+      "title": "Teriyaki-Hähnchen mit Spitzkohl-Möhren-Wok & Duftreis",
+      "ingredients": [
+        { "text": "250 g Basmatireis", "use": "reis", "amount": 250 },
+        { "text": "400 g Hähnchenbrust", "use": "haehnchen", "amount": 400 },
+        { "text": "300 g Spitzkohl", "use": "spitzkohl", "amount": 0.3 },
+        { "text": "200 g Möhren", "use": "moehren", "amount": 200 },
+        { "text": "1 Knoblauchzehe" },
+        { "text": "3 EL Sojasauce", "notForBaby": true },
+        { "text": "1 EL Honig", "notForBaby": true },
+        { "text": "2 EL Rapsöl" }
+      ],
+      "steps": [
+        "Reis waschen, mit 500 ml Wasser aufkochen und zugedeckt bei kleinster Hitze 12 Min. quellen lassen.",
+        "Hähnchen in dünne Streifen schneiden. Spitzkohl vierteln, den Strunk keilförmig herausschneiden und den Kohl in feine Streifen schneiden. Möhren in feine Stifte schneiden, Knoblauch hacken.",
+        "Öl im Wok oder einer großen Pfanne sehr heiß werden lassen. Hähnchen 4–5 Min. braten, bis es rundum gebräunt und durchgegart ist. Knoblauch kurz mitbraten.",
+        "Möhren und Kohl zugeben und 3–4 Min. braten, bis der Kohl zusammenfällt, aber noch Biss hat.",
+        "Sojasauce, Honig und 2 EL Wasser verrühren, angießen und 1 Min. einkochen, bis alles glänzt. Mit dem Reis servieren."
+      ],
+      "babyAfterStep": 4,
+      "baby": "Hähnchenstreifen, Möhren und weiche Kohlstreifen mit Reis abnehmen, bevor Sojasauce und Honig kommen. Hähnchen quer zur Faser fein schneiden.",
+      "kniff": "Teriyaki heißt „glänzend braten“: Sojasauce und etwas Süße werden in der heißen Pfanne eingekocht, bis sie wie Lack am Fleisch haftet. Spitzkohl nur kurz und bei großer Hitze braten – so bleibt er knackig und wird nicht wässrig."
+    },
+    {
+      "id": "nov_w4_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 25,
+      "title": "Gebratene Schupfnudeln mit Paprika-Rahm-Spitzkohl",
+      "ingredients": [
+        { "text": "500 g Schupfnudeln", "use": "schupfnudeln", "amount": 500 },
+        { "text": "200 g Spitzkohl", "use": "spitzkohl", "amount": 0.2 },
+        { "text": "250 g Möhren", "use": "moehren", "amount": 250 },
+        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
+        { "text": "¼ Bio-Zitrone", "use": "zitrone", "amount": 0.25 },
+        { "text": "1 Zwiebel" },
+        { "text": "2 TL Paprikapulver" },
+        { "text": "2 EL Butter" },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Zwiebel in Streifen schneiden, Möhren schälen und grob raspeln, Spitzkohl in 1 cm breite Streifen schneiden.",
+        "1 EL Butter in einer großen Pfanne schmelzen. Schupfnudeln darin 5–6 Min. goldbraun braten und herausnehmen.",
+        "Restliche Butter in die Pfanne geben. Zwiebel 2 Min. dünsten, Paprika kurz mitrösten, dann Möhren und Kohl 4 Min. weich dünsten.",
+        "Schmand und 3 EL Wasser unterrühren und die Schupfnudeln wieder untermischen.",
+        "Mit Salz, Pfeffer und etwas Zitronenabrieb abschmecken."
+      ],
+      "babyAfterStep": 4,
+      "baby": "Schupfnudeln halbieren und mit dem ungesalzenen Rahmgemüse geben. Edelsüßes Paprikapulver ist mild und für Babys in Ordnung.",
+      "kniff": "Paprikapulver kurz im Fett rösten: Das bringt Farbe und Aroma. Höchstens 30 Sekunden, sonst wird es bitter. Die Schupfnudeln getrennt braten und erst zum Schluss zurückgeben, so bleiben sie außen knusprig."
+    },
+    {
+      "id": "nov_w4_3", "day": 3, "label": "Alltag", "type": "veggie", "time": 40,
+      "title": "Spitzkohl-Röllchen mit Möhren-Linsen-Füllung & Zitronen-Schmand",
+      "ingredients": [
+        { "text": "8 große äußere Spitzkohlblätter (ca. 200 g)", "use": "spitzkohl", "amount": 0.2 },
+        { "text": "150 g rote Linsen", "use": "linsen", "amount": 150 },
+        { "text": "150 g Möhren", "use": "moehren", "amount": 150 },
+        { "text": "400 g Kartoffeln", "use": "kartoffeln", "amount": 400 },
+        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
+        { "text": "¼ Bio-Zitrone", "use": "zitrone", "amount": 0.25 },
+        { "text": "1 TL Kreuzkümmel" },
+        { "text": "2 EL Butter" },
+        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
+        { "text": "Salz", "notForBaby": true }
+      ],
+      "steps": [
+        "Kartoffeln schälen, vierteln und in Wasser 20 Min. weich kochen. Linsen mit 350 ml Wasser und Kreuzkümmel 10 Min. köcheln, bis sie das Wasser aufgenommen haben. Möhren fein raspeln und unterheben.",
+        "Die Blätter vorsichtig vom Strunk lösen und 2 Min. in kochendem Wasser blanchieren, kalt abschrecken und die dicke Rippe flach schneiden.",
+        "Die Füllung mit Brühe und Salz abschmecken.",
+        "Je 2 EL Füllung auf ein Blatt geben, die Seiten einschlagen und aufrollen. In einer Pfanne mit Butter je Seite 3 Min. goldbraun braten.",
+        "Schmand mit Zitronenabrieb und 1 TL Zitronensaft glattrühren. Röllchen auf einem Schmand-Spiegel mit den Kartoffeln anrichten."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Ungewürzte Linsen-Möhren-Füllung mit zerdrückter Kartoffel und klein geschnittenem, weichem Kohlblatt servieren. Ein Klecks Schmand ist in Ordnung.",
+      "kniff": "Blanchieren und Abschrecken: Kurz gekocht werden die Blätter biegsam, und das kalte Wasser stoppt das Garen, damit sie grün bleiben. Die Mittelrippe flach schneiden, sonst bricht das Blatt beim Rollen."
+    },
+    {
+      "id": "nov_w4_4", "day": 4, "label": "Highlight", "type": "veggie", "time": 40,
+      "title": "Krosser Halloumi auf geschmortem Sesam-Spitzkohl & Möhren-Kartoffel-Stampf",
+      "ingredients": [
+        { "text": "250 g Halloumi", "use": "halloumi", "amount": 250, "notForBaby": true },
+        { "text": "Spitzkohl-Herz (ca. 150 g)", "use": "spitzkohl", "amount": 0.15 },
+        { "text": "300 g Möhren", "use": "moehren", "amount": 300 },
+        { "text": "600 g Kartoffeln", "use": "kartoffeln", "amount": 600 },
+        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
+        { "text": "1 EL Sesam", "use": "sesam", "amount": 15 },
+        { "text": "2 EL Butter" },
+        { "text": "100 ml Milch" },
+        { "text": "1 Prise Muskat" },
+        { "text": "1 EL Sojasauce", "notForBaby": true },
+        { "text": "Salz", "notForBaby": true }
+      ],
+      "steps": [
+        "Kartoffeln und Möhren schälen, in Stücke schneiden und in Wasser 20 Min. weich kochen.",
+        "Abgießen, kurz ausdampfen lassen und mit Butter und warmer Milch grob stampfen.",
+        "Den Stampf mit Salz, Muskat und 1 TL Zitronenabrieb würzen.",
+        "Das Spitzkohl-Herz längs vierteln (der Strunk hält die Viertel zusammen). In einer Pfanne mit 1 EL Öl auf den Schnittflächen 6–8 Min. bei mittlerer Hitze braun schmoren, mit Sojasauce beträufeln und mit geröstetem Sesam bestreuen.",
+        "Halloumi in Scheiben schneiden und ohne Öl je Seite 2 Min. goldbraun braten. Stampf, Kohl und Halloumi anrichten und mit Zitronensaft beträufeln."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Ungesalzenen Möhren-Kartoffel-Stampf löffeln lassen und weich geschmorte Kohlstücke ohne Sojasauce dazugeben. Halloumi weglassen – zu salzig.",
+      "kniff": "Langsames Schmoren macht Kohl süß: Bei mittlerer Hitze bräunt der Zucker im Spitzkohl, ohne dass er verbrennt, und er schmeckt nussig statt kohlig. Warme Milch im Stampf hält ihn fluffig, kalte macht ihn klebrig."
+    },
+    {
+      "id": "nov_w4_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 30,
+      "title": "Spitzkohl-Möhren-Pfannkuchen nach Okonomiyaki-Art",
+      "ingredients": [
+        { "text": "Spitzkohl-Rest (ca. 150 g)", "use": "spitzkohl", "amount": 0.15 },
+        { "text": "100 g Möhren", "use": "moehren", "amount": 100 },
+        { "text": "150 g Mehl" },
+        { "text": "3 Eier" },
+        { "text": "1 EL Sesam", "use": "sesam", "amount": 10 },
+        { "text": "2 EL Sojasauce", "notForBaby": true },
+        { "text": "1 TL Honig", "notForBaby": true },
+        { "text": "3 EL Rapsöl" }
+      ],
+      "steps": [
+        "Spitzkohl in feine Streifen schneiden, Möhren raspeln.",
+        "Mehl, Eier und 150 ml Wasser zu einem dicken Teig verrühren und das Gemüse unterheben – ohne Salz.",
+        "In einer Pfanne mit Öl zwei große Pfannkuchen (für die Baby-Portion zusätzlich kleine Taler) bei mittlerer Hitze je Seite 4–5 Min. braten. Zum Wenden einen Teller auflegen und die Pfanne stürzen.",
+        "Sojasauce und Honig verrühren, auf die großen Pfannkuchen streichen und mit geröstetem Sesam bestreuen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Die kleinen, ungewürzten Taler gut durchbraten und in Streifen schneiden – perfektes Fingerfood. Ohne Soja-Honig-Glasur.",
+      "kniff": "Okonomiyaki („was du magst, gebraten“) besteht vor allem aus Kohl und nur wenig Teig – in Japan klassisch mit Weißkohl, Spitzkohl ist noch zarter. Je feiner der Kohl, desto besser hält er. Mit dem Teller-Trick zerbricht der große Pfannkuchen beim Wenden nicht."
+    }
+  ]
+}

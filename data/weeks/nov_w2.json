@@ -1,0 +1,148 @@
+{
+  "id": "nov_w2",
+  "month": "November",
+  "monthNum": 11,
+  "week": 2,
+  "title": "Spitzkohl, Möhren & Hack",
+  "intro": "Ein großer Spitzkohl und ein Kilo Möhren tragen die ganze Woche. Das Hack wird gleich am Einkaufstag verbraucht, das Hähnchen wandert für Tag 4 ins Gefrierfach.",
+  "shopping": [
+    { "id": "spitzkohl", "name": "Spitzkohl", "qty": "1 Stück (ca. 1 kg)", "amount": 1, "unit": "Stück", "price": 1.79, "section": "Obst & Gemüse" },
+    { "id": "moehren", "name": "Möhren", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 1.29, "section": "Obst & Gemüse" },
+    { "id": "kartoffeln", "name": "Kartoffeln, festkochend", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 1.49, "section": "Obst & Gemüse" },
+    { "id": "zitrone", "name": "Bio-Zitrone", "qty": "1 Stück", "amount": 1, "unit": "Stück", "price": 0.69, "section": "Obst & Gemüse" },
+    { "id": "feta", "name": "Feta", "qty": "200 g", "amount": 200, "unit": "g", "price": 1.79, "section": "Kühlregal" },
+    { "id": "hack", "name": "Rinderhackfleisch", "qty": "400 g", "amount": 400, "unit": "g", "price": 4.49, "section": "Fleisch & Fisch" },
+    { "id": "haehnchen", "name": "Hähnchenbrustfilet", "qty": "400 g", "amount": 400, "unit": "g", "price": 4.99, "section": "Fleisch & Fisch", "store": "Am Einkaufstag einfrieren, an Tag 3 abends in den Kühlschrank legen.", "tip": "Bei Aldi/Lidl gibt es TK-Hähnchenbrust oft deutlich günstiger." }
+  ],
+  "pantry": [
+    { "id": "reis", "name": "Basmatireis", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.29, "section": "Trockenware & Konserven" },
+    { "id": "nudeln", "name": "Tagliatelle", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" },
+    { "id": "erdnuss", "name": "Erdnussmus (ohne Zusätze)", "qty": "250 g", "amount": 250, "unit": "g", "price": 2.49, "section": "Trockenware & Konserven" }
+  ],
+  "meals": [
+    {
+      "id": "nov_w2_1", "day": 1, "label": "Alltag", "type": "fleisch", "time": 30,
+      "title": "Spitzkohl-Hack-Pfanne mit Erdnuss-Soja-Glaze & Zitronenzeste",
+      "ingredients": [
+        { "text": "250 g Basmatireis", "use": "reis", "amount": 250 },
+        { "text": "400 g Rinderhack", "use": "hack", "amount": 400 },
+        { "text": "400 g Spitzkohl (gut ⅓)", "use": "spitzkohl", "amount": 0.4 },
+        { "text": "200 g Möhren", "use": "moehren", "amount": 200 },
+        { "text": "2 EL Erdnussmus (40 g)", "use": "erdnuss", "amount": 40 },
+        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
+        { "text": "1 Knoblauchzehe" },
+        { "text": "2 EL Sojasauce", "notForBaby": true },
+        { "text": "1 EL Rapsöl" }
+      ],
+      "steps": [
+        "Reis waschen, mit 500 ml Wasser aufkochen und zugedeckt bei kleinster Hitze 12 Min. quellen lassen – ohne Salz.",
+        "Spitzkohl in feine Streifen schneiden, Möhren schälen und grob raspeln, Knoblauch fein hacken.",
+        "Öl in einer großen Pfanne stark erhitzen. Hack flach hineindrücken und 3–4 Min. nicht rühren, bis eine braune Kruste entsteht. Dann wenden, zerkrümeln und den Knoblauch kurz mitbraten.",
+        "Kohl und Möhren zugeben und 5 Min. knackig-weich mitbraten.",
+        "Erdnussmus, Sojasauce, 1 TL Zitronenabrieb und 3 EL heißes Wasser glattrühren, unter die Pfanne schwenken und auf dem Reis anrichten."
+      ],
+      "babyAfterStep": 4,
+      "baby": "Hack-Gemüse und Reis abnehmen, bevor die Sauce kommt. ½ TL Erdnussmus mit etwas heißem Wasser glattrühren und untermischen – nie pur oder als dicken Klecks geben (Erstickungsgefahr).",
+      "kniff": "Hack bräunen statt kochen: Flach in die sehr heiße Pfanne drücken und in Ruhe lassen. Nur so entsteht die Maillard-Kruste mit dem tiefen Fleischgeschmack. Wer sofort rührt, zieht Wasser und das Hack wird grau und gekocht."
+    },
+    {
+      "id": "nov_w2_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 25,
+      "title": "Tagliatelle mit Spitzkohl, geröstetem Tomatenmark & Feta-Schnee",
+      "ingredients": [
+        { "text": "300 g Tagliatelle", "use": "nudeln", "amount": 300 },
+        { "text": "400 g Spitzkohl", "use": "spitzkohl", "amount": 0.4 },
+        { "text": "100 g Feta", "use": "feta", "amount": 100, "notForBaby": true },
+        { "text": "2 EL Tomatenmark" },
+        { "text": "1 Knoblauchzehe" },
+        { "text": "2 EL Olivenöl" },
+        { "text": "1 Prise Zucker" },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Feta für 15 Min. ins Gefrierfach legen. Nudelwasser aufsetzen.",
+        "Spitzkohl in 1 cm breite Streifen schneiden. Öl in einer großen Pfanne erhitzen und den Kohl 5 Min. kräftig anbraten, bis er Bräunungsstellen hat. Knoblauch fein hacken und kurz mitbraten.",
+        "Nudeln in ungesalzenem Wasser al dente kochen. Den Kohl an den Pfannenrand schieben, Tomatenmark in die Mitte geben und 1–2 Min. rösten, bis es dunkelrot ist und süßlich duftet.",
+        "Mit einer Kelle Nudelwasser ablöschen, Zucker zugeben, alles verrühren und die Nudeln unterschwenken.",
+        "Mit Salz und Pfeffer abschmecken. Den gekühlten Feta fein darüberreiben."
+      ],
+      "babyAfterStep": 4,
+      "baby": "Nudeln mit Kohl und Tomatensauce abnehmen, bevor gesalzen wird. Nudeln kurz schneiden. Feta nur ein paar Krümel – er ist salzig.",
+      "kniff": "Tomatenmark rösten: Erhitzt man es direkt im Fett, karamellisiert sein Zucker. Die Säure verschwindet, es schmeckt süß und tief. Halb gefrorener Feta lässt sich fein wie Schnee reiben und schmilzt sanft auf den heißen Nudeln."
+    },
+    {
+      "id": "nov_w2_3", "day": 3, "label": "Alltag", "type": "veggie", "time": 35,
+      "title": "Samtige Möhren-Erdnuss-Suppe mit Knusperreis",
+      "ingredients": [
+        { "text": "350 g Möhren", "use": "moehren", "amount": 350 },
+        { "text": "200 g Basmatireis", "use": "reis", "amount": 200 },
+        { "text": "1 EL Erdnussmus (20 g)", "use": "erdnuss", "amount": 20 },
+        { "text": "1 Zwiebel" },
+        { "text": "1 Knoblauchzehe" },
+        { "text": "1 TL Paprikapulver" },
+        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
+        { "text": "1 Spritzer Essig" },
+        { "text": "3 EL Rapsöl" },
+        { "text": "Salz", "notForBaby": true }
+      ],
+      "steps": [
+        "Reis wie gewohnt in 400 ml Wasser ohne Salz quellen lassen.",
+        "Zwiebel und Knoblauch würfeln, Möhren schälen und in Scheiben schneiden. In 1 EL Öl 3 Min. andünsten, 700 ml Wasser angießen und 15 Min. weich köcheln.",
+        "Erdnussmus zugeben und alles mit dem Pürierstab sehr fein pürieren.",
+        "Die Suppe mit Brühe, Salz und einem Spritzer Essig abschmecken.",
+        "Ein Drittel des Reises in einer Pfanne mit 2 EL Öl flach drücken und 5–6 Min. ohne Rühren braten, bis der Boden goldbraun und knusprig ist. Mit Paprika bestäuben, in Stücke brechen und auf die Suppe geben. Den übrigen Reis dazu reichen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Die ungesalzene Suppe abnehmen und mit weichem Reis zu einem dicken Brei verrühren – sie ist mild und nussig. Knusperreis nicht geben, er ist zu hart.",
+      "kniff": "Samtig ohne Sahne: Erdnussmus bringt Fett und Eiweiß und bindet die Suppe beim Pürieren zu einer seidigen Velouté. Der Knusperreis ist ein Trick aus Korea (Nurungji) und Spanien (Socarrat): Gegarter Reis wird in Fett flach gebraten, bis der Boden röstet."
+    },
+    {
+      "id": "nov_w2_4", "day": 4, "label": "Highlight", "type": "fleisch", "time": 50,
+      "title": "Hähnchenbrust mit Honig-Ofenmöhren, Kartoffelspalten & Feta-Creme",
+      "ingredients": [
+        { "text": "400 g Hähnchenbrust (aufgetaut)", "use": "haehnchen", "amount": 400 },
+        { "text": "350 g Möhren", "use": "moehren", "amount": 350 },
+        { "text": "700 g Kartoffeln", "use": "kartoffeln", "amount": 700 },
+        { "text": "100 g Feta", "use": "feta", "amount": 100, "notForBaby": true },
+        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
+        { "text": "3 EL Milch" },
+        { "text": "1 TL Kreuzkümmel" },
+        { "text": "1 EL Honig", "notForBaby": true },
+        { "text": "3 EL Olivenöl" },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Kartoffeln mit Schale in Spalten schneiden, Möhren schälen und längs halbieren. Mit 2 EL Öl und Kreuzkümmel auf einem Blech mischen und 20 Min. rösten.",
+        "Hähnchen trocken tupfen und in einer ofenfesten Pfanne mit 1 EL Öl je Seite 3 Min. goldbraun anbraten. Mit auf das Blech legen und alles weitere 12–15 Min. garen, bis das Fleisch innen nicht mehr rosa ist.",
+        "Honig mit 1 EL Wasser verrühren, die Möhren der Erwachsenen damit bestreichen und 3 Min. weiter rösten. Alles salzen und pfeffern.",
+        "Feta mit Milch und 1 EL Zitronensaft zu einer glatten Creme pürieren.",
+        "Hähnchen 5 Min. ruhen lassen, dann schräg in Scheiben schneiden. Feta-Creme auf die Teller streichen und Gemüse und Hähnchen darauf anrichten."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Kartoffelspalten (ohne Schale) und weiche Möhren ungesalzen abnehmen, bevor der Honig kommt – Honig erst ab dem 1. Geburtstag. Hähnchen vollständig durchgegart in dünne Streifen quer zur Faser schneiden.",
+      "kniff": "Anbraten und im Ofen fertig garen: Die Pfanne liefert die Kruste, der Ofen gart sanft und gleichmäßig nach. So bleibt die Hähnchenbrust saftig. Danach 5 Min. ruhen lassen, damit der Fleischsaft beim Schneiden nicht auf das Brett läuft."
+    },
+    {
+      "id": "nov_w2_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 30,
+      "title": "Spitzkohl-Kartoffel-Frittata",
+      "ingredients": [
+        { "text": "300 g Kartoffeln", "use": "kartoffeln", "amount": 300 },
+        { "text": "Spitzkohl-Rest (ca. 200 g)", "use": "spitzkohl", "amount": 0.2 },
+        { "text": "100 g Möhren", "use": "moehren", "amount": 100 },
+        { "text": "5 Eier" },
+        { "text": "3 EL Milch" },
+        { "text": "1 Prise Muskat" },
+        { "text": "2 EL Rapsöl" },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Kartoffeln schälen, in 1 cm große Würfel schneiden und in einer beschichteten Pfanne mit Öl zugedeckt 10 Min. braten, dabei ab und zu wenden.",
+        "Spitzkohl in feine Streifen schneiden, Möhren raspeln und 4 Min. mitbraten.",
+        "Eier mit Milch und Muskat verquirlen, über das Gemüse gießen und zugedeckt bei kleiner Hitze 10–12 Min. stocken lassen, bis die Oberfläche fest ist.",
+        "Die Frittata auf ein Brett gleiten lassen, in Stücke schneiden und auf den Tellern der Erwachsenen salzen und pfeffern."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ein Stück der ungesalzenen Frittata in Streifen schneiden – das Ei muss ganz durchgestockt sein. Perfektes Fingerfood.",
+      "kniff": "Niedrige Hitze und ein Deckel: Bei zu starker Hitze wird der Boden schwarz, bevor die Mitte fest ist. Unter dem Deckel stockt die Frittata gleichmäßig. Wer mag, gibt sie zum Schluss 2 Min. unter den Ofengrill, dann wird die Oberfläche goldbraun."
+    }
+  ]
+}

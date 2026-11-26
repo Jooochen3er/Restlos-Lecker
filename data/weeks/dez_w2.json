@@ -1,0 +1,152 @@
+{
+  "id": "dez_w2",
+  "month": "Dezember",
+  "monthNum": 12,
+  "week": 2,
+  "title": "Maronen, Birne & Spätzle",
+  "intro": "Adventswoche mit Maronen und Birnen. Das Hähnchen gibt es an Tag 2, die frischen Spätzle halten im Kühlschrank bis Tag 5.",
+  "shopping": [
+    { "id": "birnen", "name": "Birnen", "qty": "4 Stück (ca. 800 g)", "amount": 4, "unit": "Stück", "price": 2.39, "section": "Obst & Gemüse" },
+    { "id": "pastinaken", "name": "Pastinaken", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.99, "section": "Obst & Gemüse" },
+    { "id": "feldsalat", "name": "Feldsalat", "qty": "150 g", "amount": 150, "unit": "g", "price": 1.99, "section": "Obst & Gemüse" },
+    { "id": "maronen", "name": "Maronen, vorgegart", "qty": "200 g", "amount": 200, "unit": "g", "price": 2.49, "section": "Obst & Gemüse" },
+    { "id": "spaetzle", "name": "Frische Spätzle", "qty": "2 × 500 g", "amount": 1000, "unit": "g", "price": 2.98, "section": "Kühlregal" },
+    { "id": "cremefraiche", "name": "Crème fraîche", "qty": "200 g", "amount": 200, "unit": "g", "price": 1.19, "section": "Kühlregal" },
+    { "id": "grana", "name": "Grana Padano / ital. Hartkäse", "qty": "200 g", "amount": 200, "unit": "g", "price": 3.29, "section": "Kühlregal" },
+    { "id": "haehnchen", "name": "Hähnchenbrustfilet", "qty": "400 g", "amount": 400, "unit": "g", "price": 4.99, "section": "Fleisch & Fisch" }
+  ],
+  "pantry": [
+    { "id": "reis", "name": "Basmatireis", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.29, "section": "Trockenware & Konserven" },
+    { "id": "risottoreis", "name": "Risottoreis (Arborio)", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.49, "section": "Trockenware & Konserven" }
+  ],
+  "meals": [
+    {
+      "id": "dez_w2_1", "day": 1, "label": "Alltag", "type": "veggie", "time": 20,
+      "title": "Maronen-Spätzle-Pfanne mit karamellisierter Birne & Crème fraîche",
+      "ingredients": [
+        { "text": "400 g frische Spätzle", "use": "spaetzle", "amount": 400 },
+        { "text": "60 g Maronen", "use": "maronen", "amount": 60 },
+        { "text": "1 Birne", "use": "birnen", "amount": 1 },
+        { "text": "70 g Crème fraîche", "use": "cremefraiche", "amount": 70 },
+        { "text": "30 g Grana Padano", "use": "grana", "amount": 30, "notForBaby": true },
+        { "text": "1 Zwiebel" },
+        { "text": "2 EL Butter" },
+        { "text": "1 TL getrockneter Thymian" },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Zwiebel in Streifen schneiden, Maronen grob hacken, Birne entkernen und in Spalten schneiden.",
+        "1 EL Butter in einer großen Pfanne erhitzen und die Birnenspalten je Seite 2 Min. goldbraun braten. Herausnehmen.",
+        "Restliche Butter zugeben, Zwiebel 3 Min. dünsten, dann Spätzle und Maronen 5–6 Min. goldbraun braten. Thymian zugeben.",
+        "Crème fraîche mit 3 EL Wasser unterrühren und die Birnen obenauf legen.",
+        "Mit Salz und Pfeffer würzen und den Käse darüberhobeln."
+      ],
+      "babyAfterStep": 4,
+      "baby": "Spätzle mit weichen Birnenstücken und zerdrückten Maronen geben, vor dem Salzen und ohne Käse. Maronen immer zerdrücken, nie als ganze Stücke.",
+      "kniff": "Obst getrennt braten: In der vollen Pfanne würde die Birne dämpfen. Allein und in Butter karamellisiert ihr Zucker. Süßes Obst und salziger Käse sind eine klassische Bistro-Kombination."
+    },
+    {
+      "id": "dez_w2_2", "day": 2, "label": "Alltag", "type": "fleisch", "time": 30,
+      "title": "Hähnchen-Geschnetzeltes in Senf-Rahm mit Reis & Feldsalat",
+      "ingredients": [
+        { "text": "400 g Hähnchenbrust", "use": "haehnchen", "amount": 400 },
+        { "text": "250 g Basmatireis", "use": "reis", "amount": 250 },
+        { "text": "100 g Crème fraîche", "use": "cremefraiche", "amount": 100 },
+        { "text": "75 g Feldsalat", "use": "feldsalat", "amount": 75, "notForBaby": true },
+        { "text": "1 Zwiebel" },
+        { "text": "1 TL Mehl" },
+        { "text": "1 EL Senf", "notForBaby": true },
+        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
+        { "text": "2 EL Olivenöl, 1 EL Balsamico für den Salat", "notForBaby": true },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Reis waschen, mit 500 ml Wasser aufkochen und zugedeckt bei kleinster Hitze 12 Min. quellen lassen.",
+        "Hähnchen in dünne Streifen schneiden und mit dem Mehl bestäuben. Zwiebel fein würfeln.",
+        "Öl in einer Pfanne sehr heiß werden lassen und das Hähnchen 4 Min. scharf anbraten, bis es durchgegart ist. Zwiebel 2 Min. mitbraten.",
+        "Crème fraîche und 150 ml Wasser zugeben und 3 Min. sämig einkochen lassen.",
+        "Herd ausschalten, Senf und Brühe einrühren, salzen und pfeffern. Feldsalat waschen und mit Öl, Balsamico und einer Prise Salz anmachen."
+      ],
+      "babyAfterStep": 4,
+      "baby": "Hähnchen mit Rahmsauce und Reis abnehmen, bevor Senf und Brühe dazukommen. Fleisch quer zur Faser fein schneiden. Feldsalat ist fürs Baby noch schwer zu kauen.",
+      "kniff": "Mehl aufs Fleisch: Die dünne Schicht bräunt schneller und bindet später die Sauce. Senf kommt erst bei ausgeschaltetem Herd dazu – kocht er mit, verliert er seine Schärfe und wird bitter."
+    },
+    {
+      "id": "dez_w2_3", "day": 3, "label": "Alltag", "type": "veggie", "time": 35,
+      "title": "Maronen-Pastinaken-Velouté mit Spätzle-Croutons",
+      "ingredients": [
+        { "text": "400 g Pastinaken", "use": "pastinaken", "amount": 400 },
+        { "text": "80 g Maronen", "use": "maronen", "amount": 80 },
+        { "text": "1 Birne", "use": "birnen", "amount": 1 },
+        { "text": "200 g Spätzle", "use": "spaetzle", "amount": 200 },
+        { "text": "30 g Crème fraîche", "use": "cremefraiche", "amount": 30 },
+        { "text": "1 Zwiebel" },
+        { "text": "2 EL Butter" },
+        { "text": "1 Prise Muskat" },
+        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Zwiebel würfeln, Pastinaken schälen und in Scheiben schneiden, Birne schälen und würfeln.",
+        "In 1 EL Butter 3 Min. anschwitzen. Maronen und 900 ml Wasser zugeben und 15 Min. köcheln.",
+        "Sehr fein pürieren und die Crème fraîche einrühren.",
+        "Mit Brühe, Salz, Pfeffer und Muskat abschmecken.",
+        "Spätzle in der restlichen Butter 5 Min. knusprig braten und als Croutons auf die Suppe geben."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Die ungesalzene Suppe ist ein süßlich-milder Brei. Ein paar weiche, nicht knusprige Spätzle dazugeben.",
+      "kniff": "Eine Velouté (französisch „samtig“) bekommt ihre Bindung vom Gemüse selbst: Pastinaken und Maronen bringen so viel Stärke mit, dass kein Mehl nötig ist. Lange pürieren macht sie seidig."
+    },
+    {
+      "id": "dez_w2_4", "day": 4, "label": "Highlight", "type": "veggie", "time": 45,
+      "title": "Maronen-Risotto mit karamellisierter Birne & Grana-Chip",
+      "ingredients": [
+        { "text": "300 g Risottoreis", "use": "risottoreis", "amount": 300 },
+        { "text": "60 g Maronen", "use": "maronen", "amount": 60 },
+        { "text": "1 Birne", "use": "birnen", "amount": 1 },
+        { "text": "100 g Pastinaken", "use": "pastinaken", "amount": 100 },
+        { "text": "60 g Grana Padano", "use": "grana", "amount": 60, "notForBaby": true },
+        { "text": "1 Zwiebel" },
+        { "text": "3 EL Butter" },
+        { "text": "1 Prise Zucker" },
+        { "text": "1 EL Gemüsebrühe", "notForBaby": true },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Für die Chips 20 g Käse fein reiben, in 4 Häufchen in eine beschichtete Pfanne geben und bei mittlerer Hitze schmelzen, bis sie goldbraun sind. Auf Backpapier abkühlen lassen.",
+        "1 l Wasser erhitzen. Zwiebel und Pastinaken sehr fein würfeln und in 1 EL Butter glasig dünsten. Den Reis 2 Min. mitrösten. Dann schöpfkellenweise heißes Wasser angießen und unter häufigem Rühren 18 Min. garen.",
+        "Maronen grob hacken und für die letzten 5 Min. untermischen.",
+        "Die Brühe, 1 EL kalte Butter und den restlichen Käse kräftig einrühren. Zugedeckt 2 Min. ruhen lassen.",
+        "Die Birne in Spalten schneiden und in der restlichen Butter mit Zucker goldbraun karamellisieren. Risotto anrichten, mit Birne und einem Grana-Chip krönen und pfeffern."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Risotto vor Brühe und Käse abnehmen. Es ist von sich aus cremig. Weiche Birnenstücke ohne Zucker extra dünsten.",
+      "kniff": "Mantecatura heißt der letzte Schritt im Risotto: Kalte Butter und Käse werden kräftig eingerührt. Dabei verbinden sie sich mit der Reisstärke zu einer cremigen Emulsion. Der Käse-Chip (Frico) ist geschmolzener Käse, sonst nichts."
+    },
+    {
+      "id": "dez_w2_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 25,
+      "title": "Kässpätzle mit Röstzwiebeln & Birnen-Feldsalat",
+      "ingredients": [
+        { "text": "400 g Spätzle", "use": "spaetzle", "amount": 400 },
+        { "text": "80 g Grana Padano", "use": "grana", "amount": 80, "notForBaby": true },
+        { "text": "75 g Feldsalat", "use": "feldsalat", "amount": 75, "notForBaby": true },
+        { "text": "1 Birne", "use": "birnen", "amount": 1 },
+        { "text": "2 Zwiebeln" },
+        { "text": "1 EL Mehl" },
+        { "text": "2 EL Butter" },
+        { "text": "3 EL Milch" },
+        { "text": "Olivenöl, Balsamico", "notForBaby": true },
+        { "text": "Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Zwiebeln in Ringe schneiden, in Mehl wenden und in 2 EL Öl bei mittlerer Hitze 10 Min. goldbraun und knusprig braten.",
+        "Spätzle in einer zweiten Pfanne in Butter erhitzen.",
+        "Käse reiben und lagenweise mit der Milch unter die Spätzle heben, bis er schmilzt. Kräftig pfeffern.",
+        "Feldsalat mit Birnenwürfeln, Öl und Balsamico anmachen. Spätzle mit Röstzwiebeln servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Spätzle vor dem Käse abnehmen und mit weichen, gedünsteten Birnenstücken servieren. Ein paar Krümel Käse sind in Ordnung, mehr nicht.",
+      "kniff": "Zwiebeln in Mehl wenden: Das Mehl zieht Feuchtigkeit und bräunt mit – so werden Röstzwiebeln knusprig statt weich. Bei mittlerer Hitze bleiben sie süß und verbrennen nicht."
+    }
+  ]
+}

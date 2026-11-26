@@ -1,0 +1,150 @@
+{
+  "id": "feb_w1",
+  "month": "Februar",
+  "monthNum": 2,
+  "week": 1,
+  "title": "Bunte Möhren, Blumenkohl & Hack",
+  "intro": "Farbe gegen das Februar-Grau: bunte Möhren, gelbe Bete und Orange. Das Hack gibt es frisch am ersten Tag, der Rest ist vegetarisch.",
+  "shopping": [
+    { "id": "moehren", "name": "Bunte Möhren (oder normale)", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 1.99, "section": "Obst & Gemüse" },
+    { "id": "blumenkohl", "name": "Blumenkohl", "qty": "1 großer Kopf", "amount": 1, "unit": "Stück", "price": 2.49, "section": "Obst & Gemüse" },
+    { "id": "gelbebete", "name": "Gelbe Bete (roh)", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.99, "section": "Obst & Gemüse" },
+    { "id": "suesskartoffel", "name": "Süßkartoffeln", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.49, "section": "Obst & Gemüse" },
+    { "id": "orangen", "name": "Orangen", "qty": "2 Stück", "amount": 2, "unit": "Stück", "price": 1.19, "section": "Obst & Gemüse" },
+    { "id": "ricotta", "name": "Ricotta", "qty": "250 g", "amount": 250, "unit": "g", "price": 1.39, "section": "Kühlregal" },
+    { "id": "grana", "name": "Grana Padano / ital. Hartkäse", "qty": "200 g", "amount": 200, "unit": "g", "price": 3.29, "section": "Kühlregal" },
+    { "id": "hack", "name": "Rinderhackfleisch", "qty": "400 g", "amount": 400, "unit": "g", "price": 4.49, "section": "Fleisch & Fisch" }
+  ],
+  "pantry": [
+    { "id": "reis", "name": "Basmatireis", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.29, "section": "Trockenware & Konserven" },
+    { "id": "penne", "name": "Penne", "qty": "500 g", "amount": 500, "unit": "g", "price": 0.99, "section": "Trockenware & Konserven" },
+    { "id": "nudeln", "name": "Tagliatelle", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" },
+    { "id": "tomaten", "name": "Passierte Tomaten", "qty": "500 g", "amount": 500, "unit": "g", "price": 0.69, "section": "Trockenware & Konserven" },
+    { "id": "walnuss", "name": "Walnusskerne", "qty": "100 g", "amount": 100, "unit": "g", "price": 1.99, "section": "Trockenware & Konserven" }
+  ],
+  "meals": [
+    {
+      "id": "feb_w1_1", "day": 1, "label": "Alltag", "type": "fleisch", "time": 35,
+      "title": "Hackbällchen in Tomaten-Möhren-Sauce mit Reis",
+      "ingredients": [
+        { "text": "400 g Rinderhack", "use": "hack", "amount": 400 },
+        { "text": "400 g bunte Möhren", "use": "moehren", "amount": 400 },
+        { "text": "500 g passierte Tomaten", "use": "tomaten", "amount": 500 },
+        { "text": "250 g Basmatireis", "use": "reis", "amount": 250 },
+        { "text": "1 Ei" },
+        { "text": "2 EL Mehl" },
+        { "text": "1 Zwiebel" },
+        { "text": "1 Knoblauchzehe" },
+        { "text": "1 TL Kreuzkümmel, 1 TL Paprikapulver" },
+        { "text": "1 Prise Zucker" },
+        { "text": "2 EL Rapsöl" },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Reis wie gewohnt in 500 ml Wasser ohne Salz quellen lassen.",
+        "Hack mit Ei, Mehl, der Hälfte der fein gewürfelten Zwiebel, Kreuzkümmel und Paprika verkneten (noch ohne Salz). Mit nassen Händen walnussgroße Bällchen formen.",
+        "Bällchen in Öl rundum 5 Min. braun braten und herausnehmen. Restliche Zwiebel, Knoblauch und die in Scheiben geschnittenen Möhren 3 Min. im Bratfett dünsten.",
+        "Tomaten, 150 ml Wasser und Zucker zugeben, die Bällchen hineinlegen und zugedeckt 15 Min. köcheln, bis die Möhren weich und die Bällchen durchgegart sind.",
+        "Sauce salzen und pfeffern und mit dem Reis servieren."
+      ],
+      "babyAfterStep": 4,
+      "baby": "Zwei Bällchen mit Möhren und Sauce vor dem Salzen abnehmen. Die Bällchen sind weich genug, um sie zu zerdrücken oder in Stücken zu greifen.",
+      "kniff": "Hackbällchen erst anbraten, dann in der Sauce fertig garen: Die Kruste bringt Röstaroma, die Sauce hält sie saftig. Nasse Hände verhindern, dass das Hack beim Formen klebt."
+    },
+    {
+      "id": "feb_w1_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 30,
+      "title": "Penne mit Blumenkohl-Käse-Sauce & gerösteten Röschen",
+      "ingredients": [
+        { "text": "300 g Penne", "use": "penne", "amount": 300 },
+        { "text": "600 g Blumenkohl (gut die Hälfte)", "use": "blumenkohl", "amount": 0.6 },
+        { "text": "100 g Grana Padano", "use": "grana", "amount": 100, "notForBaby": true },
+        { "text": "200 ml Milch" },
+        { "text": "1 Knoblauchzehe" },
+        { "text": "1 Prise Muskat" },
+        { "text": "2 EL Butter" },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Blumenkohl in Röschen teilen. Eine Handvoll kleiner Röschen beiseitelegen, den Rest mit Knoblauch in Milch und 200 ml Wasser 10 Min. sehr weich kochen.",
+        "Penne in ungesalzenem Wasser kochen.",
+        "Den gekochten Blumenkohl mit der Flüssigkeit und Muskat fein pürieren.",
+        "Käse einrühren, bis die Sauce cremig ist, salzen und pfeffern. Penne unterheben.",
+        "Die beiseitegelegten Röschen klein schneiden, in Butter 5 Min. goldbraun rösten und über die Nudeln geben."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Penne mit der Blumenkohlsauce vor dem Käse abnehmen und mit 1 TL Butter verfeinern. Weiche Röschen kann das Baby selbst greifen.",
+      "kniff": "Gemüse als Käsesauce: Pürierter Blumenkohl bringt Cremigkeit, der Käse den Geschmack. So braucht man nur ein Viertel der üblichen Menge Käse. Röschen in Butter rösten schmeckt nussig."
+    },
+    {
+      "id": "feb_w1_3", "day": 3, "label": "Alltag", "type": "veggie", "time": 35,
+      "title": "Tagliatelle mit glasierter Gelber Bete, Orange & Ricotta",
+      "ingredients": [
+        { "text": "300 g Tagliatelle", "use": "nudeln", "amount": 300 },
+        { "text": "300 g Gelbe Bete", "use": "gelbebete", "amount": 300 },
+        { "text": "1 Orange", "use": "orangen", "amount": 1 },
+        { "text": "125 g Ricotta", "use": "ricotta", "amount": 125 },
+        { "text": "30 g Grana Padano", "use": "grana", "amount": 30, "notForBaby": true },
+        { "text": "2 EL Butter" },
+        { "text": "1 TL Honig", "notForBaby": true },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Gelbe Bete schälen (am besten mit Handschuhen) und in 1 cm große Würfel schneiden. In einer Pfanne mit 1 EL Butter und 100 ml Wasser zugedeckt 12 Min. weich dünsten.",
+        "Nudeln in ungesalzenem Wasser kochen.",
+        "Orangenschale abreiben, Saft auspressen. Deckel abnehmen und die Bete mit dem Saft und dem Honig 3 Min. glasieren. Leicht salzen.",
+        "Nudeln mit restlicher Butter, Ricotta und etwas Nudelwasser mischen. Mit der glasierten Bete, Orangenabrieb und Käse anrichten und pfeffern."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Weiche Betewürfel vor der Glasur abnehmen und mit Nudeln und Ricotta mischen. Gelbe Bete färbt kaum.",
+      "kniff": "Erst dünsten, dann glasieren: Unter dem Deckel wird die Bete gar, danach verkocht offen die Flüssigkeit, und der Orangensaft legt sich wie Lack um die Würfel. Die Säure der Orange betont die erdige Süße der Bete."
+    },
+    {
+      "id": "feb_w1_4", "day": 4, "label": "Highlight", "type": "veggie", "time": 50,
+      "title": "Ofen-Süßkartoffel & bunte Möhren mit Gelbe-Bete-Ricotta-Mousse & Honig-Walnüssen",
+      "ingredients": [
+        { "text": "800 g Süßkartoffeln", "use": "suesskartoffel", "amount": 800 },
+        { "text": "300 g bunte Möhren", "use": "moehren", "amount": 300 },
+        { "text": "200 g Gelbe Bete", "use": "gelbebete", "amount": 200 },
+        { "text": "125 g Ricotta", "use": "ricotta", "amount": 125 },
+        { "text": "1 Orange", "use": "orangen", "amount": 1 },
+        { "text": "30 g Walnüsse", "use": "walnuss", "amount": 30, "notForBaby": true },
+        { "text": "1 TL Kreuzkümmel" },
+        { "text": "1 EL Honig", "notForBaby": true },
+        { "text": "3 EL Olivenöl" },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Ofen auf 210 °C Ober-/Unterhitze vorheizen. Süßkartoffeln in dicke Spalten schneiden, Möhren längs halbieren. Mit 2 EL Öl und Kreuzkümmel auf einem Blech 30 Min. rösten.",
+        "Gelbe Bete schälen, würfeln und in Wasser 15 Min. weich kochen. Abgießen und mit Ricotta, 1 EL Öl und etwas Orangenabrieb sehr fein pürieren.",
+        "Die Mousse salzen. Walnüsse in einer Pfanne rösten, Honig zugeben und kurz karamellisieren.",
+        "Orangensaft über das heiße Gemüse träufeln und salzen. Mousse mit dem Löffel auf die Teller streichen, Gemüse darauf anrichten, mit Walnüssen und Pfeffer vollenden."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Weiche Süßkartoffel- und Möhrenstücke (Schale ab) als Fingerfood und ungesalzene Mousse zum Dippen. Keine Honig-Walnüsse.",
+      "kniff": "„Zweierlei“ ist ein Trick aus der Sterneküche: Dasselbe Gemüse in zwei Texturen – geröstet und als Mousse – auf einem Teller. Die Mousse wird seidig, wenn man lange püriert und das Öl langsam einlaufen lässt."
+    },
+    {
+      "id": "feb_w1_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 30,
+      "title": "Blumenkohl-Möhren-Puffer mit Käse & Süßkartoffel",
+      "ingredients": [
+        { "text": "Blumenkohl-Rest (ca. 400 g)", "use": "blumenkohl", "amount": 0.4 },
+        { "text": "300 g Möhren", "use": "moehren", "amount": 300 },
+        { "text": "200 g Süßkartoffeln", "use": "suesskartoffel", "amount": 200 },
+        { "text": "50 g Grana Padano", "use": "grana", "amount": 50, "notForBaby": true },
+        { "text": "2 Eier" },
+        { "text": "5 EL Mehl" },
+        { "text": "Rapsöl zum Braten" },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Blumenkohl fein hacken, Möhren und Süßkartoffel fein raspeln und in einem Tuch leicht ausdrücken.",
+        "Mit Eiern und Mehl zu einer Masse verrühren.",
+        "Den Käse reiben und unter die übrige Masse rühren, salzen und pfeffern.",
+        "In Öl flache Puffer bei mittlerer Hitze je Seite 4 Min. goldbraun braten."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Vor Käse und Salz ein paar kleine, dünne Puffer braten, bis sie ganz durch sind, und in Streifen schneiden.",
+      "kniff": "Ausdrücken ist alles: Geraspeltes Gemüse enthält viel Wasser, das die Puffer weich macht. Ein Küchentuch und kräftiges Drücken sorgen für die knusprige Kruste. Geriebener Käse in der Masse bräunt mit und hält zusammen."
+    }
+  ]
+}

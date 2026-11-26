@@ -1,0 +1,147 @@
+{
+  "id": "dez_w3",
+  "month": "Dezember",
+  "monthNum": 12,
+  "week": 3,
+  "title": "Sellerie, Lauch & Hähnchenschenkel",
+  "intro": "Neue Woche. Vier Hähnchenschenkel ergeben ein Ofengericht und aus Knochen und Resten eine echte Hühnersuppe. Knollensellerie und Lauch sind im Winter unschlagbar günstig.",
+  "shopping": [
+    { "id": "sellerie", "name": "Knollensellerie", "qty": "1 Knolle (ca. 800 g)", "amount": 1, "unit": "Stück", "price": 1.49, "section": "Obst & Gemüse" },
+    { "id": "lauch", "name": "Lauch", "qty": "3 Stangen", "amount": 3, "unit": "Stangen", "price": 2.37, "section": "Obst & Gemüse" },
+    { "id": "kartoffeln", "name": "Kartoffeln, festkochend", "qty": "2 kg", "amount": 2000, "unit": "g", "price": 2.49, "section": "Obst & Gemüse" },
+    { "id": "zitrone", "name": "Bio-Zitrone", "qty": "1 Stück", "amount": 1, "unit": "Stück", "price": 0.69, "section": "Obst & Gemüse" },
+    { "id": "sahne", "name": "Schlagsahne", "qty": "200 g", "amount": 200, "unit": "g", "price": 0.99, "section": "Kühlregal" },
+    { "id": "kaese", "name": "Bergkäse oder Emmentaler, gerieben", "qty": "200 g", "amount": 200, "unit": "g", "price": 1.79, "section": "Kühlregal" },
+    { "id": "schenkel", "name": "Hähnchenschenkel", "qty": "4 Stück (ca. 1 kg)", "amount": 4, "unit": "Stück", "price": 3.99, "section": "Fleisch & Fisch" }
+  ],
+  "pantry": [
+    { "id": "paniermehl", "name": "Paniermehl", "qty": "400 g", "amount": 400, "unit": "g", "price": 0.79, "section": "Trockenware & Konserven" },
+    { "id": "suppennudeln", "name": "Suppennudeln (Fadennudeln)", "qty": "250 g", "amount": 250, "unit": "g", "price": 0.99, "section": "Trockenware & Konserven" }
+  ],
+  "meals": [
+    {
+      "id": "dez_w3_1", "day": 1, "label": "Alltag", "type": "fleisch", "time": 60,
+      "title": "Ofen-Hähnchenschenkel mit Sellerie, Kartoffeln & Zitrone",
+      "ingredients": [
+        { "text": "4 Hähnchenschenkel", "use": "schenkel", "amount": 4 },
+        { "text": "700 g Kartoffeln", "use": "kartoffeln", "amount": 700 },
+        { "text": "300 g Knollensellerie", "use": "sellerie", "amount": 0.3 },
+        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
+        { "text": "2 Zwiebeln" },
+        { "text": "1 TL getrockneter Thymian" },
+        { "text": "2 TL Paprikapulver" },
+        { "text": "3 EL Rapsöl" },
+        { "text": "Salz", "notForBaby": true }
+      ],
+      "steps": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Kartoffeln mit Schale in Spalten schneiden, ein Drittel des Selleries schälen und würfeln (2 cm), Zwiebeln in Spalten schneiden. Mit 2 EL Öl, Thymian und 1 TL Paprika auf einem Blech mischen – ohne Salz.",
+        "Schenkel trocken tupfen, die Haut mit 1 EL Öl, Paprika und Salz einreiben und auf das Gemüse legen. 45–50 Min. backen, bis die Haut knusprig ist und beim Einstechen klarer Saft austritt.",
+        "Gemüse und Kartoffeln auf den Tellern der Erwachsenen salzen und mit Zitronensaft beträufeln.",
+        "Von einem Schenkel das Fleisch lösen und für Tag 3 in einer Dose kühl stellen. Alle Knochen sammeln und ebenfalls kühl lagern – daraus wird die Suppe."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Ungesalzene Kartoffelspalten ohne Schale und weichen Sellerie abnehmen. Fleisch ohne Haut vom Knochen lösen, Knorpel und kleine Knochen sorgfältig entfernen und klein zupfen.",
+      "kniff": "Schenkel statt Brust: Das Fleisch ist günstiger, saftiger und verzeiht längere Garzeiten. Das Gemüse liegt unter dem Fleisch und fängt Fett und Saft auf. Die Knochen nicht wegwerfen – sie sind die Basis für eine Brühe, die kein Pulver schlägt."
+    },
+    {
+      "id": "dez_w3_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 40,
+      "title": "Sellerie-Schnitzel mit Kartoffel-Lauch-Stampf & Zitrone",
+      "ingredients": [
+        { "text": "400 g Knollensellerie", "use": "sellerie", "amount": 0.4 },
+        { "text": "500 g Kartoffeln", "use": "kartoffeln", "amount": 500 },
+        { "text": "1 Stange Lauch", "use": "lauch", "amount": 1 },
+        { "text": "80 g Paniermehl", "use": "paniermehl", "amount": 80 },
+        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
+        { "text": "2 Eier" },
+        { "text": "3 EL Mehl" },
+        { "text": "2 EL Butter" },
+        { "text": "100 ml Milch" },
+        { "text": "1 Prise Muskat" },
+        { "text": "Rapsöl zum Braten" },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Kartoffeln schälen und in Wasser 20 Min. weich kochen. Lauch in Ringe schneiden und in 1 EL Butter 5 Min. weich dünsten.",
+        "Sellerie schälen, in 1 cm dicke Scheiben schneiden und in ungesalzenem Wasser 8 Min. bissfest vorgaren. Gut abtropfen lassen.",
+        "Kartoffeln abgießen und mit Lauch, warmer Milch, restlicher Butter und Muskat stampfen.",
+        "Selleriescheiben salzen und pfeffern, in Mehl, verquirltem Ei und Paniermehl wenden und in reichlich Öl je Seite 3 Min. goldbraun braten. Dabei die Pfanne leicht schwenken.",
+        "Den Stampf salzen und alles mit Zitronenspalten servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzenen Kartoffel-Lauch-Stampf und vorgegarte, unpanierte Selleriestreifen geben – die Panade ist für Babys zu hart.",
+      "kniff": "Sellerie vorgaren: Sonst ist die Panade schwarz, bevor die Knolle weich ist. In reichlich Fett und mit leichtem Schwenken der Pfanne wirft die Panade Wellen und löst sich vom Schnitzel – so wie beim Wiener Schnitzel."
+    },
+    {
+      "id": "dez_w3_3", "day": 3, "label": "Alltag", "type": "fleisch", "time": 80,
+      "title": "Hühner-Nudelsuppe mit Lauch aus selbstgekochter Brühe",
+      "ingredients": [
+        { "text": "Knochen und Fleisch von Tag 1" },
+        { "text": "1 Stange Lauch", "use": "lauch", "amount": 1 },
+        { "text": "100 g Knollensellerie", "use": "sellerie", "amount": 0.1 },
+        { "text": "150 g Suppennudeln", "use": "suppennudeln", "amount": 150 },
+        { "text": "1 Zwiebel (mit Schale)" },
+        { "text": "2 Lorbeerblätter" },
+        { "text": "5 Pfefferkörner", "notForBaby": true },
+        { "text": "Salz", "notForBaby": true }
+      ],
+      "steps": [
+        "Knochen, halbierte Zwiebel mit Schale, Selleriereste und das grüne Lauchende mit Lorbeer und Pfefferkörnern in 1,5 l kaltem Wasser aufsetzen. Langsam aufkochen, Schaum abschöpfen und 60 Min. leise simmern lassen – nicht sprudelnd kochen.",
+        "Die Brühe durch ein Sieb gießen. Den weißen Lauch in Ringe und den Sellerie in kleine Würfel schneiden.",
+        "Lauch, Sellerie und Nudeln in der Brühe 8 Min. garen. Das Fleisch von Tag 1 zupfen und darin erhitzen, bis es dampfend heiß ist.",
+        "Mit Salz abschmecken."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Die ungesalzene Suppe abnehmen, Nudeln, Gemüse und fein gezupftes Fleisch herausfischen und leicht zerdrücken. Mit etwas Brühe anfeuchten.",
+      "kniff": "Brühe kalt aufsetzen und nur simmern lassen: Dann lösen sich Eiweiß und Gelatine langsam, und die Brühe bleibt klar. Sprudelndes Kochen macht sie trüb. Die Zwiebelschale färbt sie goldgelb."
+    },
+    {
+      "id": "dez_w3_4", "day": 4, "label": "Highlight", "type": "veggie", "time": 70,
+      "title": "Kartoffel-Lauch-Gratin mit Sellerie & Bergkäse-Kruste",
+      "ingredients": [
+        { "text": "500 g Kartoffeln", "use": "kartoffeln", "amount": 500 },
+        { "text": "200 g Knollensellerie", "use": "sellerie", "amount": 0.2 },
+        { "text": "1 Stange Lauch", "use": "lauch", "amount": 1 },
+        { "text": "200 g Sahne", "use": "sahne", "amount": 200 },
+        { "text": "120 g Bergkäse", "use": "kaese", "amount": 120, "notForBaby": true },
+        { "text": "200 ml Milch" },
+        { "text": "1 Knoblauchzehe" },
+        { "text": "1 Prise Muskat" },
+        { "text": "1 EL Butter" },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Ofen auf 180 °C Ober-/Unterhitze vorheizen. Kartoffeln und Sellerie schälen und in 3 mm dünne Scheiben hobeln, nicht waschen. Lauch in Ringe schneiden.",
+        "Sahne und Milch mit dem angedrückten Knoblauch und Muskat aufkochen.",
+        "Eine Auflaufform mit Butter einfetten. Kartoffeln, Sellerie und Lauch dachziegelartig einschichten, dabei salzen und pfeffern. Die heiße Sahne-Milch angießen.",
+        "Mit Käse bestreuen und 45 Min. backen, bis die Oberfläche goldbraun ist und ein Messer ohne Widerstand hineingleitet.",
+        "Vor dem Anschneiden 10 Min. ruhen lassen."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Für das Baby eine kleine ofenfeste Tasse mit ein paar Scheiben und etwas Sahne-Milch füllen – ohne Salz und mit nur ein paar Krümeln Käse – und mitbacken.",
+      "kniff": "Die Kartoffeln nach dem Schneiden nicht waschen: Ihre Stärke bindet die Sahne. Heiße Flüssigkeit verkürzt die Backzeit, und die Ruhezeit lässt das Gratin fest werden, damit es sich sauber schneiden lässt."
+    },
+    {
+      "id": "dez_w3_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 25,
+      "title": "Bauernfrühstück mit Käse",
+      "ingredients": [
+        { "text": "300 g Kartoffeln", "use": "kartoffeln", "amount": 300 },
+        { "text": "80 g Bergkäse", "use": "kaese", "amount": 80, "notForBaby": true },
+        { "text": "5 Eier" },
+        { "text": "3 EL Milch" },
+        { "text": "1 Zwiebel" },
+        { "text": "Gratin-Reste (optional)" },
+        { "text": "2 EL Rapsöl" },
+        { "text": "Salz, Pfeffer", "notForBaby": true }
+      ],
+      "steps": [
+        "Kartoffeln schälen, in dünne Scheiben schneiden und in einer großen Pfanne mit Öl zugedeckt 8 Min. braten, dann offen weitere 7 Min., bis sie goldbraun sind.",
+        "Zwiebel würfeln und 3 Min. mitbraten. Eventuelle Gratin-Reste in Stücken dazugeben.",
+        "Eier mit Milch verquirlen, darübergießen und bei kleiner Hitze stocken lassen.",
+        "Käse darüberstreuen, zugedeckt schmelzen lassen, salzen und pfeffern."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ein Stück vor dem Käse und dem Salz herausnehmen. Das Ei muss ganz durchgestockt sein. In Streifen schneiden.",
+      "kniff": "Bratkartoffeln aus rohen Kartoffeln brauchen erst den Deckel, damit sie durchgaren, und dann offene Hitze, damit sie knusprig werden. Erst ganz am Ende salzen, sonst ziehen sie Wasser."
+    }
+  ]
+}
