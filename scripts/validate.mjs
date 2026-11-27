@@ -78,7 +78,10 @@ for (const weekId of plan.weeks) {
     else if (it.used === 0) err(where, 'wird in keinem Rezept verwendet');
     else if (it.kind === 'shopping' && it.used < it.amount * 0.75) warn(where, `nur ${+it.used.toFixed(2)} von ${it.amount} ${it.unit} verplant (Rest?)`);
   }
-  totals.push(`${weekId.padEnd(7)} ${sum.toFixed(2).padStart(6)} € Einkauf  ≈ ${(sum / plan.portionsPerWeek).toFixed(2)} € / Portion`);
+  const bio = (w.shopping || []).reduce((s, i) => s + i.price * ((plan.bioFactor || {})[i.section] || 1.5), 0);
+  const r = plan.priceRange || { low: 0.9, high: 1.15 };
+  const span = x => `${Math.floor(x * r.low)}–${Math.ceil(x * r.high)} €`;
+  totals.push(`${weekId.padEnd(7)} ca. ${span(sum).padEnd(9)} mit Bio ca. ${span(bio)}`);
 }
 
 // Offline-Liste im Service Worker muss alle Wochen enthalten

@@ -3,7 +3,7 @@
  * So kommen neue Rezepte und App-Updates sofort an, und offline läuft alles aus dem Cache.
  * VERSION nur erhöhen, wenn sich die Liste der Dateien unten ändert.
  */
-const VERSION = 'v3.1.0';
+const VERSION = 'v3.2.0';
 const CACHE = `wochentopf-${VERSION}`;
 const WEEKS = [
   'nov_w1', 'nov_w2', 'nov_w3', 'nov_w4',

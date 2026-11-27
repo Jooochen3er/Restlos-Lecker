@@ -2,7 +2,7 @@
   "version": 2,
   "household": "2 Erwachsene + 1 Baby (10–12 Monate)",
   "portionsPerWeek": 10,
-  "priceNote": "Preise sind Schätzwerte für REWE/Edeka-Eigenmarken (ja!, Gut & Günstig), Stand Herbst 2026. Bei Aldi/Lidl meist 10–20 % günstiger.",
+  "priceNote": "Grobe Schätzung auf Basis von Supermarkt-Eigenmarken (Stand Herbst 2026). Beim Discounter oft günstiger; mit Bio, Markenware oder Sonderwünschen entsprechend teurer – jede und jeder kauft, wie es passt.",
   "sections": [
     "Obst & Gemüse",
     "Kühlregal",
@@ -12,33 +12,123 @@
     "Trockenware & Konserven"
   ],
   "basePantry": [
-    { "id": "salz", "name": "Jodsalz" },
-    { "id": "pfeffer", "name": "Schwarzer Pfeffer (Mühle)" },
-    { "id": "rapsoel", "name": "Rapsöl" },
-    { "id": "olivenoel", "name": "Olivenöl" },
-    { "id": "butter", "name": "Butter" },
-    { "id": "eier", "name": "Eier (10 Stück)" },
-    { "id": "milch", "name": "Milch" },
-    { "id": "mehl", "name": "Mehl (Type 405)" },
-    { "id": "zwiebeln", "name": "Zwiebeln" },
-    { "id": "knoblauch", "name": "Knoblauch" },
-    { "id": "senf", "name": "Mittelscharfer Senf" },
-    { "id": "bruehe", "name": "Gemüsebrühe (Pulver oder Paste)" },
-    { "id": "sojasauce", "name": "Helle Sojasauce" },
-    { "id": "tomatenmark", "name": "Tomatenmark" },
-    { "id": "balsamico", "name": "Balsamico-Essig" },
-    { "id": "honig", "name": "Honig" },
-    { "id": "zucker", "name": "Zucker" },
-    { "id": "muskat", "name": "Muskatnuss" },
-    { "id": "kraeuter", "name": "Getrocknete Kräuter (Thymian, Oregano)" },
-    { "id": "paprika", "name": "Paprikapulver edelsüß" },
-    { "id": "kreuzkuemmel", "name": "Kreuzkümmel (gemahlen)" },
-    { "id": "lorbeer", "name": "Lorbeerblätter" }
+    {
+      "id": "salz",
+      "name": "Jodsalz"
+    },
+    {
+      "id": "pfeffer",
+      "name": "Schwarzer Pfeffer (Mühle)"
+    },
+    {
+      "id": "rapsoel",
+      "name": "Rapsöl"
+    },
+    {
+      "id": "olivenoel",
+      "name": "Olivenöl"
+    },
+    {
+      "id": "butter",
+      "name": "Butter"
+    },
+    {
+      "id": "eier",
+      "name": "Eier (10 Stück)"
+    },
+    {
+      "id": "milch",
+      "name": "Milch"
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl (Type 405)"
+    },
+    {
+      "id": "zwiebeln",
+      "name": "Zwiebeln"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauch"
+    },
+    {
+      "id": "senf",
+      "name": "Mittelscharfer Senf"
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe (Pulver oder Paste)"
+    },
+    {
+      "id": "sojasauce",
+      "name": "Helle Sojasauce"
+    },
+    {
+      "id": "tomatenmark",
+      "name": "Tomatenmark"
+    },
+    {
+      "id": "balsamico",
+      "name": "Balsamico-Essig"
+    },
+    {
+      "id": "honig",
+      "name": "Honig"
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker"
+    },
+    {
+      "id": "muskat",
+      "name": "Muskatnuss"
+    },
+    {
+      "id": "kraeuter",
+      "name": "Getrocknete Kräuter (Thymian, Oregano)"
+    },
+    {
+      "id": "paprika",
+      "name": "Paprikapulver edelsüß"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "name": "Kreuzkümmel (gemahlen)"
+    },
+    {
+      "id": "lorbeer",
+      "name": "Lorbeerblätter"
+    }
   ],
   "weeks": [
-    "nov_w1", "nov_w2", "nov_w3", "nov_w4",
-    "dez_w1", "dez_w2", "dez_w3", "dez_w4",
-    "jan_w1", "jan_w2", "jan_w3", "jan_w4",
-    "feb_w1", "feb_w2", "feb_w3", "feb_w4"
-  ]
+    "nov_w1",
+    "nov_w2",
+    "nov_w3",
+    "nov_w4",
+    "dez_w1",
+    "dez_w2",
+    "dez_w3",
+    "dez_w4",
+    "jan_w1",
+    "jan_w2",
+    "jan_w3",
+    "jan_w4",
+    "feb_w1",
+    "feb_w2",
+    "feb_w3",
+    "feb_w4"
+  ],
+  "priceRange": {
+    "low": 0.9,
+    "high": 1.15
+  },
+  "bioFactor": {
+    "Obst & Gemüse": 1.5,
+    "Kühlregal": 1.5,
+    "Fleisch & Fisch": 2.2,
+    "Tiefkühl": 1.8,
+    "Brot & Backwaren": 1.3,
+    "Trockenware & Konserven": 1.4
+  }
 }

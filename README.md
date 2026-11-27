@@ -39,7 +39,8 @@ und `http://localhost:8000` öffnen.
 
 Jede Woche ist eine JSON-Datei in `data/weeks/`. Wichtige Felder:
 
-- `shopping` / `pantry`: Was gekauft wird, mit `amount` + `unit` (Menge zum Nachrechnen), `price` (Schätzung in €) und `section` (Abteilung im Laden). Optional `store` (Lagerhinweis, z. B. einfrieren) und `tip` (Spartipp).
+- `shopping` / `pantry`: Was gekauft wird, mit `amount` + `unit` (Menge zum Nachrechnen), `price` und `section` (Abteilung im Laden). Optional `store` (Lagerhinweis, z. B. einfrieren) und `tip` (Spartipp).
+- `price` ist nur die Rechenbasis und wird nicht angezeigt. Die App zeigt pro Woche eine grobe Spanne (`priceRange` in `plan.json`) und eine Bio-Spanne (Aufschläge je Abteilung unter `bioFactor`).
 - `meals[].ingredients`: `use` + `amount` verweisen auf einen Einkauf. Daraus prüft das Skript, ob die Mengen aufgehen. `notForBaby: true` markiert Zutaten blau.
 - `meals[].babyAfterStep`: Nach welchem Schritt die Baby-Portion abgenommen wird (0 = Baby kocht separat).
 - `meals[].id` bleibt immer `woche_1` bis `woche_5` – daran hängen Bewertungen und „gekocht“.

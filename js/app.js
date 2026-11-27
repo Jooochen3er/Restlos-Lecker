@@ -5,7 +5,7 @@
 'use strict';
 
 const STORE_KEY = 'wochentopf.v2'; // interner Name bleibt, damit gespeicherte Daten erhalten bleiben
-const APP_VERSION = '3.1.0';
+const APP_VERSION = '3.2.0';
 const TAGS = ['😋 Geschmacks-Hit', '🧘 Entspannt gekocht', '⚡ Ruckzuck fertig', '👶 Baby-Liebling'];
 const MONTH_SHORT = { 1: 'Jan', 2: 'Feb', 3: 'Mär', 4: 'Apr', 5: 'Mai', 6: 'Jun', 7: 'Jul', 8: 'Aug', 9: 'Sep', 10: 'Okt', 11: 'Nov', 12: 'Dez' };
 const TYPE = { veggie: ['🥕', 'Veggie'], fleisch: ['🥩', 'Fleisch'], fisch: ['🐟', 'Fisch'] };
@@ -13,7 +13,6 @@ const TYPE = { veggie: ['🥕', 'Veggie'], fleisch: ['🥩', 'Fleisch'], fisch: 
 const $ = (sel, el = document) => el.querySelector(sel);
 const $$ = (sel, el = document) => Array.from(el.querySelectorAll(sel));
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const euro = n => n.toLocaleString('de-DE', { style: 'currency', currency: 'EUR' });
 const icon = (id, cls = 'icon') => `<svg class="${cls}" aria-hidden="true"><use href="#i-${id}"/></svg>`;
 const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function vibe(p) { try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) { /* egal */ } }
@@ -88,7 +87,16 @@ function weekForDate(d = new Date()) {
   return weeks.find(w => w.monthNum === month && w.week === wk) || null;
 }
 const week = () => weekById[state.selectedWeek] || weeks[0];
+// Preise in den Daten sind nur die Rechenbasis – angezeigt wird eine grobe Spanne.
 const weekCost = w => w.shopping.reduce((s, i) => s + i.price, 0);
+const weekCostBio = w => w.shopping.reduce((s, i) => s + i.price * ((plan.bioFactor || {})[i.section] || 1.5), 0);
+function priceSpan(sum) {
+  const r = plan.priceRange || { low: 0.9, high: 1.15 };
+  let lo = Math.floor(sum * r.low);
+  let hi = Math.ceil(sum * r.high);
+  if (hi - lo < 2) hi = lo + 2;
+  return `${lo}–${hi} €`;
+}
 
 function orderedMeals(w) {
   const ids = (state.order[w.id] || []).filter(id => w.meals.some(m => m.id === id));
@@ -143,8 +151,8 @@ function renderWeekHead() {
     <h1 class="h1" id="weekTitle">${esc(w.title)}</h1>
     <p class="lead">${esc(w.intro)}</p>
     <div class="week-stats">
-      <span class="stat">🛒 ca. ${euro(cost)}</span>
-      <span class="stat">≈ ${euro(cost / plan.portionsPerWeek)} pro Portion</span>
+      <span class="stat">🛒 ca. ${priceSpan(cost)}</span>
+      <span class="stat">🌱 mit Bio ca. ${priceSpan(weekCostBio(w))}</span>
       <span class="stat">✓ ${cookedCount} von ${w.meals.length} gekocht</span>
     </div>`;
 }
@@ -450,8 +458,6 @@ function renderShopping() {
   const pantry = state.pantry[w.id] || {};
   const items = shoppingItems(w);
   const doneCount = items.filter(i => checked[i.key]).length;
-  const total = items.reduce((s, i) => s + (i.price || 0), 0);
-  const open = items.filter(i => !checked[i.key]).reduce((s, i) => s + (i.price || 0), 0);
   const sections = [...plan.sections, 'Grundvorrat'];
 
   const groups = sections.map(sec => {
@@ -469,7 +475,6 @@ function renderShopping() {
               ${i.store ? `<span class="item-note store">❄️ ${esc(i.store)}</span>` : ''}
               ${i.tip ? `<span class="item-note">💡 ${esc(i.tip)}</span>` : ''}
             </span>
-            ${i.price ? `<span class="item-price">${euro(i.price)}</span>` : ''}
           </button>
         </div>
       </div>`).join('');
@@ -504,7 +509,7 @@ function renderShopping() {
         <button class="share-btn" data-action="share">${icon('share')} Teilen</button>
       </div>
       <div class="progress" aria-hidden="true"><span style="width:${items.length ? (doneCount / items.length) * 100 : 0}%"></span></div>
-      <p class="small">${doneCount} von ${items.length} erledigt · gesamt ca. ${euro(total)}${doneCount && open ? ` · noch ca. ${euro(open)}` : ''}</p>
+      <p class="small">${doneCount} von ${items.length} erledigt · Wocheneinkauf ca. ${priceSpan(weekCost(w))}, mit Bio ca. ${priceSpan(weekCostBio(w))}</p>
       <p class="small" style="margin-top:4px">Antippen oder nach rechts wischen zum Abhaken.</p>
       ${groups}
     </div>
@@ -551,8 +556,7 @@ async function shareList() {
     const list = items.filter(i => i.section === sec);
     if (list.length) text += `\n${sec}:\n` + list.map(i => `- ${i.name}${i.qty ? ' – ' + i.qty : ''}`).join('\n') + '\n';
   });
-  const sum = items.reduce((s, i) => s + (i.price || 0), 0);
-  text += `\nca. ${euro(sum)} (Schätzung)`;
+  text += `\nWocheneinkauf ca. ${priceSpan(weekCost(w))} (grobe Schätzung)`;
   if (navigator.share) {
     try { await navigator.share({ title: 'Einkaufsliste', text }); return; }
     catch (e) { if (e && e.name === 'AbortError') return; }
@@ -679,7 +683,7 @@ async function renderInfo() {
         <li>Eingefrorenes Fleisch und Fisch immer im Kühlschrank auftauen, nicht bei Zimmertemperatur.</li>
       </ul>
       <h3>Preise</h3>
-      <p>${esc(plan.priceNote)} Grundvorrat ist nicht eingerechnet. Eine Portion heißt hier: ein Erwachsener, ein Abend – das Baby isst mit.</p>
+      <p>${esc(plan.priceNote)} Der Grundvorrat ist nicht eingerechnet. Ein Wocheneinkauf reicht für 5 Abende mit 2 Erwachsenen, das Baby isst mit.</p>
     </div>
     <div class="card panel prose">
       <h3 style="margin-top:0">Deine Daten</h3>

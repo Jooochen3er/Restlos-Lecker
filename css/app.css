@@ -191,7 +191,6 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 .item-qty { color: var(--muted); font-weight: 400; }
 .item-note { display: block; font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
 .item-note.store { color: var(--fish); }
-.item-price { font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .pantry-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 2px; }
 .seg { display: inline-flex; border: 1.5px solid var(--border); border-radius: 12px; overflow: hidden; flex-shrink: 0; }
 .seg button { padding: 8px 10px; font-size: 0.8rem; font-weight: 700; color: var(--muted); min-height: 38px; }
