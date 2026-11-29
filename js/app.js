@@ -5,7 +5,7 @@
 'use strict';
 
 const STORE_KEY = 'wochentopf.v2';
-const APP_VERSION = '5.1.0';
+const APP_VERSION = '5.1.1';
 const BASE_PERSONS = 2;
 const TAGS = ['😋 Geschmacks-Hit', '🧘 Entspannt gekocht', '⚡ Ruckzuck fertig', '👶 Baby-Liebling'];
 const MONTH_LONG = { 1: 'Januar', 2: 'Februar', 3: 'März', 4: 'April', 5: 'Mai', 6: 'Juni', 7: 'Juli', 8: 'August', 9: 'September', 10: 'Oktober', 11: 'November', 12: 'Dezember' };
@@ -359,7 +359,6 @@ function renderWeekHead() {
       <span class="stat">✓ ${cookedCount} von ${w.meals.length} gekocht</span>
       ${S().veggie ? '<span class="stat stat-veggie">🌱 vegetarisch</span>' : ''}
       ${affected ? `<span class="stat stat-warn">⚠️ ${affected} von 5 mit euren Allergenen</span>` : ''}
-      <button class="stat stat-btn" data-print>🖨️ Wochenplan drucken</button>
     </div>
     ${remindersHTML(w)}`;
 }
@@ -499,7 +498,6 @@ function initSortable(el, w) {
 function onWeekHeadClick(e) {
   const p = e.target.closest('[data-persons]');
   if (p) { changePersons(+p.dataset.persons); return; }
-  if (e.target.closest('[data-print]')) { printWeek(); return; }
   const r = e.target.closest('[data-reminder]');
   if (r) {
     const w = week();
@@ -754,7 +752,6 @@ function renderShopping() {
       <div class="panel-head">
         <h2 class="h2">Einkaufsliste</h2>
         <span class="row-btns" style="margin:0">
-          <button class="icon-btn" data-print aria-label="Wochenplan drucken">🖨️</button>
           <button class="share-btn" data-action="share">${icon('share')} Teilen</button>
         </span>
       </div>
@@ -819,7 +816,6 @@ async function shareList() {
   }
 }
 function onShoppingClick(e) {
-  if (e.target.closest('[data-print]')) { printWeek(); return; }
   const r = e.target.closest('[data-reminder]');
   if (r) { onWeekHeadClick(e); renderShopping(); return; }
   const btn = e.target.closest('[data-action]');
@@ -951,31 +947,6 @@ function openMeal(id) {
   if (card) card.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' });
 }
 
-/* ---------- Drucken ---------- */
-function printWeek() {
-  const w = week();
-  const items = shoppingItems(w);
-  const meals = orderedMeals(w);
-  const rem = activeShopping(w).filter(i => i.store && !i.isVeggie).map(i => `❄️ ${i.name}: ${i.store}`);
-  $('#print').innerHTML = `
-    <h1>Restlos Lecker · ${esc(w.month)}, Woche ${w.week}</h1>
-    <h2>${esc(w.title)}</h2>
-    <p>Für ${S().persons} ${S().persons === 1 ? 'Erwachsenen' : 'Erwachsene'}${babyOn() ? ' + ' + esc(stage().label) : ''}${S().veggie ? ' · vegetarisch' : ''} · Einkauf ca. ${priceSpan(weekCost(w))}</p>
-    <div class="print-cols">
-      <section>
-        <h3>Wochenplan</h3>
-        <ol class="print-meals">${meals.map(m => `<li><b>Tag ${m.day}</b> · ${esc(m.title)} <span>(${m.time} Min.)</span></li>`).join('')}</ol>
-        ${rem.length ? `<h3>Nicht vergessen</h3><ul>${rem.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
-        <h3>Vorrat prüfen</h3><ul>${w.pantry.map(p => `<li>☐ ${esc(p.name)} (${esc(p.qty)})</li>`).join('')}</ul>
-      </section>
-      <section>
-        <h3>Einkaufsliste</h3>
-        ${plan.sections.map(sec => { const l = items.filter(i => i.section === sec); return l.length ? `<h4>${esc(sec)}</h4><ul>${l.map(i => `<li>☐ ${esc(i.name)}${i.qty ? ' – ' + esc(i.qty) : ''}</li>`).join('')}</ul>` : ''; }).join('')}
-      </section>
-    </div>`;
-  window.print();
-}
-
 /* ---------- Einführung ---------- */
 const INTRO = [
   ['🍲', 'Willkommen bei Restlos Lecker', 'Einmal einkaufen, fünf Abende kochen: Für jede Woche im Jahr gibt es einen saisonalen Plan für die ganze Familie – günstig und so geplant, dass kaum etwas übrig bleibt.'],
@@ -1068,7 +1039,6 @@ async function renderInfo() {
         <li><b>Kochmodus:</b> Schritte antippen zum Abhaken, Zeitangaben starten einen Timer, „Bildschirm anlassen“ hält das Handy wach.</li>
         <li><b>Gekocht:</b> Nach dem Essen „Gericht gekocht“ tippen und bewerten. „Nochmal kochen“ setzt ein Rezept zurück, die Bewertung bleibt.</li>
         <li><b>Kniffe:</b> Alle Küchen-Kniffe und Grundtechniken findest du im Tab „Kniffe“ – zum Nachlesen und Abhaken.</li>
-        <li><b>Drucken:</b> Der Wochenplan mit Einkaufsliste passt auf eine Seite für die Kühlschranktür.</li>
         <li><b>Reihenfolge ändern:</b> Rezept am Griff ⋮⋮ gedrückt halten und verschieben.</li>
       </ul>
       <div class="row-btns"><button class="tool-btn" data-action="intro">👋 Einführung nochmal ansehen</button></div>
