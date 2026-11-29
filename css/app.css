@@ -314,11 +314,10 @@ details.base[open] summary .chev { transform: rotate(180deg); }
 .rem-text { flex: 1; }
 .rem-done { flex-shrink: 0; padding: 7px 10px; border-radius: 10px; background: var(--fish); color: #fff; font-weight: 700; font-size: 0.8rem; }
 
-/* Wochenkopf: Personen, Drucken, Hinweise */
+/* Wochenkopf: Personen, Hinweise */
 .stat.persons { padding: 2px; gap: 2px; }
 .stat.persons button { width: 34px; height: 34px; border-radius: 9px; font-size: 1.15rem; font-weight: 800; color: var(--heading); }
 .stat.persons span { padding: 0 4px; }
-.stat-btn { cursor: pointer; }
 .stat-warn { background: var(--warn-100); border-color: var(--warn); color: var(--warn); }
 .stat-veggie { background: var(--green-100); color: var(--green-700); }
 .badge-warn { background: var(--warn-100); color: var(--warn); }
@@ -351,23 +350,6 @@ details.base[open] summary .chev { transform: rotate(180deg); }
 .switch span:first-child { position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: var(--card); box-shadow: 0 1px 3px rgba(0,0,0,0.25); transition: transform 0.2s; }
 .switch[aria-checked="true"] { background: var(--green-700); border-color: var(--green-700); }
 .switch[aria-checked="true"] span:first-child { transform: translateX(22px); }
-
-/* Druckansicht */
-#print { display: none; }
-@media print {
-  body > *:not(#print) { display: none !important; }
-  body { background: #fff; padding: 0; color: #000; }
-  #print { display: block; font-family: var(--sans); font-size: 10.5pt; color: #000; }
-  #print h1 { font-family: var(--slab); font-size: 16pt; margin-bottom: 2pt; }
-  #print h2 { font-size: 13pt; font-weight: 700; margin-bottom: 4pt; }
-  #print h3 { font-size: 11pt; margin: 10pt 0 4pt; border-bottom: 1px solid #999; }
-  #print h4 { font-size: 10pt; margin: 6pt 0 2pt; }
-  #print ul, #print ol { padding-left: 16pt; }
-  #print li { margin-bottom: 2pt; }
-  #print ul li { list-style: none; margin-left: -12pt; }
-  .print-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18pt; }
-  @page { margin: 14mm; }
-}
 
 /* Dunkles Design */
 :root[data-theme="dark"] {
