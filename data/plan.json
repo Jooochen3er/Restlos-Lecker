@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "household": "2 Erwachsene + 1 Baby (10–12 Monate)",
+  "household": "2 Erwachsene + 1 Baby",
   "portionsPerWeek": 10,
   "priceNote": "Grobe Schätzung auf Basis von Supermarkt-Eigenmarken (Stand Herbst 2026). Beim Discounter oft günstiger; mit Bio, Markenware oder Sonderwünschen entsprechend teurer – jede und jeder kauft, wie es passt.",
   "sections": [
@@ -102,14 +102,6 @@
     }
   ],
   "weeks": [
-    "nov_w1",
-    "nov_w2",
-    "nov_w3",
-    "nov_w4",
-    "dez_w1",
-    "dez_w2",
-    "dez_w3",
-    "dez_w4",
     "jan_w1",
     "jan_w2",
     "jan_w3",
@@ -117,7 +109,47 @@
     "feb_w1",
     "feb_w2",
     "feb_w3",
-    "feb_w4"
+    "feb_w4",
+    "mar_w1",
+    "mar_w2",
+    "mar_w3",
+    "mar_w4",
+    "apr_w1",
+    "apr_w2",
+    "apr_w3",
+    "apr_w4",
+    "mai_w1",
+    "mai_w2",
+    "mai_w3",
+    "mai_w4",
+    "jun_w1",
+    "jun_w2",
+    "jun_w3",
+    "jun_w4",
+    "jul_w1",
+    "jul_w2",
+    "jul_w3",
+    "jul_w4",
+    "aug_w1",
+    "aug_w2",
+    "aug_w3",
+    "aug_w4",
+    "sep_w1",
+    "sep_w2",
+    "sep_w3",
+    "sep_w4",
+    "okt_w1",
+    "okt_w2",
+    "okt_w3",
+    "okt_w4",
+    "nov_w1",
+    "nov_w2",
+    "nov_w3",
+    "nov_w4",
+    "dez_w1",
+    "dez_w2",
+    "dez_w3",
+    "dez_w4"
   ],
   "priceRange": {
     "low": 0.9,
@@ -130,5 +162,77 @@
     "Tiefkühl": 1.8,
     "Brot & Backwaren": 1.3,
     "Trockenware & Konserven": 1.4
-  }
+  },
+  "basics": [
+    {
+      "id": "saeure",
+      "title": "Fad? Erst Säure, dann Salz",
+      "text": "Schmeckt ein Gericht flach, fehlt oft Säure statt Salz. Ein Spritzer Zitrone, ein Schuss Essig oder ein Klecks Joghurt hebt alle Aromen. Gerade wenn für das Baby wenig gesalzen wird, ist das der wichtigste Trick am Familientisch."
+    },
+    {
+      "id": "umami",
+      "title": "Geschmack ohne Salz: Umami",
+      "text": "Röstaromen und Umami machen Essen herzhaft, ohne dass mehr Salz nötig ist: Tomatenmark kurz im Fett anrösten, Pilze trocken bräunen, Zwiebeln langsam karamellisieren und ein Stück Hartkäserinde in Suppen mitkochen."
+    },
+    {
+      "id": "mise",
+      "title": "Mise en place – erst schneiden, dann kochen",
+      "text": "Profis bereiten alles vor, bevor der Herd angeht: Gemüse schneiden, Gewürze bereitstellen, Topf aufsetzen. Das ist der eigentliche Gastro-Trick gegen Stress – nichts brennt an, weil man noch eine Zwiebel suchen muss."
+    },
+    {
+      "id": "zwiebel",
+      "title": "Zwiebeln würfeln wie Profis",
+      "text": "Zwiebel halbieren, die Wurzel dranlassen. Erst waagerecht, dann senkrecht bis kurz vor die Wurzel einschneiden und dann quer würfeln – die Wurzel hält alles zusammen. Ein scharfes Messer tränt weniger, weil es weniger Zellen zerquetscht."
+    },
+    {
+      "id": "kralle",
+      "title": "Der Krallengriff",
+      "text": "Beim Schneiden die Fingerkuppen der Haltehand einkrümmen wie eine Kralle. Das Messer gleitet an den Fingerknöcheln entlang – so kann man gar nicht in die Fingerspitzen schneiden. Am Anfang langsam üben, die Schnelligkeit kommt von allein."
+    },
+    {
+      "id": "schalenbeutel",
+      "title": "Gemüsereste-Beutel für Brühe",
+      "text": "Einen Gefrierbeutel im Tiefkühler sammeln: Zwiebelschalen, Möhrenenden, Lauchgrün, Selleriereste, Petersilienstiele. Ist er voll, alles mit kaltem Wasser aufsetzen und 45 Minuten leise köcheln – eine kostenlose Gemüsebrühe ohne Salz, auch fürs Baby."
+    },
+    {
+      "id": "kraeuter",
+      "title": "Kräuter retten",
+      "text": "Kräuter, die welk werden, fein hacken, in eine Eiswürfelform füllen und mit Öl aufgießen. Gefroren halten sie Monate. Ein Würfel direkt in die Pfanne – fertig ist der Kräuter-Start für Saucen und Gemüse."
+    },
+    {
+      "id": "flach",
+      "title": "Flach einfrieren, schnell auftauen",
+      "text": "Hack, Fleisch und Reste flach in Gefrierbeuteln einfrieren statt als Klumpen. Sie frieren schneller, lassen sich stapeln und tauen im Kühlschrank in wenigen Stunden statt über Nacht auf. Immer mit Datum beschriften."
+    },
+    {
+      "id": "brot",
+      "title": "Altes Brot wiederbeleben",
+      "text": "Hartes Brot kurz unter den Wasserhahn halten und 5–8 Minuten bei 200 °C in den Ofen legen. Das Wasser wird zu Dampf, die Krume wird wieder weich und die Kruste knusprig. Was trotzdem übrig bleibt, wird zu Croutons, Bröseln oder Knödeln."
+    },
+    {
+      "id": "vorkochen",
+      "title": "Sonntags vorkochen",
+      "text": "Eine Stunde am Wochenende spart unter der Woche viel Zeit: Zwiebeln schneiden, Linsen vorkochen, Gemüse waschen, eine Sauce ansetzen. Gekochten Reis nicht vorkochen – er hält nur einen Tag im Kühlschrank."
+    },
+    {
+      "id": "thermometer",
+      "title": "Kerntemperatur statt Raten",
+      "text": "Ein einfaches Bratenthermometer kostet um die 5 € und nimmt alle Unsicherheit: Hähnchen ist bei 75 °C im Kern durch, Hack und Frikadellen bei 72 °C, Fisch bei 60 °C (fürs Baby ganz durchgaren). Gerade für Kinder ist das sicherer als Schätzen."
+    },
+    {
+      "id": "reste",
+      "title": "Reste sicher aufbewahren",
+      "text": "Gekochtes nicht länger als zwei Stunden bei Zimmertemperatur stehen lassen, schnell abkühlen (flach verteilen) und in den Kühlschrank stellen. Die meisten Reste halten 2–3 Tage, gekochter Reis nur einen. Nur einmal aufwärmen, dann aber richtig heiß."
+    },
+    {
+      "id": "nudelwasser",
+      "title": "Nudelwasser ist flüssiges Gold",
+      "text": "Vor dem Abgießen immer eine Tasse Nudelwasser abschöpfen. Die Stärke darin verbindet Fett und Flüssigkeit zu einer cremigen Sauce, die an den Nudeln haftet – oft besser als Sahne."
+    },
+    {
+      "id": "pfanne",
+      "title": "Die Pfanne richtig heiß",
+      "text": "Röstaromen entstehen erst ab etwa 140 °C. Fleisch, Pilze und Gemüse darum in eine richtig heiße Pfanne geben, nicht zu voll machen und in Ruhe lassen. Wer zu früh rührt oder zu viel auf einmal brät, kocht statt zu braten."
+    }
+  ]
 }

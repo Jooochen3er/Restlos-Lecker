@@ -1,0 +1,440 @@
+{
+  "id": "mai_w3",
+  "month": "Mai",
+  "monthNum": 5,
+  "week": 3,
+  "title": "Gurke, Radieschen & Frikadellen",
+  "intro": "Deutsche Frühlingsküche: Frikadellen mit Gurkensalat, Spinatknödel aus altem Brot und herzhafte Quarkkeulchen zum Reste-Fest.",
+  "shopping": [
+    {
+      "id": "gurke",
+      "name": "Salatgurken",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.18,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "radieschen",
+      "name": "Radieschen",
+      "qty": "2 Bund",
+      "amount": 2,
+      "unit": "Bund",
+      "price": 1.98,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "1,5 kg",
+      "amount": 1500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitrone",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.69,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "quark",
+      "name": "Speisequark",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "reibekaese",
+      "name": "Reibekäse (z. B. Bergkäse)",
+      "qty": "150 g",
+      "amount": 150,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hack",
+      "name": "Rinderhackfleisch",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.49,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Sojahack (trocken)",
+        "qty": "150 g",
+        "price": 1.99,
+        "section": "Trockenware & Konserven",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Sojahack 10 Min. in 300 ml heißem Wasser quellen lassen, gut ausdrücken und dann genau wie Hackfleisch kräftig anbraten. Für Bällchen mit Ei und Paniermehl binden."
+      }
+    },
+    {
+      "id": "knoedelbrot",
+      "name": "Knödelbrot oder altbackene Brötchen",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Brot & Backwaren"
+    },
+    {
+      "id": "spinat",
+      "name": "Blattspinat (TK)",
+      "qty": "750 g",
+      "amount": 750,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Tiefkühl"
+    }
+  ],
+  "pantry": [
+    {
+      "id": "paniermehl",
+      "name": "Paniermehl",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 0.79,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "berglinsen",
+      "name": "Berg- oder Tellerlinsen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "passiert",
+      "name": "Passierte Tomaten",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.69,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "mai_w3_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 40,
+      "title": "Frikadellen mit Gurkensalat & Bratkartoffeln",
+      "ingredients": [
+        {
+          "text": "400 g Rinderhack",
+          "use": "hack",
+          "amount": 400
+        },
+        {
+          "text": "1 Salatgurke",
+          "use": "gurke",
+          "amount": 1
+        },
+        {
+          "text": "800 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 800
+        },
+        {
+          "text": "40 g Paniermehl",
+          "use": "paniermehl",
+          "amount": 40
+        },
+        {
+          "text": "1 Ei"
+        },
+        {
+          "text": "2 Zwiebeln"
+        },
+        {
+          "text": "1 TL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "2 EL Essig, 1 TL Zucker",
+          "notForBaby": true
+        },
+        {
+          "text": "4 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln mit Schale 15 Min. vorkochen, pellen und in Scheiben schneiden.",
+        "Hack mit Ei, Paniermehl, 1 fein gewürfelten Zwiebel und 3 EL Wasser verkneten. Für das Baby 2 kleine Bällchen formen, den Rest mit Senf, Salz und Pfeffer würzen und zu 6 Frikadellen formen.",
+        "Frikadellen in 2 EL Öl je Seite 5 Min. braten, bis sie durch sind. Kartoffeln mit der zweiten Zwiebel im restlichen Öl 10 Min. knusprig braten und salzen.",
+        "Gurke hobeln und mit Essig, Zucker, Salz und Pfeffer anmachen."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Die kleinen, ungewürzten Bällchen gut durchbraten und zerteilen. Bratkartoffeln ohne Salz, Gurke geschält in Stiften.",
+      "kniff": "Etwas Wasser in die Frikadellenmasse macht sie saftig – Paniermehl saugt es auf und gibt es beim Braten wieder ab. Gurkensalat erst kurz vor dem Essen anmachen, sonst zieht er Wasser.",
+      "allergens": [
+        "gluten",
+        "ei",
+        "senf"
+      ]
+    },
+    {
+      "id": "mai_w3_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 40,
+      "title": "Überbackene Spinat-Pfannkuchen mit Tomatensauce",
+      "ingredients": [
+        {
+          "text": "450 g TK-Spinat (aufgetaut)",
+          "use": "spinat",
+          "amount": 450
+        },
+        {
+          "text": "500 g passierte Tomaten",
+          "use": "passiert",
+          "amount": 500
+        },
+        {
+          "text": "100 g Reibekäse",
+          "notForBaby": true,
+          "use": "reibekaese",
+          "amount": 100
+        },
+        {
+          "text": "200 g Mehl"
+        },
+        {
+          "text": "3 Eier"
+        },
+        {
+          "text": "400 ml Milch"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Mehl, Eier und Milch verrühren und 10 Min. ruhen lassen. Ofen auf 200 °C vorheizen.",
+        "Spinat ausdrücken und mit Knoblauch und Muskat 3 Min. dünsten. Tomaten 5 Min. einköcheln.",
+        "Dünne Pfannkuchen backen, mit Spinat füllen und aufrollen. Ein Röllchen fürs Baby ohne Käse in eine kleine Form legen.",
+        "Spinat und Sauce der Erwachsenen salzen. Röllchen in eine Form legen, Sauce darüber, mit Käse bestreuen und 15 Min. überbacken."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Das Baby-Röllchen ohne Käse und Salz in Stücke schneiden – Spinat fürs Baby frisch essen, nicht aufheben.",
+      "kniff": "Pfannkuchen statt Lasagneplatten: Gefüllt und überbacken werden sie zu Cannelloni für Arme. Der Teig ruht, damit das Mehl quillt – dann reißen die dünnen Pfannkuchen nicht.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "mai_w3_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
+      "title": "Bunte Linsen-Bowl mit Gurke, Radieschen & Kräuterquark",
+      "ingredients": [
+        {
+          "text": "200 g Berglinsen",
+          "use": "berglinsen",
+          "amount": 200
+        },
+        {
+          "text": "1 Salatgurke",
+          "use": "gurke",
+          "amount": 1
+        },
+        {
+          "text": "1 Bund Radieschen",
+          "use": "radieschen",
+          "amount": 1
+        },
+        {
+          "text": "250 g Quark",
+          "use": "quark",
+          "amount": 250
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 TL getrocknete Kräuter"
+        },
+        {
+          "text": "3 EL Olivenöl"
+        },
+        {
+          "text": "1 TL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Linsen in 600 ml Wasser 25 Min. bissfest kochen und abgießen.",
+        "Gurke und Radieschen würfeln. Quark mit Kräutern und etwas Milch glattrühren.",
+        "Öl, Zitronensaft, Senf, Salz und Pfeffer verrühren und unter die warmen Linsen mischen.",
+        "Linsen, Gemüse und Quark in Schalen anrichten."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Weiche Linsen mit ungesalzenem Quark verrühren, dazu geschälte, weiche Gurkenstückchen.",
+      "kniff": "Linsen warm marinieren: Sie nehmen das Dressing auf, solange sie warm sind. Berglinsen behalten ihre Form – rote Linsen würden hier zu Brei.",
+      "allergens": [
+        "milch",
+        "senf"
+      ]
+    },
+    {
+      "id": "mai_w3_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 50,
+      "title": "Südtiroler Spinatknödel mit brauner Butter & Bergkäse",
+      "ingredients": [
+        {
+          "text": "250 g Knödelbrot",
+          "use": "knoedelbrot",
+          "amount": 250
+        },
+        {
+          "text": "300 g TK-Spinat",
+          "use": "spinat",
+          "amount": 300
+        },
+        {
+          "text": "50 g Bergkäse",
+          "notForBaby": true,
+          "use": "reibekaese",
+          "amount": 50
+        },
+        {
+          "text": "2 Eier"
+        },
+        {
+          "text": "200 ml Milch"
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "3 EL Mehl"
+        },
+        {
+          "text": "4 EL Butter"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Spinat auftauen, gut ausdrücken und fein hacken. Zwiebel würfeln und in 1 EL Butter dünsten.",
+        "Brot mit warmer Milch übergießen, Eier, Spinat, Zwiebel, Mehl und Muskat zugeben und verkneten. 15 Min. ziehen lassen.",
+        "Zwei kleine Knödel fürs Baby formen. Den Rest salzen und mit nassen Händen 8 Knödel formen.",
+        "In siedendem (nicht kochendem) Wasser 15 Min. ziehen lassen. Restliche Butter nussbraun aufschäumen. Knödel mit brauner Butter und Käse servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Die kleinen, ungesalzenen Knödel ohne Käse zerteilen – weich und gut zu greifen.",
+      "kniff": "Knödel aus altem Brot: Die Restegerichte der Alpen. Das Brot muss gut durchziehen, sonst zerfallen die Knödel. Testknödel zuerst – zerfällt er, etwas Mehl oder Brot nachgeben. Siedendes Wasser, nicht sprudelnd!",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "mai_w3_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
+      "title": "Herzhafte Kartoffel-Quarkkeulchen mit Radieschen-Rohkost",
+      "ingredients": [
+        {
+          "text": "700 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 700
+        },
+        {
+          "text": "250 g Quark",
+          "use": "quark",
+          "amount": 250
+        },
+        {
+          "text": "1 Bund Radieschen",
+          "use": "radieschen",
+          "amount": 1
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Ei"
+        },
+        {
+          "text": "4 EL Mehl"
+        },
+        {
+          "text": "Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln schälen, in Wasser 20 Min. kochen, abgießen und ausdampfen lassen. Durchpressen oder fein stampfen.",
+        "Mit Quark, Ei und Mehl zu einem formbaren Teig verkneten.",
+        "Fürs Baby kleine Taler formen. Den Rest salzen und pfeffern, Keulchen formen und in Öl je Seite 3 Min. goldbraun braten.",
+        "Radieschen raspeln und mit Zitronensaft und Salz anmachen."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Die kleinen, ungesalzenen Taler in Streifen schneiden. Keine rohen Radieschen.",
+      "kniff": "Quarkkeulchen sind eine sächsische Spezialität – meist süß mit Rosinen. Herzhaft mit Radieschen-Rohkost sind sie ein perfektes Abendessen aus Kartoffelresten.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    }
+  ]
+}

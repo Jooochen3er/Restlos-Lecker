@@ -1,0 +1,401 @@
+{
+  "id": "sep_w2",
+  "month": "September",
+  "monthNum": 9,
+  "week": 2,
+  "title": "Äpfel, Lauch & Pilze",
+  "intro": "Erste Herbstwoche: Lauchsuppe, Pilzrahm, Bratwurst mit Apfel, Flammkuchen und Schweizer Älplermagronen. Äpfel aus der Region sind jetzt am günstigsten.",
+  "shopping": [
+    {
+      "id": "aepfel",
+      "name": "Äpfel",
+      "qty": "1 kg (ca. 6 Stück)",
+      "amount": 6,
+      "unit": "Stück",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "lauch",
+      "name": "Lauch",
+      "qty": "3 Stangen",
+      "amount": 3,
+      "unit": "Stangen",
+      "price": 2.37,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "pilze",
+      "name": "Braune Champignons",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, mehligkochend",
+      "qty": "2 kg",
+      "amount": 2000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hartkaese",
+      "name": "Bergkäse oder Hartkäse",
+      "qty": "150 g",
+      "amount": 150,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "bratwurst",
+      "name": "Grobe Bratwurst",
+      "qty": "4 Stück (400 g)",
+      "amount": 4,
+      "unit": "Stück",
+      "price": 3.49,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Vegetarische Bratwürste",
+        "qty": "4 Stück",
+        "price": 2.99,
+        "section": "Kühlregal",
+        "notForBaby": true,
+        "hint": "Vegetarische Bratwurst wie die Wurst verwenden, aber nur kurz braten (3–4 Min.), sie wird sonst trocken."
+      }
+    }
+  ],
+  "pantry": [
+    {
+      "id": "nudeln",
+      "name": "Nudeln (z. B. Penne oder Fusilli)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "sonnenblumenkerne",
+      "name": "Sonnenblumenkerne",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "sep_w2_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
+      "title": "Kartoffel-Lauch-Suppe mit Apfel & gerösteten Kernen",
+      "ingredients": [
+        {
+          "text": "800 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 800
+        },
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
+          "amount": 1
+        },
+        {
+          "text": "1 Apfel",
+          "use": "aepfel",
+          "amount": 1
+        },
+        {
+          "text": "30 g Sonnenblumenkerne",
+          "notForBaby": true,
+          "use": "sonnenblumenkerne",
+          "amount": 30
+        },
+        {
+          "text": "200 ml Milch"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Lauch in Ringe, Kartoffeln in Würfel schneiden. In Butter 4 Min. anschwitzen, 1 l Wasser zugeben und 18 Min. köcheln.",
+        "Milch zugeben und fein pürieren.",
+        "Mit Brühe, Muskat und Salz abschmecken.",
+        "Apfel fein würfeln, Kerne trocken rösten und beides über die Suppe streuen."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Ungesalzene pürierte Suppe mit fein geriebenem Apfel – keine ganzen Kerne.",
+      "kniff": "Ein säuerlicher Apfel auf der cremigen Suppe ist ein Kontrast in Geschmack und Textur. Geröstete Sonnenblumenkerne sind der günstige Ersatz für Pinienkerne.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "sep_w2_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
+      "title": "Bandnudeln mit Pilz-Lauch-Rahm",
+      "ingredients": [
+        {
+          "text": "300 g Nudeln",
+          "use": "nudeln",
+          "amount": 300
+        },
+        {
+          "text": "200 g Champignons",
+          "use": "pilze",
+          "amount": 200
+        },
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
+          "amount": 1
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "40 g Bergkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 40
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Nudeln in ungesalzenem Wasser kochen.",
+        "Pilze in Scheiben schneiden und ohne Fett 5 Min. braun braten. Butter, Lauchringe und Thymian 4 Min. mitdünsten.",
+        "Schmand und 4 EL Nudelwasser einrühren, Nudeln unterheben.",
+        "Salzen, pfeffern und Käse darüberreiben."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Nudeln mit klein geschnittenen Pilzen und Lauch in Rahm, ohne Käse und Salz.",
+      "kniff": "Pilze trocken anbraten: Erst wenn sie gebräunt sind, kommt Fett dazu. So werden sie aromatisch statt gummiartig.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "sep_w2_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 40,
+      "title": "Bratwurst mit Apfel-Zwiebel-Gemüse & Kartoffelstampf",
+      "ingredients": [
+        {
+          "text": "4 grobe Bratwürste",
+          "notForBaby": true,
+          "use": "bratwurst",
+          "amount": 4
+        },
+        {
+          "text": "2 Äpfel",
+          "use": "aepfel",
+          "amount": 2
+        },
+        {
+          "text": "700 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 700
+        },
+        {
+          "text": "2 Zwiebeln"
+        },
+        {
+          "text": "150 ml Milch"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 TL Zucker"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln schälen und 20 Min. garen. Mit warmer Milch, 1 EL Butter und Muskat stampfen.",
+        "Zwiebeln in Ringe, Äpfel in Spalten schneiden und in der restlichen Butter mit Zucker 8 Min. goldbraun schmoren. Fürs Baby Apfelspalten ohne Zucker extra dünsten.",
+        "Bratwürste in einer Pfanne bei mittlerer Hitze 10 Min. rundum braten.",
+        "Stampf salzen und alles zusammen servieren."
+      ],
+      "babyAfterStep": 1,
+      "baby": "Ungesalzenen Kartoffelstampf mit weich gedünstetem Apfel. Keine Bratwurst – sie ist zu salzig.",
+      "kniff": "Bratwurst nicht anstechen und nur bei mittlerer Hitze braten – sonst platzt sie und wird trocken. Apfel und Zwiebel karamellisiert sind die süße Antwort auf die würzige Wurst.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "sep_w2_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 45,
+      "title": "Flammkuchen mit Lauch, Apfel, Pilzen & Schmand",
+      "ingredients": [
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
+          "amount": 1
+        },
+        {
+          "text": "1 Apfel",
+          "use": "aepfel",
+          "amount": 1
+        },
+        {
+          "text": "200 g Champignons",
+          "use": "pilze",
+          "amount": 200
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "50 g Bergkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 50
+        },
+        {
+          "text": "250 g Mehl"
+        },
+        {
+          "text": "125 ml Wasser"
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen mit Blech auf höchster Stufe (250 °C) vorheizen. Mehl, Wasser, Öl und eine Prise Salz zu einem glatten Teig kneten und in 2 Portionen hauchdünn auf Backpapier ausrollen.",
+        "Lauch in feine Ringe, Pilze in Scheiben, Apfel in dünne Spalten schneiden. Fürs Baby Lauch und Apfel extra weich dünsten.",
+        "Schmand mit Salz und Pfeffer verrühren und auf den Teig streichen. Lauch, Pilze und Apfel darauf verteilen, Käse darüber.",
+        "Nacheinander auf dem heißen Blech 8–10 Min. backen, bis der Rand knusprig ist."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Weich gedünsteter Lauch und Apfel mit etwas Schmand auf einem Streifen weichem Teig.",
+      "kniff": "Flammkuchenteig braucht keine Hefe: Mehl, Wasser, Öl, Salz – dafür muss er hauchdünn sein. Das vorgeheizte Blech wirkt wie ein Pizzastein und macht ihn knusprig.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "sep_w2_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
+      "title": "Älplermagronen mit Apfelmus & Röstzwiebeln",
+      "ingredients": [
+        {
+          "text": "500 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 500
+        },
+        {
+          "text": "200 g Nudeln (Hörnchen oder Penne)",
+          "use": "nudeln",
+          "amount": 200
+        },
+        {
+          "text": "60 g Bergkäse, gerieben",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 60
+        },
+        {
+          "text": "2 Äpfel",
+          "use": "aepfel",
+          "amount": 2
+        },
+        {
+          "text": "200 ml Milch"
+        },
+        {
+          "text": "2 Zwiebeln"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Äpfel schälen, würfeln und mit 3 EL Wasser zugedeckt 10 Min. weich kochen, dann grob zu Apfelmus zerdrücken.",
+        "Kartoffeln schälen, in 1,5 cm Würfel schneiden und in einem großen Topf Wasser 5 Min. kochen. Nudeln zugeben und beides zusammen bissfest garen, dann abgießen.",
+        "Milch mit Muskat in den Topf geben, Nudeln und Kartoffeln zurückgeben und 2 Min. sämig rühren.",
+        "Käse unterrühren, salzen und pfeffern. Zwiebeln in Streifen in Butter 10 Min. goldbraun braten und darauf verteilen. Mit dem warmen Apfelmus servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Nudeln und Kartoffeln in Milch vor Käse und Salz abnehmen, Kartoffeln zerdrücken. Mit ungesüßtem Apfelmus, ohne Röstzwiebeln.",
+      "kniff": "Älplermagronen sind das Restegericht der Schweizer Almhütten: Nudeln und Kartoffeln garen im selben Topf, und die Stärke von beiden bindet die Milch zu einer cremigen Sauce. Das Apfelmus dazu ist Pflicht – Süße und Säure gegen den Käse.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    }
+  ]
+}

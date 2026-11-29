@@ -1,0 +1,424 @@
+{
+  "id": "jun_w1",
+  "month": "Juni",
+  "monthNum": 6,
+  "week": 1,
+  "title": "Zucchini, Kohlrabi & Lachs",
+  "intro": "Sommeranfang: Zucchini in drei Varianten, Lachs aus dem Päckchen und eine Carbonara ohne Speck. Der Lachs taut ab Tag 1 abends im Kühlschrank auf.",
+  "shopping": [
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "qty": "1 kg (ca. 3 Stück)",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kohlrabi",
+      "name": "Kohlrabi",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.58,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Neue Kartoffeln",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitronen",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "joghurt",
+      "name": "Naturjoghurt 3,5 %",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hartkaese",
+      "name": "Grana Padano / Hartkäse",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.69,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "lachs",
+      "name": "Lachsfilet (TK)",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 5.99,
+      "section": "Tiefkühl",
+      "store": "An Tag 1 abends in den Kühlschrank legen.",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, in fingerdicke Scheiben schneiden, leicht mehlieren und genau wie den Fisch braten. Zitrone, Butter und Kräuter passen genauso."
+      }
+    }
+  ],
+  "pantry": [
+    {
+      "id": "couscous",
+      "name": "Couscous",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "spaghetti",
+      "name": "Spaghetti",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "bulgur",
+      "name": "Bulgur",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "jun_w1_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
+      "title": "Zucchini-Feta-Puffer (Mücver) mit Knoblauch-Joghurt & Couscous",
+      "ingredients": [
+        {
+          "text": "350 g Zucchini",
+          "use": "zucchini",
+          "amount": 350
+        },
+        {
+          "text": "100 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 100
+        },
+        {
+          "text": "200 g Joghurt",
+          "use": "joghurt",
+          "amount": 200
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "200 g Couscous",
+          "use": "couscous",
+          "amount": 200
+        },
+        {
+          "text": "2 Eier"
+        },
+        {
+          "text": "5 EL Mehl"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 TL getrocknete Kräuter"
+        },
+        {
+          "text": "Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Zucchini grob raspeln, leicht salzen (Baby-Anteil vorher abnehmen), 10 Min. ziehen lassen und kräftig ausdrücken.",
+        "Mit Eiern, Mehl und Kräutern verrühren. Für das Baby 2 kleine Puffer ohne Feta und Salz braten. Feta in die restliche Masse bröseln.",
+        "In Öl handtellergroße Puffer je Seite 3 Min. goldbraun braten. Couscous mit 250 ml kochendem Wasser quellen lassen.",
+        "Joghurt mit geriebenem Knoblauch, Zitronensaft und Salz verrühren und dazu servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Die kleinen, ungesalzenen Puffer ohne Feta gut durchbraten, in Streifen schneiden, mit Joghurt zum Dippen.",
+      "kniff": "Zucchini salzen und ausdrücken: Salz zieht das Wasser heraus. Wer das überspringt, bekommt matschige Puffer. Mücver heißen sie in der Türkei, dort mit frischer Minze und Dill.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "jun_w1_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "fisch",
+      "time": 35,
+      "title": "Zitronen-Lachs im Päckchen mit Zucchini & neuen Kartoffeln",
+      "ingredients": [
+        {
+          "text": "400 g Lachs (aufgetaut)",
+          "use": "lachs",
+          "amount": 400
+        },
+        {
+          "text": "300 g Zucchini",
+          "use": "zucchini",
+          "amount": 300
+        },
+        {
+          "text": "600 g neue Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 TL getrocknete Kräuter"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C vorheizen. Kartoffeln halbieren und in Wasser 10 Min. vorkochen.",
+        "Drei große Stücke Backpapier auslegen. Kartoffeln, Zucchinischeiben und je ein Stück Lachs darauf geben, mit Zitronenscheiben, Butter und Kräutern belegen. Ein Päckchen fürs Baby nicht salzen, die anderen salzen und pfeffern.",
+        "Papier über der Füllung zusammenfalten und die Ränder einrollen, sodass das Päckchen dicht ist.",
+        "Auf einem Blech 18 Min. garen. Am Tisch öffnen."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Das ungesalzene Päckchen: Lachs zerpflücken und auf Gräten prüfen, Kartoffeln und Zucchini zerdrücken.",
+      "kniff": "En papillote – im Päckchen gegart – dämpft der Fisch im eigenen Saft und bleibt besonders saftig. Kein Topf, keine Pfanne, kein Fischgeruch in der Küche. Beim Öffnen am Tisch steigt der Duft auf.",
+      "allergens": [
+        "milch",
+        "fisch"
+      ]
+    },
+    {
+      "id": "jun_w1_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
+      "title": "Spaghetti Carbonara mit Kohlrabi statt Speck",
+      "ingredients": [
+        {
+          "text": "300 g Spaghetti",
+          "use": "spaghetti",
+          "amount": 300
+        },
+        {
+          "text": "1 Kohlrabi",
+          "use": "kohlrabi",
+          "amount": 1
+        },
+        {
+          "text": "60 g Hartkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 60
+        },
+        {
+          "text": "3 Eier + 1 Eigelb"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "Pfeffer",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kohlrabi schälen und in sehr kleine Würfel schneiden. In Butter 8 Min. goldbraun braten.",
+        "Spaghetti in ungesalzenem Wasser kochen, eine Tasse Kochwasser abschöpfen. Fürs Baby Nudeln und Kohlrabi abnehmen und ein Ei 10 Min. hart kochen.",
+        "Eier, Eigelb, fein geriebenen Käse und viel Pfeffer verquirlen.",
+        "Pfanne vom Herd nehmen, Nudeln zum Kohlrabi geben, die Eiermasse mit 4 EL Nudelwasser unterrühren, bis eine cremige Sauce entsteht. Salzen."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Nudeln mit Kohlrabi und einem hart gekochten, klein geschnittenen Ei – die Carbonara-Sauce ist nicht durchgegart und nichts fürs Baby.",
+      "kniff": "Carbonara ohne Rührei: Die Pfanne muss vom Herd. Die Restwärme der Nudeln bindet das Ei zu einer cremigen Sauce, ohne dass es stockt. Gebratener Kohlrabi bringt Biss und leichte Süße statt Speck.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "jun_w1_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 50,
+      "title": "Gefüllte Zucchini-Schiffchen mit Bulgur, Feta & Joghurt",
+      "ingredients": [
+        {
+          "text": "350 g Zucchini (1 große)",
+          "use": "zucchini",
+          "amount": 350
+        },
+        {
+          "text": "150 g Bulgur",
+          "use": "bulgur",
+          "amount": 150
+        },
+        {
+          "text": "100 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 100
+        },
+        {
+          "text": "300 g Joghurt",
+          "use": "joghurt",
+          "amount": 300
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 EL Tomatenmark"
+        },
+        {
+          "text": "1 TL Paprika, 1 TL Kreuzkümmel"
+        },
+        {
+          "text": "2 EL Olivenöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C vorheizen. Zucchini längs halbieren und mit einem Löffel aushöhlen. Das Fruchtfleisch hacken.",
+        "Zwiebel und Zucchinifleisch in Öl 4 Min. braten, Tomatenmark und Gewürze 1 Min. mitrösten. Bulgur und 300 ml Wasser zugeben und zugedeckt 10 Min. quellen lassen.",
+        "Fürs Baby etwas Füllung ohne Feta abnehmen. Den Rest salzen, Feta unterheben, in die Zucchini füllen.",
+        "25 Min. backen. Joghurt mit Zitronensaft verrühren und dazu reichen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Bulgur-Füllung ohne Feta und Salz, dazu weiches Zucchinifleisch und Joghurt.",
+      "kniff": "Nichts wegwerfen: Das ausgehöhlte Fruchtfleisch kommt in die Füllung. Bulgur ist vorgegart und quillt in zehn Minuten – schneller als Reis und mit mehr Biss.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "jun_w1_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 30,
+      "title": "Lauwarmer Kartoffel-Kohlrabi-Salat mit Senf-Dressing & Ei",
+      "ingredients": [
+        {
+          "text": "400 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "1 Kohlrabi",
+          "use": "kohlrabi",
+          "amount": 1
+        },
+        {
+          "text": "40 g Hartkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 40
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "4 Eier"
+        },
+        {
+          "text": "1 TL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "4 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln mit Schale 18 Min. garen. Kohlrabi schälen, in Stifte schneiden und 4 Min. mitgaren. Eier 9 Min. kochen.",
+        "Kartoffeln halbieren.",
+        "Senf, Zitronensaft, Öl, Salz und Pfeffer verrühren und unter das warme Gemüse heben.",
+        "Mit Eiern und gehobeltem Käse servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Kartoffeln, Kohlrabi und Ei vor dem Dressing abnehmen und zerdrücken.",
+      "kniff": "Gemüse im selben Topf: Kohlrabi braucht nur die letzten Minuten bei den Kartoffeln. Senf hält das Dressing zusammen – ohne ihn trennen sich Öl und Säure.",
+      "allergens": [
+        "milch",
+        "ei",
+        "senf"
+      ]
+    }
+  ]
+}

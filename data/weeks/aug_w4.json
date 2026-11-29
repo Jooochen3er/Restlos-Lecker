@@ -1,0 +1,402 @@
+{
+  "id": "aug_w4",
+  "month": "August",
+  "monthNum": 8,
+  "week": 4,
+  "title": "Mangold, Tomaten & Hähnchenschenkel",
+  "intro": "Sommer-Finale: Hähnchen nach Jägerart, Mangold mit Ricotta als Pasta und Galette und Brotsalat aus Resten.",
+  "shopping": [
+    {
+      "id": "mangold",
+      "name": "Mangold",
+      "qty": "1 Bund (ca. 500 g)",
+      "amount": 1,
+      "unit": "Bund",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "tomaten",
+      "name": "Tomaten",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "gurke",
+      "name": "Salatgurke",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.59,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitrone",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.69,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "ricotta",
+      "name": "Ricotta",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.39,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "blaetterteig",
+      "name": "Blätterteig (Kühlregal)",
+      "qty": "1 Rolle (275 g)",
+      "amount": 1,
+      "unit": "Rolle",
+      "price": 1.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "schenkel",
+      "name": "Hähnchenschenkel",
+      "qty": "4 Stück (ca. 1 kg)",
+      "amount": 4,
+      "unit": "Stück",
+      "price": 3.99,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Kichererbsen",
+        "qty": "2 Dosen (je 400 g)",
+        "price": 1.58,
+        "section": "Trockenware & Konserven",
+        "hint": "Statt der Schenkel 1 Dose Kichererbsen abgießen, trocken tupfen und für die letzten 25 Min. mit aufs Blech oder in den Schmortopf geben. Wo am Folgetag Hähnchenreste verwendet werden, die zweite Dose nehmen."
+      }
+    },
+    {
+      "id": "brot",
+      "name": "Ciabatta oder Bauernbrot (gern vom Vortag)",
+      "qty": "1 Stück (ca. 300 g)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Brot & Backwaren"
+    }
+  ],
+  "pantry": [
+    {
+      "id": "nudeln",
+      "name": "Nudeln (z. B. Penne oder Fusilli)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "passiert",
+      "name": "Passierte Tomaten",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.69,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "aug_w4_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 60,
+      "title": "Hähnchenschenkel nach Jägerart (Cacciatora) mit Kartoffeln",
+      "ingredients": [
+        {
+          "text": "4 Hähnchenschenkel",
+          "use": "schenkel",
+          "amount": 4
+        },
+        {
+          "text": "400 g Tomaten",
+          "use": "tomaten",
+          "amount": 400
+        },
+        {
+          "text": "500 g passierte Tomaten",
+          "use": "passiert",
+          "amount": 500
+        },
+        {
+          "text": "700 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 700
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL getrocknete Kräuter"
+        },
+        {
+          "text": "2 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Schenkel trocken tupfen und in einem großen Topf in Öl rundum 8 Min. goldbraun anbraten. Herausnehmen.",
+        "Zwiebel und Knoblauch im Bratfett 3 Min. dünsten. Tomaten würfeln, mit passierten Tomaten, Kräutern und 100 ml Wasser zugeben. Schenkel hineinlegen und zugedeckt 35 Min. schmoren.",
+        "Kartoffeln schälen, würfeln und in Wasser 18 Min. garen.",
+        "Fürs Baby Sauce und hautloses Fleisch abnehmen. Rest salzen und pfeffern. Von einem Schenkel das Fleisch für Tag 3 lösen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Zartes, hautloses Schenkelfleisch fein gezupft mit ungesalzener Tomatensauce und zerdrückten Kartoffeln.",
+      "kniff": "Schmoren mit Knochen: Hähnchenschenkel geben beim langen Schmoren Gelatine ab, die Sauce wird sämig und kräftig. Bei Jägerart kommen in Italien oft noch Pilze und Oliven dazu.",
+      "allergens": []
+    },
+    {
+      "id": "aug_w4_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
+      "title": "Mangold-Ricotta-Pasta mit Zitrone",
+      "ingredients": [
+        {
+          "text": "300 g Nudeln",
+          "use": "nudeln",
+          "amount": 300
+        },
+        {
+          "text": "½ Bund Mangold",
+          "use": "mangold",
+          "amount": 0.5
+        },
+        {
+          "text": "125 g Ricotta",
+          "use": "ricotta",
+          "amount": 125
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "3 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Nudeln in ungesalzenem Wasser kochen, eine Tasse Kochwasser abschöpfen.",
+        "Mangoldstiele in Scheiben, Blätter in Streifen schneiden. Stiele mit Knoblauch in Öl 3 Min. braten, Blätter 1 Min. mitbraten.",
+        "Nudeln, Ricotta und etwas Nudelwasser zugeben und schwenken.",
+        "Mit Zitronenabrieb, -saft, Salz und Pfeffer abschmecken."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Nudeln mit weichem Mangold und Ricotta vor dem Würzen.",
+      "kniff": "Mangold ist der günstige Spinat des Sommers. Die Stiele brauchen länger als die Blätter – darum zuerst. Ricotta und Nudelwasser ergeben eine Sauce ohne Sahne.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "aug_w4_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 30,
+      "title": "Hähnchen-Kartoffel-Zucchini-Pfanne vom Vortag",
+      "ingredients": [
+        {
+          "text": "Hähnchenfleisch von Tag 1"
+        },
+        {
+          "text": "300 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 300
+        },
+        {
+          "text": "500 g Zucchini",
+          "use": "zucchini",
+          "amount": 500
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "3 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln würfeln und in Öl zugedeckt 10 Min. braten, dann offen 5 Min.",
+        "Zwiebel und Zucchini würfeln und mit Paprika 5 Min. mitbraten.",
+        "Hähnchen zupfen und 3 Min. mitbraten, bis es dampfend heiß ist. Fürs Baby abnehmen.",
+        "Salzen und pfeffern."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Weiche Kartoffeln, Zucchini und fein gezupftes Hähnchen ohne Salz.",
+      "kniff": "Gegartes Fleisch nur heiß machen, nicht nochmal garen – sonst wird es trocken und faserig. Darum kommt es ganz zum Schluss in die Pfanne.",
+      "allergens": []
+    },
+    {
+      "id": "aug_w4_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 50,
+      "title": "Mangold-Ricotta-Galette",
+      "ingredients": [
+        {
+          "text": "1 Rolle Blätterteig",
+          "use": "blaetterteig",
+          "amount": 1
+        },
+        {
+          "text": "½ Bund Mangold",
+          "use": "mangold",
+          "amount": 0.5
+        },
+        {
+          "text": "125 g Ricotta",
+          "use": "ricotta",
+          "amount": 125
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "300 g Tomaten",
+          "use": "tomaten",
+          "amount": 300
+        },
+        {
+          "text": "1 Ei"
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "2 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C vorheizen. Zwiebel und Mangold klein schneiden und in Öl 5 Min. braten, bis die Flüssigkeit verdampft ist.",
+        "Ricotta mit Ei, Zitronenabrieb und Muskat verrühren. Fürs Baby 2 EL Mangold und 2 EL Ricottamasse in eine kleine ofenfeste Tasse geben.",
+        "Restliche Ricottamasse salzen, pfeffern und mit dem Mangold mischen. Auf den Blätterteig streichen, dabei 4 cm Rand lassen und den Rand über die Füllung klappen.",
+        "Galette und Tasse 30 Min. backen. Tomaten in Scheiben schneiden, mit Öl und Salz als Salat dazu reichen."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Das ungesalzene Mangold-Ricotta-Törtchen aus der Tasse – durchgegart und weich.",
+      "kniff": "Eine Galette ist eine Tarte ohne Form: Der Teig wird einfach über die Füllung geklappt. Sieht rustikal aus, ist schnell gemacht und verzeiht alles.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "aug_w4_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 20,
+      "title": "Panzanella: toskanischer Brotsalat mit Tomaten & Gurke",
+      "ingredients": [
+        {
+          "text": "1 Ciabatta (ca. 300 g)",
+          "use": "brot",
+          "amount": 1
+        },
+        {
+          "text": "300 g Tomaten",
+          "use": "tomaten",
+          "amount": 300
+        },
+        {
+          "text": "1 Gurke",
+          "use": "gurke",
+          "amount": 1
+        },
+        {
+          "text": "1 rote Zwiebel oder Zwiebel"
+        },
+        {
+          "text": "5 EL Olivenöl"
+        },
+        {
+          "text": "2 EL Essig"
+        },
+        {
+          "text": "1 TL Oregano"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Brot in Würfel schneiden und in einer Pfanne mit 2 EL Öl 5 Min. goldbraun rösten.",
+        "Tomaten und Gurke würfeln, Zwiebel in feine Ringe schneiden. Tomaten mit etwas Salz 10 Min. ziehen lassen.",
+        "Fürs Baby einige Brotstücke ohne Rösten in etwas Tomatensaft einweichen.",
+        "Alles mit Öl, Essig, Oregano und Pfeffer mischen und 10 Min. durchziehen lassen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Eingeweichtes, weiches Brot mit gehäuteten Tomaten und geschälter Gurke – ohne Salz.",
+      "kniff": "Panzanella ist italienische Resteküche: Altes Brot saugt den Tomatensaft auf und wird außen weich, innen knusprig. Die Tomaten vorher salzen, damit sie Saft ziehen.",
+      "allergens": [
+        "gluten"
+      ]
+    }
+  ]
+}

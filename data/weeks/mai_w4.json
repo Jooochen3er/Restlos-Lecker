@@ -1,0 +1,409 @@
+{
+  "id": "mai_w4",
+  "month": "Mai",
+  "monthNum": 5,
+  "week": 4,
+  "title": "Spargel, Erdbeeren & neue Kartoffeln",
+  "intro": "Die Spargel- und Erdbeerzeit trifft sich: einmal klassisch, einmal als Salat zusammen. Am Freitag gibt es Milchreis mit Erdbeeren.",
+  "shopping": [
+    {
+      "id": "spargel",
+      "name": "Weißer Bruchspargel",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Obst & Gemüse",
+      "tip": "Bruchspargel: gleicher Geschmack, halber Preis."
+    },
+    {
+      "id": "erdbeeren",
+      "name": "Erdbeeren",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Neue Kartoffeln",
+      "qty": "1,5 kg",
+      "amount": 1500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kohlrabi",
+      "name": "Kohlrabi",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.58,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitronen",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrustfilet",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, wie das Hähnchen in Streifen oder Stücke schneiden und rundum knusprig braten (ca. 8 Min.). Bei Ofengerichten die letzten 20 Min. mitbacken."
+      }
+    },
+    {
+      "id": "baguette",
+      "name": "Baguette",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Brot & Backwaren"
+    }
+  ],
+  "pantry": [
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "milchreis",
+      "name": "Milchreis",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "walnuss",
+      "name": "Walnusskerne",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "mai_w4_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 40,
+      "title": "Spargel mit neuen Kartoffeln & Eier-Vinaigrette",
+      "ingredients": [
+        {
+          "text": "500 g Bruchspargel",
+          "use": "spargel",
+          "amount": 500
+        },
+        {
+          "text": "800 g neue Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 800
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "4 Eier"
+        },
+        {
+          "text": "1 TL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "4 EL Rapsöl"
+        },
+        {
+          "text": "1 EL Essig"
+        },
+        {
+          "text": "1 TL Zucker"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Spargel schälen, Schalen und Enden für Tag 3 kühl stellen. Kartoffeln mit Schale 18 Min. garen. Eier 10 Min. hart kochen.",
+        "Spargel in Wasser mit Zucker und Butter 10–12 Min. garen.",
+        "Eier pellen und fein hacken. Senf, Essig, Zitronensaft, Öl, Salz und Pfeffer verrühren und die Eier unterheben.",
+        "Spargel mit Kartoffeln und Vinaigrette anrichten."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Weichen Spargel ohne Enden in Stücke schneiden, mit Kartoffeln und fein gehacktem Ei ohne Vinaigrette.",
+      "kniff": "Eier-Vinaigrette (fast eine Sauce Gribiche) ist die leichte Alternative zu Hollandaise: Gehacktes Ei bindet die Vinaigrette und macht sie cremig. Sie schmeckt auch zu Kartoffelsalat und Fisch.",
+      "allergens": [
+        "milch",
+        "ei",
+        "senf"
+      ]
+    },
+    {
+      "id": "mai_w4_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 30,
+      "title": "Hähnchen-Kohlrabi-Pfanne mit Zitrone & Reis",
+      "ingredients": [
+        {
+          "text": "400 g Hähnchenbrust",
+          "use": "haehnchen",
+          "amount": 400
+        },
+        {
+          "text": "1 Kohlrabi",
+          "use": "kohlrabi",
+          "amount": 1
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Reis quellen lassen. Kohlrabi schälen und in Stifte schneiden, die zarten inneren Blätter fein hacken.",
+        "Hähnchen in Streifen in heißem Öl 4 Min. braten. Zwiebel, Knoblauch und Kohlrabi 4 Min. mitbraten, 100 ml Wasser zugeben und 3 Min. dünsten.",
+        "Butter und Kohlrabiblätter unterschwenken.",
+        "Mit Brühe, Zitronenabrieb, -saft, Salz und Pfeffer abschmecken."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Hähnchen fein geschnitten mit weichen Kohlrabistiften und Reis vor dem Würzen.",
+      "kniff": "Kohlrabiblätter mitessen: Die jungen Blätter haben mehr Vitamine als die Knolle und schmecken wie mildes Grünkohl. Fein geschnitten nur kurz mitgaren.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "mai_w4_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 40,
+      "title": "Kartoffel-Kohlrabi-Suppe mit Spargelschalen-Fond",
+      "ingredients": [
+        {
+          "text": "Spargelschalen und -enden von Tag 1"
+        },
+        {
+          "text": "700 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 700
+        },
+        {
+          "text": "1 Kohlrabi",
+          "use": "kohlrabi",
+          "amount": 1
+        },
+        {
+          "text": "200 ml Milch"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Spargelschalen und -enden in 1,2 l Wasser 25 Min. auskochen und absieben.",
+        "Kartoffeln und Kohlrabi würfeln und im Fond 15 Min. weich kochen.",
+        "Milch und Butter zugeben und fein pürieren.",
+        "Mit Muskat und Salz abschmecken."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Die ungesalzene Suppe ist ein milder, cremiger Brei.",
+      "kniff": "Spargelschalen-Fond: Die Schalen geben das volle Spargelaroma ab. Aus Resten wird so eine Suppe, die nach mehr schmeckt, als sie kostet.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "mai_w4_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 35,
+      "title": "Gebratener Spargel mit Erdbeeren, Feta, Walnüssen & Baguette",
+      "ingredients": [
+        {
+          "text": "500 g Bruchspargel",
+          "use": "spargel",
+          "amount": 500
+        },
+        {
+          "text": "250 g Erdbeeren",
+          "use": "erdbeeren",
+          "amount": 250
+        },
+        {
+          "text": "200 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 200
+        },
+        {
+          "text": "40 g Walnüsse",
+          "notForBaby": true,
+          "use": "walnuss",
+          "amount": 40
+        },
+        {
+          "text": "1 Baguette",
+          "use": "baguette",
+          "amount": 1
+        },
+        {
+          "text": "2 EL Balsamico",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Spargel schälen und schräg in 3 cm Stücke schneiden. In einer großen Pfanne mit 2 EL Öl 8–10 Min. braten, bis er weich ist und Röststellen hat.",
+        "Einen Teil des Spargels und ein paar Erdbeeren fürs Baby abnehmen.",
+        "Balsamico und Honig zugeben und den Spargel darin schwenken. Erdbeeren vierteln, Walnüsse rösten.",
+        "Spargel mit Erdbeeren, zerbröseltem Feta und Walnüssen anrichten, mit Öl beträufeln, pfeffern und mit Baguette servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Weichen Spargel und geviertelte Erdbeeren als Fingerfood – kein Feta, keine Nüsse.",
+      "kniff": "Spargel braten statt kochen: Er bleibt aromatischer und bekommt Röststellen. Erdbeeren und Spargel haben im Mai gleichzeitig Saison – die Säure der Beeren und das Salz vom Feta bringen den Spargel zum Strahlen.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "nuesse"
+      ]
+    },
+    {
+      "id": "mai_w4_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 40,
+      "title": "Cremiger Milchreis mit Erdbeeren",
+      "ingredients": [
+        {
+          "text": "250 g Milchreis",
+          "use": "milchreis",
+          "amount": 250
+        },
+        {
+          "text": "250 g Erdbeeren",
+          "use": "erdbeeren",
+          "amount": 250
+        },
+        {
+          "text": "1 l Milch"
+        },
+        {
+          "text": "1 Prise Salz"
+        },
+        {
+          "text": "2 EL Zucker",
+          "notForBaby": true
+        },
+        {
+          "text": "Abrieb von ½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        }
+      ],
+      "steps": [
+        "Milch mit Zitronenabrieb und Salz aufkochen, Milchreis einrühren.",
+        "Bei kleinster Hitze 25 Min. zugedeckt quellen lassen, alle 5 Min. umrühren.",
+        "Fürs Baby eine Portion ohne Zucker abnehmen. Den Rest mit Zucker süßen.",
+        "Erdbeeren klein schneiden und mit 1 TL Zucker kurz ziehen lassen. Auf den Milchreis geben."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesüßten Milchreis mit zerdrückten Erdbeeren – süß genug durch die Beeren.",
+      "kniff": "Milchreis brennt leicht an: kleinste Hitze, Deckel drauf, ab und zu rühren. Die Prise Salz macht ihn nicht salzig, sondern runder. Zitronenschale ersetzt die teure Vanille.",
+      "allergens": [
+        "milch"
+      ]
+    }
+  ]
+}

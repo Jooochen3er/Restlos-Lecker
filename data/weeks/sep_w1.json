@@ -1,0 +1,421 @@
+{
+  "id": "sep_w1",
+  "month": "September",
+  "monthNum": 9,
+  "week": 1,
+  "title": "Paprika, Mais & Hack",
+  "intro": "Spätsommer mit mexikanischem Einschlag: Chili con Carne, Quesadillas und ein Paprika-Gulasch zum Reste-Fest.",
+  "shopping": [
+    {
+      "id": "paprikaschoten",
+      "name": "Paprika (bunt)",
+      "qty": "3 Stück",
+      "amount": 3,
+      "unit": "Stück",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "tomaten",
+      "name": "Tomaten",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "gurke",
+      "name": "Salatgurke",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.59,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "quark",
+      "name": "Speisequark",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 0.69,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "reibekaese",
+      "name": "Reibekäse (z. B. Gouda)",
+      "qty": "150 g",
+      "amount": 150,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hack",
+      "name": "Rinderhackfleisch",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.49,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Sojahack (trocken)",
+        "qty": "150 g",
+        "price": 1.99,
+        "section": "Trockenware & Konserven",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Sojahack 10 Min. in 300 ml heißem Wasser quellen lassen, gut ausdrücken und dann genau wie Hackfleisch kräftig anbraten. Für Bällchen mit Ei und Paniermehl binden."
+      }
+    },
+    {
+      "id": "wraps",
+      "name": "Weizen-Tortillas (Wraps)",
+      "qty": "8 Stück",
+      "amount": 8,
+      "unit": "Stück",
+      "price": 1.49,
+      "section": "Brot & Backwaren"
+    },
+    {
+      "id": "mais",
+      "name": "Mais (Dose)",
+      "qty": "2 Dosen (je 285 g)",
+      "amount": 2,
+      "unit": "Dosen",
+      "price": 1.78,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "kidney",
+      "name": "Kidneybohnen",
+      "qty": "1 Dose (400 g)",
+      "amount": 1,
+      "unit": "Dose",
+      "price": 0.79,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "pantry": [
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "passiert",
+      "name": "Passierte Tomaten",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.69,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "sep_w1_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 45,
+      "title": "Chili con Carne mit Reis",
+      "ingredients": [
+        {
+          "text": "400 g Rinderhack",
+          "use": "hack",
+          "amount": 400
+        },
+        {
+          "text": "1 Paprika",
+          "use": "paprikaschoten",
+          "amount": 1
+        },
+        {
+          "text": "1 Dose Kidneybohnen",
+          "use": "kidney",
+          "amount": 1
+        },
+        {
+          "text": "1 Dose Mais",
+          "use": "mais",
+          "amount": 1
+        },
+        {
+          "text": "500 g passierte Tomaten",
+          "use": "passiert",
+          "amount": 500
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "2 TL Paprikapulver, 1 TL Kreuzkümmel"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        },
+        {
+          "text": "Chili nach Geschmack",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Reis quellen lassen. Hack flach in die heiße Pfanne drücken, 3 Min. bräunen, dann zerkrümeln.",
+        "Zwiebel, Knoblauch und Paprika würfeln und 3 Min. mitbraten. Gewürze 1 Min. mitrösten.",
+        "Tomaten, abgespülte Bohnen und Mais zugeben und 20 Min. köcheln.",
+        "Salzen und für die Erwachsenen mit Chili schärfen. Mit Reis servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Chili vor Salz und Schärfe abnehmen, Bohnen und Mais zerdrücken und mit Reis mischen.",
+      "kniff": "Schärfe am Tisch: Chili erst auf dem eigenen Teller oder ganz am Ende in den Topf – so isst die ganze Familie aus einem Topf. Kreuzkümmel ist das Gewürz, das nach „Chili“ schmeckt.",
+      "allergens": []
+    },
+    {
+      "id": "sep_w1_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
+      "title": "Gebratene Kartoffeln mit Tomaten & Spiegelei (Huevos rotos)",
+      "ingredients": [
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "400 g Tomaten",
+          "use": "tomaten",
+          "amount": 400
+        },
+        {
+          "text": "4 Eier"
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln in dünne Scheiben schneiden und mit der Zwiebel in Öl zugedeckt 12 Min. garen, dann offen 5 Min. bräunen.",
+        "Tomaten würfeln, mit Knoblauch und Paprika 5 Min. einkochen.",
+        "Spiegeleier braten, das Baby-Ei von beiden Seiten.",
+        "Kartoffeln salzen, Tomaten darauf, die Eier obenauf und am Tisch aufbrechen, damit das Eigelb über die Kartoffeln läuft."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Kartoffeln mit Tomaten ohne Salz, dazu ein ganz durchgebratenes Ei.",
+      "kniff": "Huevos rotos – „kaputte Eier“ – ist ein spanisches Kneipengericht: Das flüssige Eigelb wird zur Sauce für die Kartoffeln. Sehr günstig, sehr gut.",
+      "allergens": [
+        "ei"
+      ]
+    },
+    {
+      "id": "sep_w1_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
+      "title": "Djuvec-Reis mit Paprika & Tomaten",
+      "ingredients": [
+        {
+          "text": "1 Paprika",
+          "use": "paprikaschoten",
+          "amount": 1
+        },
+        {
+          "text": "300 g Tomaten",
+          "use": "tomaten",
+          "amount": 300
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 EL Tomatenmark"
+        },
+        {
+          "text": "2 TL Paprikapulver"
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Zwiebel und Paprika würfeln und in Öl 5 Min. braten. Tomatenmark und Paprikapulver 1 Min. mitrösten.",
+        "Reis und gewürfelte Tomaten zugeben, 500 ml Wasser angießen und zugedeckt 15 Min. garen.",
+        "5 Min. ruhen lassen, auflockern.",
+        "Salzen und pfeffern."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Den weichen Gemüsereis vor dem Salzen abnehmen.",
+      "kniff": "Djuvec ist ein Balkan-Klassiker: Reis gart in Tomaten und Paprika und wird dadurch rot und würzig. Tomatenmark kurz anrösten bringt die Tiefe.",
+      "allergens": []
+    },
+    {
+      "id": "sep_w1_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 30,
+      "title": "Käse-Quesadillas mit Mais & Gurken-Quark",
+      "ingredients": [
+        {
+          "text": "8 Wraps",
+          "use": "wraps",
+          "amount": 8
+        },
+        {
+          "text": "1 Dose Mais",
+          "use": "mais",
+          "amount": 1
+        },
+        {
+          "text": "150 g Reibekäse",
+          "notForBaby": true,
+          "use": "reibekaese",
+          "amount": 150
+        },
+        {
+          "text": "250 g Quark",
+          "use": "quark",
+          "amount": 250
+        },
+        {
+          "text": "1 Gurke",
+          "use": "gurke",
+          "amount": 1
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Mais abtropfen lassen. Fürs Baby einen Wrap nur mit fein gehacktem Mais und wenig Käse belegen.",
+        "Die übrigen Wraps zur Hälfte mit Käse, Mais und Paprika bestreuen und zuklappen.",
+        "In einer trockenen Pfanne je Seite 2–3 Min. braten, bis der Käse schmilzt. In Dreiecke schneiden.",
+        "Gurke raspeln, ausdrücken und mit Quark, Knoblauch und Salz verrühren."
+      ],
+      "babyAfterStep": 1,
+      "baby": "Die Baby-Quesadilla mit wenig Käse in Streifen schneiden, Quark ungesalzen zum Dippen.",
+      "kniff": "Quesadillas in der trockenen Pfanne: Ohne Fett wird der Wrap knusprig wie ein Cracker, der Käse innen schmilzt und klebt alles zusammen. Schnellstes Highlight der Woche.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "sep_w1_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
+      "title": "Paprika-Kartoffel-Gulasch",
+      "ingredients": [
+        {
+          "text": "400 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "1 Paprika",
+          "use": "paprikaschoten",
+          "amount": 1
+        },
+        {
+          "text": "300 g Tomaten",
+          "use": "tomaten",
+          "amount": 300
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 EL Tomatenmark"
+        },
+        {
+          "text": "2 TL Paprikapulver"
+        },
+        {
+          "text": "1 TL getrockneter Majoran oder Thymian"
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Zwiebel würfeln und in Öl 5 Min. goldbraun braten. Tomatenmark und Paprika 1 Min. mitrösten.",
+        "Kartoffeln und Paprika würfeln, mit den Tomaten und 500 ml Wasser zugeben und 20 Min. köcheln, bis einige Kartoffeln zerfallen.",
+        "Fürs Baby eine Portion abnehmen.",
+        "Mit Brühe, Kräutern und Salz abschmecken."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzenes Gulasch mit zerdrückten Kartoffeln.",
+      "kniff": "Viele Zwiebeln und Paprikapulver sind das Geheimnis jedes Gulaschs – auch ohne Fleisch. Die Kartoffeln binden die Sauce.",
+      "allergens": []
+    }
+  ]
+}

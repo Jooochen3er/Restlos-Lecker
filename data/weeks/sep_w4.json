@@ -1,0 +1,456 @@
+{
+  "id": "sep_w4",
+  "month": "September",
+  "monthNum": 9,
+  "week": 4,
+  "title": "Pilze, Möhren & Spätzle",
+  "intro": "Schwäbischer Herbst: Rahmpilze mit Spätzle, Linsen mit Spätzle, Fisch mit Möhrenstampf, eine Pilz-Birnen-Galette – und zum Schluss Birnen, Bohnen und Speck aus dem Norden.",
+  "shopping": [
+    {
+      "id": "pilze",
+      "name": "Braune Champignons",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "moehren",
+      "name": "Möhren",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, mehligkochend",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "birnen",
+      "name": "Birnen",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "spaetzle",
+      "name": "Frische Spätzle",
+      "qty": "2 × 500 g",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.98,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hartkaese",
+      "name": "Bergkäse oder Hartkäse",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.69,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "blaetterteig",
+      "name": "Blätterteig (Kühlregal)",
+      "qty": "1 Rolle (275 g)",
+      "amount": 1,
+      "unit": "Rolle",
+      "price": 1.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "fisch",
+      "name": "Seelachsfilet (TK)",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 3.49,
+      "section": "Tiefkühl",
+      "store": "An Tag 2 abends in den Kühlschrank legen.",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, in fingerdicke Scheiben schneiden, leicht mehlieren und genau wie den Fisch braten. Zitrone, Butter und Kräuter passen genauso."
+      }
+    },
+    {
+      "id": "bohnen",
+      "name": "Grüne Bohnen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "bacon",
+      "name": "Speckwürfel",
+      "qty": "125 g",
+      "amount": 125,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Räuchertofu",
+        "qty": "175 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Räuchertofu sehr fein würfeln und in etwas Öl knusprig braten – er bringt das gleiche Rauch-Aroma wie Bacon."
+      }
+    }
+  ],
+  "pantry": [
+    {
+      "id": "berglinsen",
+      "name": "Berg- oder Tellerlinsen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "sep_w4_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
+      "title": "Rahmpilze mit gebratenen Spätzle",
+      "ingredients": [
+        {
+          "text": "500 g Spätzle",
+          "use": "spaetzle",
+          "amount": 500
+        },
+        {
+          "text": "250 g Champignons",
+          "use": "pilze",
+          "amount": 250
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "40 g Bergkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 40
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Pilze in Scheiben schneiden und ohne Fett 5 Min. braun braten. Zwiebel und Thymian mit 1 EL Butter 3 Min. mitbraten.",
+        "Schmand und 100 ml Wasser einrühren und 2 Min. köcheln.",
+        "Spätzle in der restlichen Butter in einer zweiten Pfanne 5 Min. goldbraun braten. Fürs Baby Spätzle und Pilzrahm abnehmen.",
+        "Pilze salzen und pfeffern, mit Spätzle und Käse servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Spätzle mit klein gehackten Pilzen in Rahm, ohne Käse und Salz.",
+      "kniff": "Rahmschwammerl heißen die in Bayern und Österreich – eigentlich mit Waldpilzen. Mit braunen Champignons und richtig gebräunt kommen sie nah heran.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "sep_w4_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 40,
+      "title": "Linsen mit Spätzle (schwäbisch)",
+      "ingredients": [
+        {
+          "text": "250 g Berglinsen",
+          "use": "berglinsen",
+          "amount": 250
+        },
+        {
+          "text": "500 g Spätzle",
+          "use": "spaetzle",
+          "amount": 500
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "2 Lorbeerblätter"
+        },
+        {
+          "text": "2 EL Essig",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Linsen mit Lorbeer in 900 ml Wasser 25 Min. bissfest kochen. Möhren fein würfeln und die letzten 10 Min. mitkochen.",
+        "Zwiebel würfeln und in Butter goldbraun dünsten. Mehl darüberstäuben, 1 Min. anschwitzen und unter die Linsen rühren. 5 Min. köcheln. Fürs Baby eine Portion abnehmen.",
+        "Mit Brühe, Essig, Senf und Salz kräftig süß-sauer abschmecken.",
+        "Spätzle in Wasser erhitzen und zu den Linsen servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Weiche Linsen und Möhren ohne Essig und Salz mit Spätzle.",
+      "kniff": "Linsen und Essig gehören in Schwaben zusammen: Ein guter Schuss Essig zum Schluss macht das Gericht erst rund. Die Mehlschwitze bindet die Linsen leicht sämig.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei",
+        "senf"
+      ]
+    },
+    {
+      "id": "sep_w4_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "fisch",
+      "time": 35,
+      "title": "Seelachs auf Möhren-Kartoffel-Stampf mit brauner Butter",
+      "ingredients": [
+        {
+          "text": "400 g Seelachs (aufgetaut)",
+          "use": "fisch",
+          "amount": 400
+        },
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "400 g Möhren",
+          "use": "moehren",
+          "amount": 400
+        },
+        {
+          "text": "4 EL Butter"
+        },
+        {
+          "text": "100 ml Milch"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln und Möhren schälen, in Stücke schneiden und in Wasser 20 Min. weich kochen. Mit warmer Milch und 1 EL Butter stampfen.",
+        "Fisch trocken tupfen, in 3 Stücke teilen, mehlieren und in Öl je Seite 3 Min. braten, bis er blättrig zerfällt.",
+        "Fürs Baby Stampf und Fisch abnehmen. Restliche Butter in einer kleinen Pfanne bräunen, bis sie nussig duftet.",
+        "Stampf salzen, Fisch darauf, mit brauner Butter beträufeln."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzener Möhren-Kartoffel-Stampf mit zerpflücktem, grätenfreiem Fisch.",
+      "kniff": "Braune Butter ist die einfachste Sauce der Welt: Butter so lange erhitzen, bis die Milchbestandteile goldbraun werden und nach Haselnuss duften. Sofort vom Herd nehmen.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "fisch"
+      ]
+    },
+    {
+      "id": "sep_w4_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 50,
+      "title": "Herbst-Galette mit Pilzen, Birne & Bergkäse",
+      "ingredients": [
+        {
+          "text": "1 Rolle Blätterteig",
+          "use": "blaetterteig",
+          "amount": 1
+        },
+        {
+          "text": "250 g Champignons",
+          "use": "pilze",
+          "amount": 250
+        },
+        {
+          "text": "1 Birne",
+          "use": "birnen",
+          "amount": 1
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "60 g Bergkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 60
+        },
+        {
+          "text": "1 Ei"
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C vorheizen. Pilze und Zwiebel in Scheiben schneiden und 6 Min. braten, bis die Flüssigkeit verdampft ist.",
+        "Birne in dünne Spalten schneiden. Fürs Baby Birne und Pilze weich dünsten.",
+        "Schmand mit Ei, Thymian, Salz und Pfeffer verrühren und auf den Teig streichen, 4 cm Rand frei lassen. Pilze und Birne darauf, mit Käse bestreuen und den Rand umklappen.",
+        "30 Min. backen, bis der Teig goldbraun ist."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Weich gedünstete Birnenspalten und fein gehackte Pilze – ohne Teig und Käse.",
+      "kniff": "Birne und Bergkäse sind ein Herbstpaar wie Apfel und Zimt: Die Süße der Frucht trifft auf das Würzige des Käses. Pilze immer vorher trocken braten, sonst wird der Teig nass.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "sep_w4_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "fleisch",
+      "time": 40,
+      "title": "Birnen, Bohnen & Speck mit Kartoffeln",
+      "ingredients": [
+        {
+          "text": "500 g grüne Bohnen",
+          "use": "bohnen",
+          "amount": 500
+        },
+        {
+          "text": "1 große Birne",
+          "use": "birnen",
+          "amount": 1
+        },
+        {
+          "text": "125 g Speckwürfel",
+          "notForBaby": true,
+          "use": "bacon",
+          "amount": 125
+        },
+        {
+          "text": "400 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "½ TL getrockneter Thymian (oder Bohnenkraut)"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Bohnen putzen und halbieren. Kartoffeln schälen und würfeln, Möhren in Scheiben schneiden. Birne vierteln und entkernen.",
+        "Kartoffeln, Möhren, Bohnen und Thymian in 600 ml Wasser aufkochen, die Birnenviertel obenauf legen und zugedeckt 20 Min. garen, bis alles weich ist.",
+        "Inzwischen Speck und Zwiebelwürfel in einer Pfanne 6 Min. knusprig auslassen.",
+        "Mehl mit der Butter verkneten und in den Topf rühren. Brühe zugeben und 3 Min. sämig köcheln. Salzen, pfeffern und mit dem Speck servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Vor Brühe und Speck Kartoffeln, Möhren, Bohnen und ein Stück weiche Birne abnehmen. Bohnen klein schneiden, Kartoffeln zerdrücken.",
+      "kniff": "Birnen, Bohnen und Speck ist ein norddeutscher Spätsommer-Klassiker: süße Birne, grüne Bohnen, salziger Speck. Die Birnen obenauf im Dampf garen, dann zerfallen sie nicht. Mit Butter verknetetes Mehl (Beurre manié) bindet zum Schluss ohne Klümpchen.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    }
+  ]
+}

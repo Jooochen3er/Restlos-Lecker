@@ -1,0 +1,417 @@
+{
+  "id": "okt_w1",
+  "month": "Oktober",
+  "monthNum": 10,
+  "week": 1,
+  "title": "Kürbis, Äpfel & Lauch",
+  "intro": "Goldener Oktober: Kürbis in der Hackpfanne, im Risotto und als selbstgemachte Gnocchi. Am Freitag Grießbrei mit Bratäpfeln.",
+  "shopping": [
+    {
+      "id": "kuerbis",
+      "name": "Hokkaido-Kürbis",
+      "qty": "1 Stück (ca. 1,2 kg)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "aepfel",
+      "name": "Äpfel",
+      "qty": "1 kg (ca. 6 Stück)",
+      "amount": 6,
+      "unit": "Stück",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "lauch",
+      "name": "Lauch",
+      "qty": "2 Stangen",
+      "amount": 2,
+      "unit": "Stangen",
+      "price": 1.58,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "salbei",
+      "name": "Salbei, frisch",
+      "qty": "1 Bund / Töpfchen",
+      "amount": 1,
+      "unit": "Bund",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hartkaese",
+      "name": "Grana Padano / Hartkäse",
+      "qty": "150 g",
+      "amount": 150,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hack",
+      "name": "Rinderhackfleisch",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.49,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Sojahack (trocken)",
+        "qty": "150 g",
+        "price": 1.99,
+        "section": "Trockenware & Konserven",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Sojahack 10 Min. in 300 ml heißem Wasser quellen lassen, gut ausdrücken und dann genau wie Hackfleisch kräftig anbraten. Für Bällchen mit Ei und Paniermehl binden."
+      }
+    }
+  ],
+  "pantry": [
+    {
+      "id": "risottoreis",
+      "name": "Risottoreis (Arborio)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "griess",
+      "name": "Weichweizengrieß",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "hafer",
+      "name": "Haferflocken",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.69,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "graupen",
+      "name": "Perlgraupen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "okt_w1_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 40,
+      "title": "Herbstliche Hackpfanne mit Kürbis, Apfel & Perlgraupen",
+      "ingredients": [
+        {
+          "text": "400 g Rinderhack",
+          "use": "hack",
+          "amount": 400
+        },
+        {
+          "text": "350 g Kürbis",
+          "use": "kuerbis",
+          "amount": 0.3
+        },
+        {
+          "text": "1 Apfel",
+          "use": "aepfel",
+          "amount": 1
+        },
+        {
+          "text": "200 g Perlgraupen",
+          "use": "graupen",
+          "amount": 200
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 TL Paprikapulver, ½ TL Kreuzkümmel"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "1 EL Sojasauce",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Graupen in einem Sieb abspülen und in 600 ml Wasser ohne Salz zugedeckt 30 Min. weich köcheln, dann abgießen. Kürbis mit Schale in 1 cm Würfel, Apfel in Würfel schneiden.",
+        "Hack flach in die heiße Pfanne drücken, 3 Min. bräunen und zerkrümeln. Zwiebel und Kürbis 6 Min. mitbraten.",
+        "Apfel und Gewürze zugeben und 3 Min. braten, bis der Kürbis weich ist.",
+        "Graupen unterheben und mit Sojasauce, Salz und Pfeffer abschmecken."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Hack mit weichem Kürbis, Apfel und Graupen vor Soja und Salz. Graupen sind etwas fester – bei Bedarf leicht zerdrücken.",
+      "kniff": "Apfel in der Hackpfanne bringt Frische und eine leichte Säure, die das Fett ausgleicht. Perlgraupen sind die heimische Alternative zu Reis: nussig, sättigend und günstig – und sie saugen den Bratensaft wunderbar auf.",
+      "allergens": [
+        "gluten",
+        "soja"
+      ]
+    },
+    {
+      "id": "okt_w1_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 40,
+      "title": "Kürbis-Risotto mit Salbei & Grana",
+      "ingredients": [
+        {
+          "text": "300 g Risottoreis",
+          "use": "risottoreis",
+          "amount": 300
+        },
+        {
+          "text": "450 g Kürbis",
+          "use": "kuerbis",
+          "amount": 0.4
+        },
+        {
+          "text": "½ Bund Salbei",
+          "use": "salbei",
+          "amount": 0.5
+        },
+        {
+          "text": "60 g Grana Padano",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 60
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "1 EL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "1 l Wasser erhitzen. Kürbis fein würfeln (die Hälfte reiben), Zwiebel fein würfeln.",
+        "Zwiebel und Kürbis in 1 EL Butter 4 Min. dünsten, Reis 2 Min. mitrösten. Schöpfkellenweise Wasser angießen und 18 Min. rühren – der geriebene Kürbis zerfällt und färbt das Risotto orange.",
+        "Fürs Baby eine Portion abnehmen.",
+        "Brühe, 1 EL kalte Butter und Käse einrühren. Salbei in der restlichen Butter knusprig braten und darüber geben."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Das weiche, orange Risotto vor Brühe und Käse.",
+      "kniff": "Den halben Kürbis reiben: Er zerfällt beim Rühren und macht das Risotto cremig und orange, die Würfel geben Biss. Salbei in Butter gebraten wird zu knusprigen Chips.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "okt_w1_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
+      "title": "Lauch in Senf-Rahm mit Salzkartoffeln & Ei",
+      "ingredients": [
+        {
+          "text": "2 Stangen Lauch",
+          "use": "lauch",
+          "amount": 2
+        },
+        {
+          "text": "800 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 800
+        },
+        {
+          "text": "200 g Schmand",
+          "use": "schmand",
+          "amount": 200
+        },
+        {
+          "text": "4 Eier"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "1 EL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln schälen und 20 Min. garen. Eier 9 Min. kochen.",
+        "Lauch in 2 cm Stücke schneiden und in Butter mit 100 ml Wasser zugedeckt 8 Min. weich dünsten.",
+        "Schmand und Muskat einrühren. Fürs Baby Lauch in Rahm abnehmen.",
+        "Senf einrühren, salzen und pfeffern. Mit Kartoffeln und halbierten Eiern servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Lauch in Rahm ohne Senf, dazu Kartoffeln und hart gekochtes Ei – alles zerdrücken.",
+      "kniff": "Lauch als Hauptgemüse: Lange gedünstet wird er süß und butterweich. Senf erst am Ende und nicht mehr kochen – dann bleibt er würzig statt bitter.",
+      "allergens": [
+        "milch",
+        "ei",
+        "senf"
+      ]
+    },
+    {
+      "id": "okt_w1_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 60,
+      "title": "Kürbis-Gnocchi mit Salbeibutter & Grana",
+      "ingredients": [
+        {
+          "text": "350 g Kürbis",
+          "use": "kuerbis",
+          "amount": 0.3
+        },
+        {
+          "text": "½ Bund Salbei",
+          "use": "salbei",
+          "amount": 0.5
+        },
+        {
+          "text": "60 g Grana Padano",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 60
+        },
+        {
+          "text": "200 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 200
+        },
+        {
+          "text": "1 Ei"
+        },
+        {
+          "text": "ca. 200 g Mehl"
+        },
+        {
+          "text": "4 EL Butter"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C vorheizen. Kürbis in Spalten und Kartoffeln im Ganzen 35 Min. weich backen – im Ofen bleiben sie trocken.",
+        "Kürbis (ohne Schale) und gepellte Kartoffeln fein zerdrücken, mit Ei, Muskat und so viel Mehl verkneten, dass der Teig nicht mehr klebt. Fürs Baby einige Gnocchi ohne Salz abnehmen.",
+        "Rollen formen, in Stücke schneiden und in siedendem Salzwasser (Baby-Gnocchi vorher in ungesalzenem Wasser) garen, bis sie aufsteigen.",
+        "Butter mit Salbei aufschäumen, Gnocchi darin schwenken und mit Käse servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Die ungesalzenen Gnocchi in etwas Butter ohne Käse – weich und gut zu greifen.",
+      "kniff": "Gemüse für Gnocchi im Ofen garen statt kochen: Es verliert Wasser statt welches aufzunehmen. Je trockener die Masse, desto weniger Mehl – und desto zarter die Gnocchi.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "okt_w1_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 40,
+      "title": "Grießbrei mit Bratäpfeln & Haferstreuseln",
+      "ingredients": [
+        {
+          "text": "5 Äpfel",
+          "use": "aepfel",
+          "amount": 5
+        },
+        {
+          "text": "100 g Grieß",
+          "use": "griess",
+          "amount": 100
+        },
+        {
+          "text": "60 g Haferflocken",
+          "use": "hafer",
+          "amount": 60
+        },
+        {
+          "text": "1 l Milch"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "2 EL Zucker",
+          "notForBaby": true
+        },
+        {
+          "text": "1 Prise Salz"
+        }
+      ],
+      "steps": [
+        "Ofen auf 190 °C vorheizen. Äpfel entkernen und in eine Form setzen. Haferflocken mit Butter und 1 EL Zucker verkneten und in die Äpfel füllen (fürs Baby einen Apfel ohne Zucker). 25 Min. backen.",
+        "Milch mit Salz aufkochen, Grieß einrühren und bei kleiner Hitze 5 Min. quellen lassen.",
+        "Fürs Baby eine Portion ohne Zucker abnehmen. Den Rest mit Zucker süßen.",
+        "Grießbrei mit Bratäpfeln servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesüßter Grießbrei mit zerdrücktem, ungesüßtem Bratapfel ohne Schale.",
+      "kniff": "Grießbrei klumpt nicht, wenn der Grieß langsam in die kochende Milch rieselt, während man rührt. Bratäpfel mit Haferstreuseln sind die günstige Version des Crumble.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    }
+  ]
+}

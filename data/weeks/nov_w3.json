@@ -6,32 +6,160 @@
   "title": "Lachs, Süßkartoffel, Rote Bete & Spinat",
   "intro": "Der Lachs kommt am Einkaufstag auf den Teller, der empfindliche Babyspinat am Tag danach. Rote Bete und Süßkartoffeln halten locker bis zum Wochenende.",
   "shopping": [
-    { "id": "suesskartoffel", "name": "Süßkartoffeln", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.49, "section": "Obst & Gemüse" },
-    { "id": "spinat", "name": "Babyspinat", "qty": "125 g", "amount": 125, "unit": "g", "price": 1.49, "section": "Obst & Gemüse" },
-    { "id": "rotebete", "name": "Rote Bete, vorgekocht", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.29, "section": "Obst & Gemüse" },
-    { "id": "zitrone", "name": "Bio-Zitronen", "qty": "2 Stück", "amount": 2, "unit": "Stück", "price": 1.29, "section": "Obst & Gemüse" },
-    { "id": "ricotta", "name": "Ricotta", "qty": "250 g", "amount": 250, "unit": "g", "price": 1.39, "section": "Kühlregal" },
-    { "id": "lachs", "name": "Lachsfilet mit Haut", "qty": "400 g", "amount": 400, "unit": "g", "price": 7.99, "section": "Fleisch & Fisch", "tip": "Günstiger: TK-Lachs (4 × 125 g, ca. 5,99 €) über Nacht im Kühlschrank auftauen." },
-    { "id": "kichererbsen", "name": "Kichererbsen", "qty": "1 Dose (400 g)", "amount": 1, "unit": "Dose", "price": 0.79, "section": "Trockenware & Konserven" }
+    {
+      "id": "suesskartoffel",
+      "name": "Süßkartoffeln",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "spinat",
+      "name": "Babyspinat",
+      "qty": "125 g",
+      "amount": 125,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "rotebete",
+      "name": "Rote Bete, vorgekocht",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitronen",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "ricotta",
+      "name": "Ricotta",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.39,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "lachs",
+      "name": "Lachsfilet mit Haut",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 7.99,
+      "section": "Fleisch & Fisch",
+      "tip": "Günstiger: TK-Lachs (4 × 125 g, ca. 5,99 €) über Nacht im Kühlschrank auftauen.",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, in fingerdicke Scheiben schneiden, leicht mehlieren und genau wie den Fisch braten. Zitrone, Butter und Kräuter passen genauso."
+      }
+    },
+    {
+      "id": "kichererbsen",
+      "name": "Kichererbsen",
+      "qty": "1 Dose (400 g)",
+      "amount": 1,
+      "unit": "Dose",
+      "price": 0.79,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "pantry": [
-    { "id": "nudeln", "name": "Tagliatelle", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" },
-    { "id": "linsen", "name": "Rote Linsen", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.79, "section": "Trockenware & Konserven" },
-    { "id": "couscous", "name": "Couscous", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" },
-    { "id": "walnuss", "name": "Walnusskerne", "qty": "100 g", "amount": 100, "unit": "g", "price": 1.99, "section": "Trockenware & Konserven" }
+    {
+      "id": "nudeln",
+      "name": "Tagliatelle",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "linsen",
+      "name": "Rote Linsen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "couscous",
+      "name": "Couscous",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "walnuss",
+      "name": "Walnusskerne",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "meals": [
     {
-      "id": "nov_w3_1", "day": 1, "label": "Alltag", "type": "fisch", "time": 25,
+      "id": "nov_w3_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fisch",
+      "time": 25,
       "title": "Knuspriger Lachs auf Zitronen-Ricotta-Tagliatelle mit Babyspinat",
       "ingredients": [
-        { "text": "400 g Lachsfilet mit Haut", "use": "lachs", "amount": 400 },
-        { "text": "250 g Tagliatelle", "use": "nudeln", "amount": 250 },
-        { "text": "60 g Babyspinat", "use": "spinat", "amount": 60 },
-        { "text": "125 g Ricotta", "use": "ricotta", "amount": 125 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 EL Rapsöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "400 g Lachsfilet mit Haut",
+          "use": "lachs",
+          "amount": 400
+        },
+        {
+          "text": "250 g Tagliatelle",
+          "use": "nudeln",
+          "amount": 250
+        },
+        {
+          "text": "60 g Babyspinat",
+          "use": "spinat",
+          "amount": 60
+        },
+        {
+          "text": "125 g Ricotta",
+          "use": "ricotta",
+          "amount": 125
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Nudelwasser aufsetzen. Lachs mit Küchenpapier gründlich trocken tupfen und in 3 Stücke teilen – ein kleines Stück fürs Baby.",
@@ -42,23 +170,64 @@
       ],
       "babyAfterStep": 4,
       "baby": "Das durchgegarte Lachsstück zerpflücken und mit den Fingern sorgfältig auf Gräten abtasten. Mit ungesalzenen Spinat-Ricotta-Nudeln servieren. Spinat fürs Baby frisch zubereiten und keine Reste aufheben.",
-      "kniff": "Knusprige Fischhaut: Der Fisch muss trocken sein, die Pfanne heiß, und er wird nicht bewegt, bis sich die Haut von selbst löst. Die Haut schützt das zarte Fleisch vor der Hitze. Nach dem Wenden gart die Restwärme den Lachs perfekt glasig."
+      "kniff": "Knusprige Fischhaut: Der Fisch muss trocken sein, die Pfanne heiß, und er wird nicht bewegt, bis sich die Haut von selbst löst. Die Haut schützt das zarte Fleisch vor der Hitze. Nach dem Wenden gart die Restwärme den Lachs perfekt glasig.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "fisch"
+      ]
     },
     {
-      "id": "nov_w3_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 30,
+      "id": "nov_w3_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
       "title": "Süßkartoffel-Linsen-Dal mit Spinat & Zitrone",
       "ingredients": [
-        { "text": "500 g Süßkartoffeln", "use": "suesskartoffel", "amount": 500 },
-        { "text": "250 g rote Linsen", "use": "linsen", "amount": 250 },
-        { "text": "65 g Babyspinat (Rest)", "use": "spinat", "amount": 65 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 Zwiebel" },
-        { "text": "2 Knoblauchzehen" },
-        { "text": "1 TL Kreuzkümmel" },
-        { "text": "1 TL Paprikapulver" },
-        { "text": "2 EL Rapsöl" },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "Salz", "notForBaby": true }
+        {
+          "text": "500 g Süßkartoffeln",
+          "use": "suesskartoffel",
+          "amount": 500
+        },
+        {
+          "text": "250 g rote Linsen",
+          "use": "linsen",
+          "amount": 250
+        },
+        {
+          "text": "65 g Babyspinat (Rest)",
+          "use": "spinat",
+          "amount": 65
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL Kreuzkümmel"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Zwiebel und Knoblauch fein würfeln. Süßkartoffeln schälen und in 1 cm große Würfel schneiden.",
@@ -69,21 +238,58 @@
       ],
       "babyAfterStep": 4,
       "baby": "Das Dal ist mild genug fürs Baby: vor dem Salzen abnehmen und leicht zerdrücken. Weiche Süßkartoffelwürfel kann das Baby auch selbst greifen.",
-      "kniff": "Gewürze in Fett anrösten (Tadka): Viele Aromastoffe lösen sich nur in Fett. 30 Sekunden im heißen Öl, und der Kreuzkümmel schmeckt doppelt so intensiv. Der Spritzer Zitrone am Ende macht das cremige Dal leichter."
+      "kniff": "Gewürze in Fett anrösten (Tadka): Viele Aromastoffe lösen sich nur in Fett. 30 Sekunden im heißen Öl, und der Kreuzkümmel schmeckt doppelt so intensiv. Der Spritzer Zitrone am Ende macht das cremige Dal leichter.",
+      "allergens": []
     },
     {
-      "id": "nov_w3_3", "day": 3, "label": "Alltag", "type": "veggie", "time": 20,
+      "id": "nov_w3_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 20,
       "title": "Glasierte Rote Bete auf Ricotta-Spiegel mit Walnuss-Crunch & Couscous",
       "ingredients": [
-        { "text": "250 g Rote Bete", "use": "rotebete", "amount": 250 },
-        { "text": "125 g Ricotta", "use": "ricotta", "amount": 125 },
-        { "text": "200 g Couscous", "use": "couscous", "amount": 200 },
-        { "text": "30 g Walnüsse", "use": "walnuss", "amount": 30, "notForBaby": true },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 EL Balsamico", "notForBaby": true },
-        { "text": "1 TL Honig", "notForBaby": true },
-        { "text": "3 EL Olivenöl" },
-        { "text": "Salz", "notForBaby": true }
+        {
+          "text": "250 g Rote Bete",
+          "use": "rotebete",
+          "amount": 250
+        },
+        {
+          "text": "125 g Ricotta",
+          "use": "ricotta",
+          "amount": 125
+        },
+        {
+          "text": "200 g Couscous",
+          "use": "couscous",
+          "amount": 200
+        },
+        {
+          "text": "30 g Walnüsse",
+          "use": "walnuss",
+          "amount": 30,
+          "notForBaby": true
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 EL Balsamico",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "3 EL Olivenöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Couscous mit 250 ml kochendem Wasser übergießen, 5 Min. zugedeckt quellen lassen und mit 1 EL Öl und etwas Zitronensaft auflockern.",
@@ -94,22 +300,63 @@
       ],
       "babyAfterStep": 2,
       "baby": "Rote Bete in Stäbchen schneiden und mit Ricotta und ungesalzenem Couscous geben. Walnüsse nur fein gemahlen. Keine Sorge: Rote Bete färbt Windel und Lätzchen rot.",
-      "kniff": "Der Ricotta-Spiegel: Ein Klecks auf den Teller, dann mit dem Löffelrücken in einem Schwung zur Seite ziehen – so sieht es aus wie im Bistro. Honig und Balsamico ergeben zusammen eine süß-saure Glasur, die die erdige Bete betont."
+      "kniff": "Der Ricotta-Spiegel: Ein Klecks auf den Teller, dann mit dem Löffelrücken in einem Schwung zur Seite ziehen – so sieht es aus wie im Bistro. Honig und Balsamico ergeben zusammen eine süß-saure Glasur, die die erdige Bete betont.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "nuesse"
+      ]
     },
     {
-      "id": "nov_w3_4", "day": 4, "label": "Highlight", "type": "veggie", "time": 55,
+      "id": "nov_w3_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 55,
       "title": "Gefüllte Süßkartoffel mit Rote-Bete-Hummus, Knusper-Kichererbsen & Honig-Walnüssen",
       "ingredients": [
-        { "text": "500 g Süßkartoffeln (2 kleine)", "use": "suesskartoffel", "amount": 500 },
-        { "text": "1 Dose Kichererbsen", "use": "kichererbsen", "amount": 1 },
-        { "text": "250 g Rote Bete", "use": "rotebete", "amount": 250 },
-        { "text": "30 g Walnüsse", "use": "walnuss", "amount": 30, "notForBaby": true },
-        { "text": "1 TL Kreuzkümmel" },
-        { "text": "1 TL Paprikapulver" },
-        { "text": "1 EL Balsamico", "notForBaby": true },
-        { "text": "1 TL Honig", "notForBaby": true },
-        { "text": "4 EL Olivenöl" },
-        { "text": "Salz", "notForBaby": true }
+        {
+          "text": "500 g Süßkartoffeln (2 kleine)",
+          "use": "suesskartoffel",
+          "amount": 500
+        },
+        {
+          "text": "1 Dose Kichererbsen",
+          "use": "kichererbsen",
+          "amount": 1
+        },
+        {
+          "text": "250 g Rote Bete",
+          "use": "rotebete",
+          "amount": 250
+        },
+        {
+          "text": "30 g Walnüsse",
+          "use": "walnuss",
+          "amount": 30,
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Kreuzkümmel"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "1 EL Balsamico",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Süßkartoffeln waschen, mehrmals mit der Gabel einstechen und auf einem Blech 45 Min. weich backen.",
@@ -120,20 +367,52 @@
       ],
       "babyAfterStep": 3,
       "baby": "Weiches Süßkartoffelfleisch mit ungesalzenem Hummus vermischen und löffeln lassen. Keine knusprigen Kichererbsen und keine ganzen Nüsse – beides birgt Verschluckungsgefahr.",
-      "kniff": "Knusprige Kichererbsen gelingen nur trocken: Feuchtigkeit verdampft im Ofen und dämpft sie sonst. Darum abtupfen und erst gegen Ende aufs Blech. Der Hummus wird seidig, wenn er lange püriert wird und etwas Wasser bekommt."
+      "kniff": "Knusprige Kichererbsen gelingen nur trocken: Feuchtigkeit verdampft im Ofen und dämpft sie sonst. Darum abtupfen und erst gegen Ende aufs Blech. Der Hummus wird seidig, wenn er lange püriert wird und etwas Wasser bekommt.",
+      "allergens": [
+        "nuesse"
+      ]
     },
     {
-      "id": "nov_w3_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 25,
+      "id": "nov_w3_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 25,
       "title": "Tagliatelle mit Linsen-Walnuss-Pesto",
       "ingredients": [
-        { "text": "250 g Tagliatelle", "use": "nudeln", "amount": 250 },
-        { "text": "100 g rote Linsen", "use": "linsen", "amount": 100 },
-        { "text": "40 g Walnüsse", "use": "walnuss", "amount": 40 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 Knoblauchzehe" },
-        { "text": "4 EL Olivenöl" },
-        { "text": "Reste von Hummus oder Bete (optional)" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "250 g Tagliatelle",
+          "use": "nudeln",
+          "amount": 250
+        },
+        {
+          "text": "100 g rote Linsen",
+          "use": "linsen",
+          "amount": 100
+        },
+        {
+          "text": "40 g Walnüsse",
+          "use": "walnuss",
+          "amount": 40
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "Reste von Hummus oder Bete (optional)"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Linsen in 300 ml Wasser 10 Min. weich kochen und abgießen.",
@@ -143,7 +422,11 @@
       ],
       "babyAfterStep": 3,
       "baby": "Fein püriertes Pesto ist fürs Baby gut geeignet – die Nüsse sind gemahlen und damit sicher. Vor dem Salzen abnehmen und mit kurz geschnittenen Nudeln mischen.",
-      "kniff": "Pesto aus Hülsenfrüchten: Gekochte Linsen machen das Pesto cremig und sättigend und ersetzen den teuren Käse. Das Rösten der Walnüsse nimmt ihnen die Bitterkeit."
+      "kniff": "Pesto aus Hülsenfrüchten: Gekochte Linsen machen das Pesto cremig und sättigend und ersetzen den teuren Käse. Das Rösten der Walnüsse nimmt ihnen die Bitterkeit.",
+      "allergens": [
+        "gluten",
+        "nuesse"
+      ]
     }
   ]
 }

@@ -12,6 +12,7 @@ const err = (w, m) => errors.push(`✖ ${w}: ${m}`);
 const warn = (w, m) => warnings.push(`⚠ ${w}: ${m}`);
 
 const plan = JSON.parse(readFileSync(join(root, 'data/plan.json'), 'utf8'));
+for (const b of plan.basics || []) if (!b.id || !b.title || !b.text) err('plan.json/basics', 'Kniff ohne id, title oder text');
 const sections = new Set(plan.sections);
 const baseIds = new Set(plan.basePantry.map(b => b.id));
 const TYPES = new Set(['veggie', 'fleisch', 'fisch']);
@@ -39,6 +40,9 @@ for (const weekId of plan.weeks) {
       if (typeof it.price !== 'number' || it.price <= 0) err(where, 'price fehlt');
       if (!sections.has(it.section)) err(where, `unbekannte section "${it.section}"`);
       if (baseIds.has(it.id)) err(where, 'id kollidiert mit Grundvorrat');
+      if (kind === 'shopping' && (it.section === 'Fleisch & Fisch' || ['haehnchen', 'lachs', 'fisch', 'seelachs', 'schenkel', 'hack'].includes(it.id))) {
+        if (!it.veggie || !it.veggie.name || !it.veggie.hint) err(where, 'vegetarischer Ersatz (veggie) fehlt');
+      }
       items.set(it.id, { ...it, kind, used: 0 });
     }
   }
@@ -60,6 +64,7 @@ for (const weekId of plan.weeks) {
     if (typeof m.babyAfterStep !== 'number' || m.babyAfterStep < 0 || m.babyAfterStep > (m.steps || []).length) {
       err(where, 'babyAfterStep fehlt oder außerhalb der Schritte (0 = Baby kocht separat)');
     }
+    if (!Array.isArray(m.allergens)) err(where, 'allergens (Liste) fehlt');
     for (const ing of m.ingredients || []) {
       if (!ing.text) err(where, 'Zutat ohne text');
       if (ing.use !== undefined) {
@@ -84,14 +89,14 @@ for (const weekId of plan.weeks) {
   totals.push(`${weekId.padEnd(7)} ca. ${span(sum).padEnd(9)} mit Bio ca. ${span(bio)}`);
 }
 
-// Offline-Liste im Service Worker muss alle Wochen enthalten
-const swFile = join(root, 'sw.js');
-if (existsSync(swFile)) {
-  const swSrc = readFileSync(swFile, 'utf8');
-  for (const weekId of plan.weeks) {
-    if (!swSrc.includes(`'${weekId}'`)) err('sw.js', `Woche "${weekId}" fehlt in WEEKS – sie wäre offline nicht verfügbar`);
+// Das Datenpaket (data/bundle.json) muss zum aktuellen Stand der Wochen passen
+try {
+  const { buildBundle } = await import('./build-data.mjs');
+  const bundleFile = join(root, 'data/bundle.json');
+  if (!existsSync(bundleFile) || readFileSync(bundleFile, 'utf8') !== buildBundle()) {
+    err('data/bundle.json', 'veraltet – bitte „node scripts/build-data.mjs“ ausführen (die GitHub Action macht das automatisch)');
   }
-}
+} catch (e) { err('data/bundle.json', 'konnte nicht geprüft werden: ' + e.message); }
 
 console.log(totals.join('\n'));
 if (warnings.length) console.log('\n' + warnings.join('\n'));

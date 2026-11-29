@@ -1,0 +1,426 @@
+{
+  "id": "sep_w3",
+  "month": "September",
+  "monthNum": 9,
+  "week": 3,
+  "title": "Kürbis, Bohnen & Pflaumen",
+  "intro": "Der erste Hokkaido der Saison: Kürbis-Curry, ligurische Pesto-Pasta, Ofen-Feta mit Pflaumen und eine Kürbis-Kartoffel-Suppe.",
+  "shopping": [
+    {
+      "id": "kuerbis",
+      "name": "Hokkaido-Kürbis",
+      "qty": "1 Stück (ca. 1,2 kg)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "bohnen",
+      "name": "Grüne Bohnen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "pflaumen",
+      "name": "Pflaumen / Zwetschgen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "1,5 kg",
+      "amount": 1500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "basilikum",
+      "name": "Basilikum (Topf)",
+      "qty": "1 Topf",
+      "amount": 1,
+      "unit": "Topf",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "qty": "2 × 200 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 3.58,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrustfilet",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, wie das Hähnchen in Streifen oder Stücke schneiden und rundum knusprig braten (ca. 8 Min.). Bei Ofengerichten die letzten 20 Min. mitbacken."
+      }
+    }
+  ],
+  "pantry": [
+    {
+      "id": "kokosmilch",
+      "name": "Kokosmilch",
+      "qty": "1 Dose (400 ml)",
+      "amount": 400,
+      "unit": "ml",
+      "price": 1.19,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "nudeln",
+      "name": "Nudeln (z. B. Penne oder Fusilli)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "walnuss",
+      "name": "Walnusskerne",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "couscous",
+      "name": "Couscous",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "sep_w3_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 35,
+      "title": "Kürbis-Hähnchen-Curry mit Kokos & Reis",
+      "ingredients": [
+        {
+          "text": "400 g Hähnchenbrust",
+          "use": "haehnchen",
+          "amount": 400
+        },
+        {
+          "text": "½ Hokkaido-Kürbis",
+          "use": "kuerbis",
+          "amount": 0.5
+        },
+        {
+          "text": "400 ml Kokosmilch",
+          "use": "kokosmilch",
+          "amount": 400
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL Kreuzkümmel, 1 TL Paprika"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Reis quellen lassen. Kürbis entkernen und mit Schale in 2 cm Würfel schneiden.",
+        "Hähnchen in Stücken in Öl 4 Min. anbraten und herausnehmen. Zwiebel, Knoblauch und Gewürze 2 Min. braten.",
+        "Kürbis, Kokosmilch und 150 ml Wasser zugeben und 15 Min. köcheln. Hähnchen zurückgeben und 3 Min. ziehen lassen.",
+        "Salzen und mit Reis servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Weichen Kürbis zerdrücken, Hähnchen fein schneiden, mit Reis – vor dem Salzen.",
+      "kniff": "Kürbis zerfällt teilweise und bindet das Curry ganz von selbst. Hokkaido-Schale wird weich und darf mitgegessen werden.",
+      "allergens": []
+    },
+    {
+      "id": "sep_w3_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
+      "title": "Pesto-Pasta mit Kartoffeln & grünen Bohnen (ligurisch)",
+      "ingredients": [
+        {
+          "text": "250 g Nudeln",
+          "use": "nudeln",
+          "amount": 250
+        },
+        {
+          "text": "300 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 300
+        },
+        {
+          "text": "250 g grüne Bohnen",
+          "use": "bohnen",
+          "amount": 250
+        },
+        {
+          "text": "1 Topf Basilikum",
+          "use": "basilikum",
+          "amount": 1
+        },
+        {
+          "text": "30 g Walnüsse",
+          "use": "walnuss",
+          "amount": 30
+        },
+        {
+          "text": "50 g Feta oder Hartkäse",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 50
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "6 EL Olivenöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln in kleine Würfel schneiden. In einem großen Topf mit ungesalzenem Wasser aufsetzen, nach 5 Min. Bohnen und Nudeln zugeben und alles zusammen garen.",
+        "Basilikum, Walnüsse, Knoblauch und Öl fein pürieren.",
+        "Alles abgießen, eine Tasse Wasser auffangen, und mit dem Pesto und etwas Kochwasser mischen.",
+        "Salzen und mit zerbröseltem Käse servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Nudeln, Kartoffeln und weiche Bohnen mit ungesalzenem Pesto – die Nüsse sind fein püriert.",
+      "kniff": "In Ligurien, der Heimat des Pestos, kommen Kartoffeln und Bohnen mit in den Nudeltopf. Die Kartoffelstärke macht das Pesto cremig – ein Topf, ein Abwasch.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "nuesse"
+      ]
+    },
+    {
+      "id": "sep_w3_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 40,
+      "title": "Kürbis-Feta-Ofengemüse mit Couscous",
+      "ingredients": [
+        {
+          "text": "350 g Kürbis",
+          "use": "kuerbis",
+          "amount": 0.3
+        },
+        {
+          "text": "100 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 100
+        },
+        {
+          "text": "200 g Couscous",
+          "use": "couscous",
+          "amount": 200
+        },
+        {
+          "text": "2 Zwiebeln"
+        },
+        {
+          "text": "1 TL Kreuzkümmel"
+        },
+        {
+          "text": "3 EL Olivenöl"
+        },
+        {
+          "text": "1 TL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C vorheizen. Kürbis in Spalten, Zwiebeln in Achtel schneiden, mit 2 EL Öl und Kreuzkümmel 25 Min. rösten.",
+        "Couscous mit 250 ml kochendem Wasser quellen lassen.",
+        "Fürs Baby Kürbis und Couscous abnehmen.",
+        "Kürbis mit Honig beträufeln, salzen, mit Couscous mischen und Feta darüberbröseln."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Weiche Kürbisspalten (ohne Schale) und Couscous ohne Honig und Feta.",
+      "kniff": "Kürbis braucht im Ofen Platz: Liegen die Spalten auf Abstand, rösten sie; liegen sie aufeinander, dämpfen sie. Lieber zwei Bleche.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "sep_w3_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 45,
+      "title": "Ofen-Feta mit Pflaumen, Thymian & Honig, dazu Röstkartoffeln & Bohnen",
+      "ingredients": [
+        {
+          "text": "200 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 200
+        },
+        {
+          "text": "250 g Pflaumen",
+          "use": "pflaumen",
+          "amount": 250
+        },
+        {
+          "text": "700 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 700
+        },
+        {
+          "text": "250 g grüne Bohnen",
+          "use": "bohnen",
+          "amount": 250
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "2 EL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C vorheizen. Kartoffeln in kleine Würfel schneiden, mit 2 EL Öl auf einem Blech 30 Min. rösten.",
+        "Pflaumen entsteinen und halbieren. Feta in eine kleine Form legen, Pflaumen herum, mit Thymian, Honig und Öl beträufeln und 20 Min. mitbacken. Fürs Baby ein paar Pflaumen ohne Honig mitbacken.",
+        "Bohnen in Stücken 8 Min. in Wasser garen.",
+        "Kartoffeln salzen und mit Bohnen, Feta und Pflaumen anrichten."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzene Kartoffeln, weiche Bohnen und gebackene Pflaumen ohne Honig – kein Feta.",
+      "kniff": "Salzig trifft süß: Im Ofen wird Feta cremig, die Pflaumen geben Saft, Honig und Thymian verbinden beides. Funktioniert auch mit Äpfeln oder Birnen.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "sep_w3_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
+      "title": "Kürbis-Kartoffel-Suppe mit Feta-Bröseln & Pflaumenkompott",
+      "ingredients": [
+        {
+          "text": "250 g Kürbis",
+          "use": "kuerbis",
+          "amount": 0.2
+        },
+        {
+          "text": "400 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "50 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 50
+        },
+        {
+          "text": "250 g Pflaumen",
+          "use": "pflaumen",
+          "amount": 250
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "100 ml Milch"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Zwiebel, Kürbis und Kartoffeln würfeln und in Butter 3 Min. anschwitzen. 900 ml Wasser zugeben und 18 Min. köcheln.",
+        "Milch zugeben und fein pürieren.",
+        "Mit Brühe und Salz abschmecken und mit zerbröseltem Feta servieren.",
+        "Pflaumen entsteinen und mit 2 EL Wasser 8 Min. zu Kompott kochen – als Nachtisch."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Ungesalzene Suppe und ungesüßtes Pflaumenkompott.",
+      "kniff": "Reste werden Suppe: Kürbis und Kartoffeln ergeben zusammen eine samtige Basis, die kein Mehl und keine Sahne braucht. Das Kompott verwertet die letzten Pflaumen.",
+      "allergens": [
+        "milch"
+      ]
+    }
+  ]
+}

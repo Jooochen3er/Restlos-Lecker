@@ -6,6 +6,7 @@
   <title>Restlos Lecker – Familienküche</title>
   <meta name="description" content="Einmal einkaufen, fünf Abende kochen: saisonale Wochenpläne für die Familie, mit Baby-Portionen, Einkaufsliste und Küchen-Kniffen.">
   <meta name="theme-color" content="#faf4e3">
+  <script>try{var t=(JSON.parse(localStorage.getItem('wochentopf.v2')||'{}').settings||{}).theme;if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Restlos Lecker">
@@ -31,6 +32,7 @@
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
     <symbol id="i-baby" viewBox="0 0 24 24"><circle cx="12" cy="10" r="6"/><path d="M9.5 10h.01M14.5 10h.01M10 13c1.2.8 2.8.8 4 0M8 20c1-2 2.5-3 4-3s3 1 4 3"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></symbol>
     <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></symbol>
   </svg>
 
@@ -38,13 +40,17 @@
     <header class="app-header">
       <div class="brand"><img src="icons/logo-pot.png" alt="" width="40" height="37">Restlos Lecker</div>
       <button class="baby-toggle" id="babyToggle" aria-pressed="true">
-        <svg class="icon"><use href="#i-baby"/></svg><span>Baby an</span>
+        <svg class="icon"><use href="#i-baby"/></svg><span>Baby</span>
       </button>
     </header>
     <div class="timer-bar" id="timerBar" hidden aria-live="polite"></div>
   </div>
 
-  <nav class="week-selector" id="weekSelector" aria-label="Woche wählen"></nav>
+  <nav class="week-nav" id="weekNav" aria-label="Woche wählen">
+    <button class="nav-arrow" data-nav="prev" aria-label="Vorherige Woche"><svg class="icon rot90"><use href="#i-chev"/></svg></button>
+    <button class="week-current" id="weekCurrent" aria-haspopup="dialog" aria-expanded="false"></button>
+    <button class="nav-arrow" data-nav="next" aria-label="Nächste Woche"><svg class="icon rot-90"><use href="#i-chev"/></svg></button>
+  </nav>
 
   <main class="container">
     <section class="view" id="view-rezepte" aria-labelledby="weekTitle">
@@ -54,6 +60,16 @@
 
     <section class="view" id="view-einkauf" hidden aria-label="Einkaufen">
       <div id="shopping"></div>
+    </section>
+
+    <section class="view" id="view-kniffe" hidden aria-label="Kniffe">
+      <div class="week-head">
+        <div class="eyebrow">Kochschule</div>
+        <h2 class="h1">Kniff-Lexikon</h2>
+        <p class="lead">Alle Küchen-Kniffe aus den Rezepten und die wichtigsten Grundtechniken – zum Nachlesen und Abhaken.</p>
+        <label class="search"><span class="sr-only">Kniffe durchsuchen</span><input type="search" id="lexSearch" placeholder="Suchen, z. B. Risotto, Butter, Zwiebel …"></label>
+      </div>
+      <div id="lexList"></div>
     </section>
 
     <section class="view" id="view-favoriten" hidden aria-label="Favoriten">
@@ -73,9 +89,25 @@
   <nav class="tab-bar" aria-label="Hauptnavigation">
     <button class="tab" data-view="rezepte" aria-current="page"><svg class="icon"><use href="#i-book"/></svg>Rezepte</button>
     <button class="tab" data-view="einkauf"><svg class="icon"><use href="#i-basket"/></svg>Einkaufen</button>
+    <button class="tab" data-view="kniffe"><svg class="icon"><use href="#i-bulb"/></svg>Kniffe</button>
     <button class="tab" data-view="favoriten"><svg class="icon"><use href="#i-star"/></svg>Favoriten</button>
     <button class="tab" data-view="info"><svg class="icon"><use href="#i-info"/></svg>Info</button>
   </nav>
+
+  <div class="sheet-backdrop" id="weekSheet" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+      <div class="sheet-head">
+        <h2 class="h2" id="sheetTitle">Woche wählen</h2>
+        <button class="sheet-close" data-sheet="close" aria-label="Schließen"><svg class="icon"><use href="#i-x"/></svg></button>
+      </div>
+      <button class="tool-btn" id="sheetToday">● Zu dieser Woche</button>
+      <div id="sheetGrid"></div>
+    </div>
+  </div>
+
+  <div class="intro-backdrop" id="intro" hidden></div>
+
+  <div id="print" aria-hidden="true"></div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 

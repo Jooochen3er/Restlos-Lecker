@@ -1,0 +1,432 @@
+{
+  "id": "apr_w3",
+  "month": "April",
+  "monthNum": 4,
+  "week": 3,
+  "title": "Kohlrabi, Möhren & Rhabarber",
+  "intro": "Der erste Kohlrabi und Rhabarber – einmal herzhaft als Chutney zu Halloumi, einmal süß zu Pfannkuchen am Freitag.",
+  "shopping": [
+    {
+      "id": "kohlrabi",
+      "name": "Kohlrabi",
+      "qty": "3 Stück",
+      "amount": 3,
+      "unit": "Stück",
+      "price": 2.37,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "moehren",
+      "name": "Möhren",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "rhabarber",
+      "name": "Rhabarber",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "ingwer",
+      "name": "Ingwer",
+      "qty": "1 Stück (ca. 30 g)",
+      "amount": 30,
+      "unit": "g",
+      "price": 0.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "reibekaese",
+      "name": "Reibekäse (z. B. Gouda)",
+      "qty": "150 g",
+      "amount": 150,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "halloumi",
+      "name": "Halloumi",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 2.79,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrustfilet",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, wie das Hähnchen in Streifen oder Stücke schneiden und rundum knusprig braten (ca. 8 Min.). Bei Ofengerichten die letzten 20 Min. mitbacken."
+      }
+    }
+  ],
+  "pantry": [
+    {
+      "id": "mie",
+      "name": "Mie-Nudeln",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "erdnuss",
+      "name": "Erdnussmus (ohne Zusätze)",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "couscous",
+      "name": "Couscous",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "apr_w3_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 35,
+      "title": "Hähnchen-Kohlrabi-Rahmpfanne mit Salzkartoffeln",
+      "ingredients": [
+        {
+          "text": "400 g Hähnchenbrust",
+          "use": "haehnchen",
+          "amount": 400
+        },
+        {
+          "text": "1 Kohlrabi",
+          "use": "kohlrabi",
+          "amount": 1
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln schälen und in Wasser 20 Min. garen. Kohlrabi schälen und in Stifte schneiden, Möhren in Scheiben.",
+        "Hähnchen in Streifen in Öl 4 Min. scharf anbraten und herausnehmen. Zwiebel, Kohlrabi und Möhren 3 Min. braten, 150 ml Wasser zugeben und zugedeckt 6 Min. garen.",
+        "Hähnchen zurückgeben, Schmand und Muskat einrühren und 2 Min. ziehen lassen.",
+        "Mit Brühe, Salz und Pfeffer abschmecken und mit den Kartoffeln servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Hähnchen fein schneiden, mit weichem Gemüse, Rahm und zerdrückter Kartoffel – alles vor Brühe und Salz.",
+      "kniff": "Kohlrabi ist im Frühling zart und mild-nussig. Die Blätter nicht wegwerfen: Die jungen, inneren Blätter fein schneiden und wie Spinat mitgaren – sie haben mehr Vitamine als die Knolle.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "apr_w3_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
+      "title": "Asia-Nudeln mit Kohlrabi, Möhren & Erdnuss-Soja-Sauce",
+      "ingredients": [
+        {
+          "text": "250 g Mie-Nudeln",
+          "use": "mie",
+          "amount": 250
+        },
+        {
+          "text": "1 Kohlrabi",
+          "use": "kohlrabi",
+          "amount": 1
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "2 EL Erdnussmus (40 g)",
+          "use": "erdnuss",
+          "amount": 40
+        },
+        {
+          "text": "15 g Ingwer",
+          "use": "ingwer",
+          "amount": 15
+        },
+        {
+          "text": "2 Eier"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "2 EL Sojasauce",
+          "notForBaby": true
+        },
+        {
+          "text": "1 EL Rapsöl"
+        }
+      ],
+      "steps": [
+        "Nudeln nach Packung garen. Kohlrabi und Möhren in feine Stifte schneiden, Ingwer und Knoblauch reiben.",
+        "Gemüse in Öl 4 Min. knackig braten. Eier verquirlen und in der Pfanne stocken lassen.",
+        "Nudeln unterheben. Erdnussmus mit 4 EL heißem Wasser glattrühren.",
+        "Erdnusssauce und Sojasauce unterschwenken."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Nudeln, Gemüse und Ei abnehmen, bevor Sojasauce kommt. ½ TL verdünntes Erdnussmus untermischen.",
+      "kniff": "Gemüse-Stifte gleich dick schneiden, dann sind sie gleichzeitig gar. In der sehr heißen Pfanne bleibt Gemüse knackig – bei mittlerer Hitze wird es weich und wässrig.",
+      "allergens": [
+        "gluten",
+        "ei",
+        "erdnuss",
+        "soja"
+      ]
+    },
+    {
+      "id": "apr_w3_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 55,
+      "title": "Kohlrabi-Kartoffel-Gratin",
+      "ingredients": [
+        {
+          "text": "1 Kohlrabi",
+          "use": "kohlrabi",
+          "amount": 1
+        },
+        {
+          "text": "400 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "80 g Reibekäse",
+          "notForBaby": true,
+          "use": "reibekaese",
+          "amount": 80
+        },
+        {
+          "text": "250 ml Milch"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "Butter für die Form"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 190 °C vorheizen. Kohlrabi und Kartoffeln schälen und in dünne Scheiben hobeln.",
+        "Milch mit Schmand, Knoblauch und Muskat verrühren. Ein paar Scheiben mit etwas Milch fürs Baby in eine kleine ofenfeste Tasse geben.",
+        "Die übrige Milch salzen und pfeffern. Scheiben in die gefettete Form schichten, Milch angießen und mit Käse bestreuen.",
+        "40 Min. backen, bis alles weich und goldbraun ist. 10 Min. ruhen lassen."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Das kleine Gratin aus der Tasse ohne Salz und Käse ist weich und gut zu löffeln.",
+      "kniff": "Scheiben nicht waschen: Die Kartoffelstärke bindet die Milch zu einer cremigen Sauce. Kohlrabi bringt Frische und macht das Gratin leichter als eines nur aus Kartoffeln.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "apr_w3_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 40,
+      "title": "Halloumi mit Rhabarber-Ingwer-Chutney, Möhrenpüree & Couscous",
+      "ingredients": [
+        {
+          "text": "250 g Halloumi",
+          "notForBaby": true,
+          "use": "halloumi",
+          "amount": 250
+        },
+        {
+          "text": "200 g Rhabarber",
+          "use": "rhabarber",
+          "amount": 200
+        },
+        {
+          "text": "15 g Ingwer",
+          "use": "ingwer",
+          "amount": 15
+        },
+        {
+          "text": "400 g Möhren",
+          "use": "moehren",
+          "amount": 400
+        },
+        {
+          "text": "200 g Couscous",
+          "use": "couscous",
+          "amount": 200
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 EL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Rhabarber in Stücke schneiden, Zwiebel würfeln, Ingwer reiben. Mit Honig und 3 EL Wasser 10 Min. zu einem Chutney einkochen und salzen.",
+        "Möhren schälen, in Scheiben in Wasser 15 Min. weich kochen und mit Butter fein pürieren.",
+        "Couscous mit 250 ml kochendem Wasser quellen lassen.",
+        "Halloumi in Scheiben ohne Fett je Seite 2 Min. goldbraun braten. Püree salzen. Püree auf die Teller streichen, Couscous und Halloumi darauf, Chutney dazu."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzenes Möhrenpüree mit Couscous. Kein Halloumi (zu salzig) und kein Chutney (Honig).",
+      "kniff": "Süß, sauer, salzig: Das säuerliche Rhabarber-Chutney mit Honig ist der perfekte Gegenpart zum salzigen Halloumi. Rhabarber ist botanisch ein Gemüse – herzhaft zubereitet überrascht er alle.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "apr_w3_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
+      "title": "Pfannkuchen-Abend: süß mit Rhabarberkompott, herzhaft mit Käse",
+      "ingredients": [
+        {
+          "text": "300 g Rhabarber",
+          "use": "rhabarber",
+          "amount": 300
+        },
+        {
+          "text": "70 g Reibekäse",
+          "notForBaby": true,
+          "use": "reibekaese",
+          "amount": 70
+        },
+        {
+          "text": "250 g Mehl"
+        },
+        {
+          "text": "4 Eier"
+        },
+        {
+          "text": "500 ml Milch"
+        },
+        {
+          "text": "2 EL Zucker",
+          "notForBaby": true
+        },
+        {
+          "text": "Rapsöl zum Braten"
+        }
+      ],
+      "steps": [
+        "Mehl, Eier und Milch glattrühren und 10 Min. ruhen lassen.",
+        "Rhabarber in Stücke schneiden und mit 3 EL Wasser 8 Min. weich köcheln. Eine kleine Portion fürs Baby abnehmen und pürieren.",
+        "Das restliche Kompott mit Zucker süßen.",
+        "Pfannkuchen dünn ausbacken. Die Hälfte mit Käse bestreuen und zusammenklappen, die andere mit Kompott servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Einen Pfannkuchen ohne Käse in Streifen mit ungesüßtem Rhabarberpüree – es ist säuerlich, also nur wenig.",
+      "kniff": "Rhabarber nicht schälen, wenn die Stangen rot und dünn sind – die Schale gibt die schöne Farbe. Er zerfällt schnell, darum nur kurz köcheln. Am Freitag süß essen ist eine alte Tradition.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    }
+  ]
+}

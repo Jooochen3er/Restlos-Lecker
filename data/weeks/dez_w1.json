@@ -6,32 +6,136 @@
   "title": "Rotkohl, Kartoffeln & Bratwurst",
   "intro": "Ein Rotkohl, zwei Kilo Kartoffeln und ein Kilo Äpfel – mehr braucht der Winter nicht. Vier Bratwürste reichen für zwei Abende, weil sie Würze bringen statt Hauptdarsteller zu sein.",
   "shopping": [
-    { "id": "rotkohl", "name": "Rotkohl", "qty": "1 Kopf (ca. 1 kg)", "amount": 1, "unit": "Stück", "price": 1.29, "section": "Obst & Gemüse" },
-    { "id": "kartoffeln", "name": "Kartoffeln, vorwiegend festkochend", "qty": "2 kg", "amount": 2000, "unit": "g", "price": 2.49, "section": "Obst & Gemüse" },
-    { "id": "aepfel", "name": "Äpfel (z. B. Boskoop, Elstar)", "qty": "1 kg (ca. 6 Stück)", "amount": 6, "unit": "Stück", "price": 2.49, "section": "Obst & Gemüse" },
-    { "id": "sahne", "name": "Schlagsahne", "qty": "200 g", "amount": 200, "unit": "g", "price": 0.99, "section": "Kühlregal" },
-    { "id": "bratwurst", "name": "Grobe Bratwurst", "qty": "4 Stück (400 g)", "amount": 4, "unit": "Stück", "price": 3.49, "section": "Fleisch & Fisch" }
+    {
+      "id": "rotkohl",
+      "name": "Rotkohl",
+      "qty": "1 Kopf (ca. 1 kg)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, vorwiegend festkochend",
+      "qty": "2 kg",
+      "amount": 2000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "aepfel",
+      "name": "Äpfel (z. B. Boskoop, Elstar)",
+      "qty": "1 kg (ca. 6 Stück)",
+      "amount": 6,
+      "unit": "Stück",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "sahne",
+      "name": "Schlagsahne",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "bratwurst",
+      "name": "Grobe Bratwurst",
+      "qty": "4 Stück (400 g)",
+      "amount": 4,
+      "unit": "Stück",
+      "price": 3.49,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Vegetarische Bratwürste",
+        "qty": "4 Stück",
+        "price": 2.99,
+        "section": "Kühlregal",
+        "notForBaby": true,
+        "hint": "Vegetarische Bratwurst wie die Wurst verwenden, aber nur kurz braten (3–4 Min.), sie wird sonst trocken."
+      }
+    }
   ],
   "pantry": [
-    { "id": "linsen", "name": "Rote Linsen", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.79, "section": "Trockenware & Konserven" },
-    { "id": "preiselbeeren", "name": "Preiselbeeren (Glas)", "qty": "220 g", "amount": 220, "unit": "g", "price": 1.79, "section": "Trockenware & Konserven" }
+    {
+      "id": "linsen",
+      "name": "Rote Linsen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "preiselbeeren",
+      "name": "Preiselbeeren (Glas)",
+      "qty": "220 g",
+      "amount": 220,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "meals": [
     {
-      "id": "dez_w1_1", "day": 1, "label": "Alltag", "type": "veggie", "time": 35,
+      "id": "dez_w1_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
       "title": "Rotkohl-Linsen-Topf mit Apfel & Preiselbeeren",
       "ingredients": [
-        { "text": "350 g Rotkohl (gut ⅓)", "use": "rotkohl", "amount": 0.35 },
-        { "text": "200 g rote Linsen", "use": "linsen", "amount": 200 },
-        { "text": "300 g Kartoffeln", "use": "kartoffeln", "amount": 300 },
-        { "text": "1 Apfel", "use": "aepfel", "amount": 1 },
-        { "text": "2 EL Preiselbeeren", "use": "preiselbeeren", "amount": 40, "notForBaby": true },
-        { "text": "1 Zwiebel" },
-        { "text": "2 Lorbeerblätter" },
-        { "text": "2 EL Rapsöl" },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "1–2 EL Balsamico", "notForBaby": true },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "350 g Rotkohl (gut ⅓)",
+          "use": "rotkohl",
+          "amount": 0.35
+        },
+        {
+          "text": "200 g rote Linsen",
+          "use": "linsen",
+          "amount": 200
+        },
+        {
+          "text": "300 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 300
+        },
+        {
+          "text": "1 Apfel",
+          "use": "aepfel",
+          "amount": 1
+        },
+        {
+          "text": "2 EL Preiselbeeren",
+          "use": "preiselbeeren",
+          "amount": 40,
+          "notForBaby": true
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Lorbeerblätter"
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "1–2 EL Balsamico",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Rotkohl vierteln, den Strunk herausschneiden und ein gutes Drittel fein hobeln. Den Rest in Folie gewickelt kühl lagern. Zwiebel würfeln, Apfel und geschälte Kartoffeln in 1 cm große Würfel schneiden.",
@@ -41,21 +145,52 @@
       ],
       "babyAfterStep": 3,
       "baby": "Eine Portion ohne Lorbeer abnehmen und grob zerdrücken. Weiche Kartoffel- und Apfelwürfel kann das Baby selbst greifen.",
-      "kniff": "Rotkohl ist ein natürlicher Farbindikator: Säure (Balsamico, Apfel) hält ihn leuchtend rot, ohne Säure wird er blaugrau. Darum heißt er im Süden „Blaukraut“. Die Süße der Preiselbeeren gleicht die Säure aus – das ist das klassische Süß-Sauer."
+      "kniff": "Rotkohl ist ein natürlicher Farbindikator: Säure (Balsamico, Apfel) hält ihn leuchtend rot, ohne Säure wird er blaugrau. Darum heißt er im Süden „Blaukraut“. Die Süße der Preiselbeeren gleicht die Säure aus – das ist das klassische Süß-Sauer.",
+      "allergens": []
     },
     {
-      "id": "dez_w1_2", "day": 2, "label": "Alltag", "type": "fleisch", "time": 40,
+      "id": "dez_w1_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 40,
       "title": "Kartoffel-Bratwurst-Gulasch mit Paprika & Senf",
       "ingredients": [
-        { "text": "600 g Kartoffeln", "use": "kartoffeln", "amount": 600 },
-        { "text": "2 grobe Bratwürste", "use": "bratwurst", "amount": 2, "notForBaby": true },
-        { "text": "2 Zwiebeln" },
-        { "text": "1 EL Tomatenmark" },
-        { "text": "2 TL Paprikapulver" },
-        { "text": "1 TL getrockneter Majoran oder Thymian" },
-        { "text": "1 EL Senf", "notForBaby": true },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "2 grobe Bratwürste",
+          "use": "bratwurst",
+          "amount": 2,
+          "notForBaby": true
+        },
+        {
+          "text": "2 Zwiebeln"
+        },
+        {
+          "text": "1 EL Tomatenmark"
+        },
+        {
+          "text": "2 TL Paprikapulver"
+        },
+        {
+          "text": "1 TL getrockneter Majoran oder Thymian"
+        },
+        {
+          "text": "1 EL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Zwiebeln würfeln, Kartoffeln schälen und in 2 cm große Würfel schneiden. Bratwürste in Scheiben schneiden.",
@@ -65,25 +200,75 @@
       ],
       "babyAfterStep": 3,
       "baby": "Kartoffeln mit Sauce abnehmen, bevor Brühe, Senf und Wurst dazukommen. Bratwurst ist stark gesalzen und für Babys nicht geeignet.",
-      "kniff": "Der Bratsatz ist Geschmack: Die braunen Reste der Wurst am Topfboden lösen sich, wenn Zwiebeln und Wasser dazukommen. Zerfallende Kartoffeln geben Stärke ab und binden das Gulasch ganz ohne Mehl."
+      "kniff": "Der Bratsatz ist Geschmack: Die braunen Reste der Wurst am Topfboden lösen sich, wenn Zwiebeln und Wasser dazukommen. Zerfallende Kartoffeln geben Stärke ab und binden das Gulasch ganz ohne Mehl.",
+      "allergens": [
+        "senf"
+      ]
     },
     {
-      "id": "dez_w1_3", "day": 3, "label": "Highlight", "type": "fleisch", "time": 50,
+      "id": "dez_w1_3",
+      "day": 3,
+      "label": "Highlight",
+      "type": "fleisch",
+      "time": 50,
       "title": "Himmel un Ääd: Nussbutter-Püree mit Bratwurst, Apfel & Balsamico-Rotkohl",
       "ingredients": [
-        { "text": "700 g Kartoffeln", "use": "kartoffeln", "amount": 700 },
-        { "text": "2 grobe Bratwürste", "use": "bratwurst", "amount": 2, "notForBaby": true },
-        { "text": "350 g Rotkohl", "use": "rotkohl", "amount": 0.35 },
-        { "text": "2 Äpfel", "use": "aepfel", "amount": 2 },
-        { "text": "100 g Sahne", "use": "sahne", "amount": 100 },
-        { "text": "3 EL Preiselbeeren", "use": "preiselbeeren", "amount": 60, "notForBaby": true },
-        { "text": "4 EL Butter" },
-        { "text": "1 Zwiebel" },
-        { "text": "1 EL Mehl" },
-        { "text": "1 Prise Muskat" },
-        { "text": "1 EL Balsamico", "notForBaby": true },
-        { "text": "1 Prise Zucker", "notForBaby": true },
-        { "text": "Salz", "notForBaby": true }
+        {
+          "text": "700 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 700
+        },
+        {
+          "text": "2 grobe Bratwürste",
+          "use": "bratwurst",
+          "amount": 2,
+          "notForBaby": true
+        },
+        {
+          "text": "350 g Rotkohl",
+          "use": "rotkohl",
+          "amount": 0.35
+        },
+        {
+          "text": "2 Äpfel",
+          "use": "aepfel",
+          "amount": 2
+        },
+        {
+          "text": "100 g Sahne",
+          "use": "sahne",
+          "amount": 100
+        },
+        {
+          "text": "3 EL Preiselbeeren",
+          "use": "preiselbeeren",
+          "amount": 60,
+          "notForBaby": true
+        },
+        {
+          "text": "4 EL Butter"
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "1 EL Balsamico",
+          "notForBaby": true
+        },
+        {
+          "text": "1 Prise Zucker",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Kartoffeln schälen und in Wasser 20 Min. weich kochen. Rotkohl fein hobeln, 1 Apfel in Spalten schneiden. Beides mit 1 EL Butter und 100 ml Wasser zugedeckt 20 Min. schmoren.",
@@ -94,22 +279,61 @@
       ],
       "babyAfterStep": 2,
       "baby": "Ungesalzenes Püree mit weichem, ungewürztem Apfel-Rotkohl geben. Keine Bratwurst und keine Röstzwiebeln.",
-      "kniff": "„Himmel un Ääd“ ist ein rheinischer Klassiker: Äpfel vom Baum (Himmel) und Kartoffeln aus der Erde. Fürs Püree die Kartoffeln nur stampfen, nie mixen – der Pürierstab macht Kleister. Warme Nussbutter-Sahne zieht besser ein als kalte."
+      "kniff": "„Himmel un Ääd“ ist ein rheinischer Klassiker: Äpfel vom Baum (Himmel) und Kartoffeln aus der Erde. Fürs Püree die Kartoffeln nur stampfen, nie mixen – der Pürierstab macht Kleister. Warme Nussbutter-Sahne zieht besser ein als kalte.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     },
     {
-      "id": "dez_w1_4", "day": 4, "label": "Alltag", "type": "veggie", "time": 35,
+      "id": "dez_w1_4",
+      "day": 4,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
       "title": "Rotkohl-Apfel-Suppe mit roten Linsen & Sahnehaube",
       "ingredients": [
-        { "text": "Rotkohl-Rest (ca. 300 g)", "use": "rotkohl", "amount": 0.3 },
-        { "text": "100 g rote Linsen", "use": "linsen", "amount": 100 },
-        { "text": "1 Apfel", "use": "aepfel", "amount": 1 },
-        { "text": "100 g Sahne", "use": "sahne", "amount": 100 },
-        { "text": "1 Zwiebel" },
-        { "text": "1 Lorbeerblatt" },
-        { "text": "1 EL Butter" },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "1 EL Balsamico", "notForBaby": true },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "Rotkohl-Rest (ca. 300 g)",
+          "use": "rotkohl",
+          "amount": 0.3
+        },
+        {
+          "text": "100 g rote Linsen",
+          "use": "linsen",
+          "amount": 100
+        },
+        {
+          "text": "1 Apfel",
+          "use": "aepfel",
+          "amount": 1
+        },
+        {
+          "text": "100 g Sahne",
+          "use": "sahne",
+          "amount": 100
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 Lorbeerblatt"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "1 EL Balsamico",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Zwiebel würfeln, Rotkohl grob schneiden, Apfel schälen und würfeln.",
@@ -119,20 +343,51 @@
       ],
       "babyAfterStep": 3,
       "baby": "Die ungewürzte, pürierte Suppe ist ein idealer Brei. Etwas dicker lassen, damit sie gut am Löffel hält.",
-      "kniff": "Ein Spritzer Säure ganz am Ende lässt die Suppe leuchtend pink statt violett-grau werden. Die Linsen machen sie sämig und sättigend, ohne dass Mehl nötig ist."
+      "kniff": "Ein Spritzer Säure ganz am Ende lässt die Suppe leuchtend pink statt violett-grau werden. Die Linsen machen sie sämig und sättigend, ohne dass Mehl nötig ist.",
+      "allergens": [
+        "milch"
+      ]
     },
     {
-      "id": "dez_w1_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 35,
+      "id": "dez_w1_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
       "title": "Knusprige Reibekuchen mit schnellem Apfelkompott",
       "ingredients": [
-        { "text": "400 g Kartoffeln", "use": "kartoffeln", "amount": 400 },
-        { "text": "2 Äpfel", "use": "aepfel", "amount": 2 },
-        { "text": "120 g Preiselbeeren (Rest, optional)", "use": "preiselbeeren", "amount": 120, "notForBaby": true },
-        { "text": "1 Zwiebel" },
-        { "text": "2 Eier" },
-        { "text": "2 EL Mehl" },
-        { "text": "Rapsöl zum Braten" },
-        { "text": "Salz", "notForBaby": true }
+        {
+          "text": "400 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "2 Äpfel",
+          "use": "aepfel",
+          "amount": 2
+        },
+        {
+          "text": "120 g Preiselbeeren (Rest, optional)",
+          "use": "preiselbeeren",
+          "amount": 120,
+          "notForBaby": true
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Eier"
+        },
+        {
+          "text": "2 EL Mehl"
+        },
+        {
+          "text": "Rapsöl zum Braten"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Äpfel schälen, würfeln und mit 3 EL Wasser 10 Min. zu einem stückigen Kompott köcheln – ohne Zucker.",
@@ -142,7 +397,11 @@
       ],
       "babyAfterStep": 3,
       "baby": "Vor dem Salzen ein paar kleine, dünne Puffer braten, bis sie ganz durch sind, und auf Küchenpapier abtropfen lassen. Mit ungesüßtem Apfelkompott servieren.",
-      "kniff": "Trocken ist knusprig: Das Kartoffelwasser muss raus, sonst dämpfen die Puffer. Die abgesetzte Stärke kommt aber zurück – sie bindet und sorgt für die Kruste. Erst ins Öl geben, wenn es richtig heiß ist."
+      "kniff": "Trocken ist knusprig: Das Kartoffelwasser muss raus, sonst dämpfen die Puffer. Die abgesetzte Stärke kommt aber zurück – sie bindet und sorgt für die Kruste. Erst ins Öl geben, wenn es richtig heiß ist.",
+      "allergens": [
+        "gluten",
+        "ei"
+      ]
     }
   ]
 }

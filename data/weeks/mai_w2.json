@@ -1,0 +1,426 @@
+{
+  "id": "mai_w2",
+  "month": "Mai",
+  "monthNum": 5,
+  "week": 2,
+  "title": "Spitzkohl, Frühlingszwiebeln & Möhren",
+  "intro": "Asiatische Frühlingswoche: knackiger Kohl, Frühlingszwiebeln und Möhren in fünf Varianten. Das Hack gibt es frisch am ersten Tag.",
+  "shopping": [
+    {
+      "id": "spitzkohl",
+      "name": "Spitzkohl",
+      "qty": "1 Stück (ca. 1 kg)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 1.79,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "fruehlingszwiebeln",
+      "name": "Frühlingszwiebeln",
+      "qty": "2 Bund",
+      "amount": 2,
+      "unit": "Bund",
+      "price": 1.58,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "moehren",
+      "name": "Möhren",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "salat",
+      "name": "Kopfsalat",
+      "qty": "1 Kopf",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "limetten",
+      "name": "Limetten",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 0.98,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "tofu",
+      "name": "Natur-Tofu",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hack",
+      "name": "Rinderhackfleisch",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.49,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Sojahack (trocken)",
+        "qty": "150 g",
+        "price": 1.99,
+        "section": "Trockenware & Konserven",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Sojahack 10 Min. in 300 ml heißem Wasser quellen lassen, gut ausdrücken und dann genau wie Hackfleisch kräftig anbraten. Für Bällchen mit Ei und Paniermehl binden."
+      }
+    }
+  ],
+  "pantry": [
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "farfalle",
+      "name": "Farfalle (Schleifennudeln)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "mie",
+      "name": "Mie-Nudeln",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "erdnuss",
+      "name": "Erdnussmus (ohne Zusätze)",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "sesam",
+      "name": "Sesam",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "mai_w2_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 30,
+      "title": "Thai-Hack mit Röstreis in Salatschiffchen (Larb)",
+      "ingredients": [
+        {
+          "text": "400 g Rinderhack",
+          "use": "hack",
+          "amount": 400
+        },
+        {
+          "text": "1 Kopfsalat",
+          "notForBaby": true,
+          "use": "salat",
+          "amount": 1
+        },
+        {
+          "text": "1 Bund Frühlingszwiebeln",
+          "use": "fruehlingszwiebeln",
+          "amount": 1
+        },
+        {
+          "text": "200 g Möhren",
+          "use": "moehren",
+          "amount": 200
+        },
+        {
+          "text": "1 Limette",
+          "use": "limetten",
+          "amount": 1
+        },
+        {
+          "text": "250 g Basmatireis + 2 EL extra",
+          "use": "reis",
+          "amount": 270
+        },
+        {
+          "text": "2 EL Sojasauce",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Zucker"
+        }
+      ],
+      "steps": [
+        "Reis in 500 ml Wasser quellen lassen. 2 EL rohen Reis in einer trockenen Pfanne goldbraun rösten und im Mörser grob zerstoßen.",
+        "Hack in der heißen Pfanne krümelig braun braten. Frühlingszwiebeln in Ringe schneiden, Möhren raspeln und 2 Min. mitbraten.",
+        "Limettensaft, Sojasauce, Zucker und Röstreis-Pulver unterrühren.",
+        "Salatblätter als Schiffchen mit dem Hack füllen, Reis dazu reichen."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Hack mit Möhren und Reis vor Sojasauce und Limette abnehmen. Salatblätter sind fürs Baby schwer zu kauen.",
+      "kniff": "Khao Khua – geröstetes Reispulver – ist die Geheimzutat im thailändischen Larb: Es bringt nussiges Aroma und Crunch und kostet praktisch nichts. Im Glas hält es Wochen.",
+      "allergens": [
+        "gluten",
+        "soja"
+      ]
+    },
+    {
+      "id": "mai_w2_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
+      "title": "Krautfleckerl: Spitzkohl-Nudeln mit Butter & Kümmel",
+      "ingredients": [
+        {
+          "text": "300 g Farfalle",
+          "use": "farfalle",
+          "amount": 300
+        },
+        {
+          "text": "400 g Spitzkohl",
+          "use": "spitzkohl",
+          "amount": 0.4
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "1 TL Zucker"
+        },
+        {
+          "text": "½ TL Kümmel (oder Kreuzkümmel)"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Spitzkohl in 2 cm große Quadrate schneiden, Zwiebel würfeln.",
+        "Zucker in Butter hell karamellisieren, Zwiebel und Kohl zugeben und bei mittlerer Hitze 12 Min. braten, bis der Kohl weich und leicht gebräunt ist. Kümmel zugeben.",
+        "Nudeln in ungesalzenem Wasser kochen und unter den Kohl mischen.",
+        "Kräftig pfeffern und salzen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Nudeln mit weichem Kohl vor Salz und Pfeffer – Kümmel ist mild und gut verträglich.",
+      "kniff": "Krautfleckerl ist ein österreichischer Klassiker aus drei Zutaten. Der Trick ist der karamellisierte Zucker: Er gibt dem Kohl eine süßlich-röstige Note. Kümmel macht Kohl bekömmlicher.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "mai_w2_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
+      "title": "Gebratener Reis mit Spitzkohl, Möhren & Ei",
+      "ingredients": [
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "300 g Spitzkohl",
+          "use": "spitzkohl",
+          "amount": 0.3
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "½ Bund Frühlingszwiebeln",
+          "use": "fruehlingszwiebeln",
+          "amount": 0.5
+        },
+        {
+          "text": "3 Eier"
+        },
+        {
+          "text": "2 EL Sojasauce",
+          "notForBaby": true
+        },
+        {
+          "text": "3 EL Rapsöl"
+        }
+      ],
+      "steps": [
+        "Reis kochen, auf einem Teller ausbreiten und 10 Min. abdampfen lassen.",
+        "Kohl in Streifen, Möhren in Stifte schneiden und in sehr heißem Öl 3 Min. braten.",
+        "Reis zugeben, 3 Min. braten. Eier in einer Mulde stocken lassen und unterrühren.",
+        "Mit Sojasauce würzen und mit Frühlingszwiebeln bestreuen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Reis, Gemüse und durchgestocktes Ei vor der Sojasauce abnehmen.",
+      "kniff": "Frisch gekochten Reis ausbreiten und abdampfen lassen – so wird er trocken wie Reis vom Vortag, ist aber sicherer. Die Pfanne muss so heiß sein, dass der Reis springt.",
+      "allergens": [
+        "gluten",
+        "ei",
+        "soja"
+      ]
+    },
+    {
+      "id": "mai_w2_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 40,
+      "title": "Knuspriger Sesam-Tofu mit Möhren & Erdnuss-Limetten-Dip",
+      "ingredients": [
+        {
+          "text": "400 g Tofu",
+          "use": "tofu",
+          "amount": 400
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "½ Bund Frühlingszwiebeln",
+          "use": "fruehlingszwiebeln",
+          "amount": 0.5
+        },
+        {
+          "text": "2 EL Erdnussmus (40 g)",
+          "use": "erdnuss",
+          "amount": 40
+        },
+        {
+          "text": "1 Limette",
+          "use": "limetten",
+          "amount": 1
+        },
+        {
+          "text": "1 EL Sesam",
+          "use": "sesam",
+          "amount": 15
+        },
+        {
+          "text": "2 EL Mehl"
+        },
+        {
+          "text": "2 EL Sojasauce",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "3 EL Rapsöl"
+        }
+      ],
+      "steps": [
+        "Tofu 10 Min. in einem Küchentuch pressen, in Würfel schneiden, ein paar fürs Baby beiseitelegen und den Rest in Mehl wenden.",
+        "Möhren in Stifte schneiden und in 1 EL Öl 5 Min. braten. Tofu in 2 EL Öl 8 Min. rundum knusprig braten, die Baby-Würfel ohne Mehl mitbraten.",
+        "Erdnussmus mit Limettensaft, Sojasauce, Honig und 3 EL warmem Wasser glattrühren.",
+        "Tofu und Möhren mit Sesam und Frühlingszwiebeln bestreuen und mit dem Dip servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Weiche, ungemehlte Tofuwürfel und Möhrenstifte als Fingerfood, dazu etwas verdünntes Erdnussmus (ohne Honig und Soja).",
+      "kniff": "Mehl statt Stärke: Eine dünne Mehlschicht macht Tofu knusprig, wenn er vorher gut gepresst wurde. Erdnuss, Limette, Soja und etwas Süße – diese vier sind die Basis fast jeder südostasiatischen Sauce.",
+      "allergens": [
+        "gluten",
+        "erdnuss",
+        "sesam",
+        "soja"
+      ]
+    },
+    {
+      "id": "mai_w2_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 20,
+      "title": "Kalte Erdnuss-Nudeln mit Spitzkohl & Möhren",
+      "ingredients": [
+        {
+          "text": "250 g Mie-Nudeln",
+          "use": "mie",
+          "amount": 250
+        },
+        {
+          "text": "300 g Spitzkohl",
+          "use": "spitzkohl",
+          "amount": 0.3
+        },
+        {
+          "text": "200 g Möhren",
+          "use": "moehren",
+          "amount": 200
+        },
+        {
+          "text": "2 EL Erdnussmus (40 g)",
+          "use": "erdnuss",
+          "amount": 40
+        },
+        {
+          "text": "1 EL Sesam",
+          "use": "sesam",
+          "amount": 15
+        },
+        {
+          "text": "2 EL Sojasauce",
+          "notForBaby": true
+        },
+        {
+          "text": "1 EL Essig"
+        },
+        {
+          "text": "1 TL Zucker"
+        }
+      ],
+      "steps": [
+        "Nudeln garen, kalt abspülen und abtropfen lassen.",
+        "Kohl sehr fein hobeln, Möhren raspeln.",
+        "Erdnussmus mit Essig und 4 EL Wasser glattrühren. Fürs Baby Nudeln und Möhren mit etwas Sauce abnehmen.",
+        "Restliche Sauce mit Sojasauce und Zucker abschmecken, mit Nudeln und Gemüse mischen und mit geröstetem Sesam bestreuen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Weiche Nudeln mit gedünsteten (statt rohen) Möhren und ungesalzener Erdnusssauce.",
+      "kniff": "Kalte Nudeln sind das perfekte Sommer-Restegericht. Nach dem Kochen kalt abspülen, sonst kleben sie. Roher Spitzkohl ist zarter als Weißkohl und braucht kein Kneten.",
+      "allergens": [
+        "gluten",
+        "ei",
+        "erdnuss",
+        "sesam",
+        "soja"
+      ]
+    }
+  ]
+}

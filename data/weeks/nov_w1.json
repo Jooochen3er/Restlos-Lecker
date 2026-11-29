@@ -6,34 +6,176 @@
   "title": "Kürbis, Pilze & Lauch",
   "intro": "Ein Hokkaido reicht für drei Abende. Die Salsiccia kommt gleich am ersten Tag in die Pfanne, Halloumi und Linsen halten problemlos bis Tag 4.",
   "shopping": [
-    { "id": "kuerbis", "name": "Hokkaido-Kürbis", "qty": "1 Stück (ca. 1,2 kg)", "amount": 1, "unit": "Stück", "price": 2.49, "section": "Obst & Gemüse" },
-    { "id": "lauch", "name": "Lauch", "qty": "2 Stangen", "amount": 2, "unit": "Stangen", "price": 1.58, "section": "Obst & Gemüse" },
-    { "id": "pilze", "name": "Braune Champignons", "qty": "250 g", "amount": 250, "unit": "g", "price": 1.99, "section": "Obst & Gemüse" },
-    { "id": "zitrone", "name": "Bio-Zitronen", "qty": "2 Stück", "amount": 2, "unit": "Stück", "price": 1.29, "section": "Obst & Gemüse" },
-    { "id": "gnocchi", "name": "Frische Gnocchi", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.69, "section": "Kühlregal" },
-    { "id": "schmand", "name": "Schmand", "qty": "200 g", "amount": 200, "unit": "g", "price": 0.89, "section": "Kühlregal" },
-    { "id": "halloumi", "name": "Halloumi", "qty": "250 g", "amount": 250, "unit": "g", "price": 2.79, "section": "Kühlregal" },
-    { "id": "salsiccia", "name": "Salsiccia (ital. Bratwurst)", "qty": "400 g", "amount": 400, "unit": "g", "price": 4.99, "section": "Fleisch & Fisch", "tip": "Günstiger: 4 grobe Bratwürste – das Brät genauso aus der Haut drücken." }
+    {
+      "id": "kuerbis",
+      "name": "Hokkaido-Kürbis",
+      "qty": "1 Stück (ca. 1,2 kg)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "lauch",
+      "name": "Lauch",
+      "qty": "2 Stangen",
+      "amount": 2,
+      "unit": "Stangen",
+      "price": 1.58,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "pilze",
+      "name": "Braune Champignons",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitronen",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "gnocchi",
+      "name": "Frische Gnocchi",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.69,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "halloumi",
+      "name": "Halloumi",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 2.79,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "salsiccia",
+      "name": "Salsiccia (ital. Bratwurst)",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Fleisch & Fisch",
+      "tip": "Günstiger: 4 grobe Bratwürste – das Brät genauso aus der Haut drücken.",
+      "veggie": {
+        "name": "Vegetarische Bratwürste",
+        "qty": "4 Stück",
+        "price": 2.99,
+        "section": "Kühlregal",
+        "notForBaby": true,
+        "hint": "Vegetarische Bratwurst wie die Wurst verwenden, aber nur kurz braten (3–4 Min.), sie wird sonst trocken. Für Nocken oder Bällchen in Scheiben schneiden."
+      }
+    }
   ],
   "pantry": [
-    { "id": "reis", "name": "Basmatireis", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.29, "section": "Trockenware & Konserven" },
-    { "id": "linsen", "name": "Rote Linsen", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.79, "section": "Trockenware & Konserven" },
-    { "id": "nudeln", "name": "Bandnudeln / Tagliatelle", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" }
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "linsen",
+      "name": "Rote Linsen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "nudeln",
+      "name": "Bandnudeln / Tagliatelle",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "passiert",
+      "name": "Passierte Tomaten",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.69,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "meals": [
     {
-      "id": "nov_w1_1", "day": 1, "label": "Alltag", "type": "fleisch", "time": 25,
+      "id": "nov_w1_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 25,
       "title": "Gnocchi mit Pilzen, Salsiccia-Nocken & Nussbutter-Schmand",
       "ingredients": [
-        { "text": "500 g frische Gnocchi", "use": "gnocchi", "amount": 500 },
-        { "text": "400 g Salsiccia", "use": "salsiccia", "amount": 400, "notForBaby": true },
-        { "text": "1 Stange Lauch", "use": "lauch", "amount": 1 },
-        { "text": "125 g braune Champignons", "use": "pilze", "amount": 125 },
-        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "2 EL Butter" },
-        { "text": "1 TL getrockneter Thymian" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "500 g frische Gnocchi",
+          "use": "gnocchi",
+          "amount": 500
+        },
+        {
+          "text": "400 g Salsiccia",
+          "use": "salsiccia",
+          "amount": 400,
+          "notForBaby": true
+        },
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
+          "amount": 1
+        },
+        {
+          "text": "125 g braune Champignons",
+          "use": "pilze",
+          "amount": 125
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Lauch längs halbieren, gründlich waschen und in feine Ringe schneiden. Champignons trocken abreiben und vierteln. Einen kleinen Topf Wasser (ohne Salz) für die Baby-Gnocchi aufsetzen.",
@@ -44,18 +186,45 @@
       ],
       "babyAfterStep": 2,
       "baby": "Eine Handvoll Gnocchi im ungesalzenen Wasser 2–3 Min. weich kochen, halbieren und mit 2 EL Lauch-Pilz-Gemüse und einem Klecks Schmand servieren. Keine Salsiccia – sie ist stark gesalzen und gewürzt.",
-      "kniff": "Beurre noisette (Nussbutter): Wenn Butter schäumt, bräunen die Milcheiweiße am Pfannenboden und schmecken nach Haselnuss. Sobald sie hellbraun ist, sofort weiterarbeiten – ein paar Sekunden später wird sie bitter. Die Zitronenschale bringt Frische gegen das Fett von Wurst und Schmand."
+      "kniff": "Beurre noisette (Nussbutter): Wenn Butter schäumt, bräunen die Milcheiweiße am Pfannenboden und schmecken nach Haselnuss. Sobald sie hellbraun ist, sofort weiterarbeiten – ein paar Sekunden später wird sie bitter. Die Zitronenschale bringt Frische gegen das Fett von Wurst und Schmand.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     },
     {
-      "id": "nov_w1_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 30,
+      "id": "nov_w1_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
       "title": "Kürbis-Pilz-Reispfanne mit Soja-Glanz & Spiegelei",
       "ingredients": [
-        { "text": "250 g Basmatireis", "use": "reis", "amount": 250 },
-        { "text": "½ Hokkaido-Kürbis", "use": "kuerbis", "amount": 0.5 },
-        { "text": "125 g braune Champignons", "use": "pilze", "amount": 125 },
-        { "text": "3 Eier" },
-        { "text": "2 EL helle Sojasauce", "notForBaby": true },
-        { "text": "2 EL Rapsöl" }
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "½ Hokkaido-Kürbis",
+          "use": "kuerbis",
+          "amount": 0.5
+        },
+        {
+          "text": "125 g braune Champignons",
+          "use": "pilze",
+          "amount": 125
+        },
+        {
+          "text": "3 Eier"
+        },
+        {
+          "text": "2 EL helle Sojasauce",
+          "notForBaby": true
+        },
+        {
+          "text": "2 EL Rapsöl"
+        }
       ],
       "steps": [
         "Reis in einem Sieb waschen, bis das Wasser klar bleibt. Mit 500 ml Wasser aufkochen und zugedeckt bei kleinster Hitze 12 Min. quellen lassen – ohne Salz.",
@@ -66,20 +235,55 @@
       ],
       "babyAfterStep": 3,
       "baby": "Kürbis, Pilze und ungesalzenen Reis abnehmen, bevor die Sojasauce kommt. Für das Baby ein Ei mitbraten, bis das Eigelb ganz fest ist, und in Streifen schneiden – gutes Fingerfood.",
-      "kniff": "Röstaromen entstehen nur bei trockener, starker Hitze: Pfanne richtig heiß, nicht zu voll, Würfel in Ruhe lassen. Liegen sie zu eng, dämpfen sie im eigenen Saft. Sojasauce erst ganz am Ende – ihr Zucker würde sonst verbrennen."
+      "kniff": "Röstaromen entstehen nur bei trockener, starker Hitze: Pfanne richtig heiß, nicht zu voll, Würfel in Ruhe lassen. Liegen sie zu eng, dämpfen sie im eigenen Saft. Sojasauce erst ganz am Ende – ihr Zucker würde sonst verbrennen.",
+      "allergens": [
+        "gluten",
+        "ei",
+        "soja"
+      ]
     },
     {
-      "id": "nov_w1_3", "day": 3, "label": "Alltag", "type": "veggie", "time": 20,
+      "id": "nov_w1_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 20,
       "title": "Tagliatelle mit Lauch-Fondue, Muskat & Pfeffer-Crunch",
       "ingredients": [
-        { "text": "300 g Bandnudeln", "use": "nudeln", "amount": 300 },
-        { "text": "1 Stange Lauch", "use": "lauch", "amount": 1 },
-        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 EL Butter" },
-        { "text": "1 Prise Muskatnuss" },
-        { "text": "1 TL schwarze Pfefferkörner", "notForBaby": true },
-        { "text": "Salz", "notForBaby": true }
+        {
+          "text": "300 g Bandnudeln",
+          "use": "nudeln",
+          "amount": 300
+        },
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
+          "amount": 1
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "1 Prise Muskatnuss"
+        },
+        {
+          "text": "1 TL schwarze Pfefferkörner",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Wasser für die Nudeln aufsetzen. Lauch längs halbieren, waschen und in hauchfeine Ringe schneiden.",
@@ -90,21 +294,59 @@
       ],
       "babyAfterStep": 4,
       "baby": "Nudeln mit der Lauch-Schmand-Sauce abnehmen, bevor gesalzen und gepfeffert wird. Bandnudeln in kurze Stücke schneiden, damit das Baby sie greifen kann.",
-      "kniff": "Lauch-Fondue: Lauch wird langsam mit Fett und etwas Wasser gegart statt gebraten – so wird er butterweich und süß. Die Stärke im Nudelwasser verbindet Fett und Flüssigkeit zu einer Sauce, die an den Nudeln haftet. Gerösteter, grob zerstoßener Pfeffer schmeckt blumig statt nur scharf."
+      "kniff": "Lauch-Fondue: Lauch wird langsam mit Fett und etwas Wasser gegart statt gebraten – so wird er butterweich und süß. Die Stärke im Nudelwasser verbindet Fett und Flüssigkeit zu einer Sauce, die an den Nudeln haftet. Gerösteter, grob zerstoßener Pfeffer schmeckt blumig statt nur scharf.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     },
     {
-      "id": "nov_w1_4", "day": 4, "label": "Highlight", "type": "veggie", "time": 35,
+      "id": "nov_w1_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 35,
       "title": "Krosser Halloumi auf Balsamico-Linsen mit geschmortem Kürbis",
       "ingredients": [
-        { "text": "250 g Halloumi", "use": "halloumi", "amount": 250, "notForBaby": true },
-        { "text": "250 g rote Linsen (⅓ davon für Tag 5)", "use": "linsen", "amount": 250 },
-        { "text": "Gut die Hälfte vom Kürbis-Rest", "use": "kuerbis", "amount": 0.3 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 Zwiebel" },
-        { "text": "1 EL Butter" },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "2 EL Balsamico", "notForBaby": true },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "250 g Halloumi",
+          "use": "halloumi",
+          "amount": 250,
+          "notForBaby": true
+        },
+        {
+          "text": "250 g rote Linsen (⅓ davon für Tag 5)",
+          "use": "linsen",
+          "amount": 250
+        },
+        {
+          "text": "Gut die Hälfte vom Kürbis-Rest",
+          "use": "kuerbis",
+          "amount": 0.3
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "2 EL Balsamico",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Zwiebel fein würfeln und in 1 EL Öl glasig dünsten. Linsen abspülen, zugeben, 600 ml Wasser angießen und 12–15 Min. weich köcheln.",
@@ -115,31 +357,78 @@
       ],
       "babyAfterStep": 2,
       "baby": "Weiche, ungewürzte Linsen löffeln und weiche Kürbisspalten (Schale ab) als Fingerfood geben. Halloumi weglassen – er ist sehr salzig.",
-      "kniff": "Säure kommt zum Schluss: Balsamico und Zitrone halten Hülsenfrüchte beim Kochen hart und verlieren ihr Aroma. Halloumi brät ohne Fett, weil er kaum schmilzt – die Pfanne muss nur heiß genug für eine Kruste sein. Der Teller wird in Schichten gebaut (Basis, Gemüse, Topping), das wirkt wie im Restaurant."
+      "kniff": "Säure kommt zum Schluss: Balsamico und Zitrone halten Hülsenfrüchte beim Kochen hart und verlieren ihr Aroma. Halloumi brät ohne Fett, weil er kaum schmilzt – die Pfanne muss nur heiß genug für eine Kruste sein. Der Teller wird in Schichten gebaut (Basis, Gemüse, Topping), das wirkt wie im Restaurant.",
+      "allergens": [
+        "milch"
+      ]
     },
     {
-      "id": "nov_w1_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 30,
-      "title": "Kürbis-Linsen-Bratlinge mit Zitronen-Butter-Nudeln",
+      "id": "nov_w1_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 30,
+      "title": "Zitronen-Bandnudeln mit Kürbis-Linsen-Ragù",
       "ingredients": [
-        { "text": "Linsen-Rest von Tag 4 (ca. 250 g gekocht)" },
-        { "text": "Kürbis-Rest (ca. 200 g)", "use": "kuerbis", "amount": 0.2 },
-        { "text": "200 g Bandnudeln", "use": "nudeln", "amount": 200 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 Ei" },
-        { "text": "3–4 EL Mehl" },
-        { "text": "1 EL Butter" },
-        { "text": "Rapsöl zum Braten" },
-        { "text": "Salz, Pfeffer, Paprikapulver", "notForBaby": true }
+        {
+          "text": "Linsen-Rest von Tag 4 (ca. 250 g gekocht)"
+        },
+        {
+          "text": "Kürbis-Rest (ca. 200 g)",
+          "use": "kuerbis",
+          "amount": 0.2
+        },
+        {
+          "text": "200 g Bandnudeln",
+          "use": "nudeln",
+          "amount": 200
+        },
+        {
+          "text": "500 g passierte Tomaten",
+          "use": "passiert",
+          "amount": 500
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 EL Tomatenmark"
+        },
+        {
+          "text": "1 TL getrocknete Kräuter"
+        },
+        {
+          "text": "2 EL Olivenöl"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
-        "Kürbis grob raspeln und leicht ausdrücken. Mit den Linsen, dem Ei und 3 EL Mehl zu einer formbaren Masse verrühren und 10 Min. quellen lassen. Ist sie zu weich, noch 1 EL Mehl zugeben.",
-        "Die restliche Masse mit Salz, Pfeffer und Paprika würzen. Nudeln in ungesalzenem Wasser kochen.",
-        "Aus der Masse flache Bratlinge formen und in reichlich Öl bei mittlerer Hitze je Seite 3–4 Min. braten. Erst wenden, wenn sie sich von selbst lösen.",
-        "Nudeln abgießen, mit Butter, Zitronenabrieb und einem Spritzer Saft schwenken und mit den Bratlingen servieren."
+        "Zwiebel und Knoblauch fein würfeln, Kürbis fein reiben. Alles in Olivenöl 6 Min. dünsten, Tomatenmark 1 Min. mitrösten.",
+        "Passierte Tomaten, Linsen, Kräuter und 100 ml Wasser zugeben und offen 12 Min. köcheln. Inzwischen die Nudeln in Wasser ohne Salz kochen.",
+        "Ragù salzen und pfeffern.",
+        "Nudeln abgießen, mit Butter, Zitronenabrieb und etwas Zitronensaft schwenken und mit dem Ragù servieren."
       ],
-      "babyAfterStep": 1,
-      "baby": "Vor dem Würzen 2–3 EL Masse abnehmen und daraus kleine, flache Bratlinge formen. Gut durchbraten (wegen des Eis) und in Streifen schneiden – ideal als Fingerfood.",
-      "kniff": "Bindung ohne Paniermehl: Linsenstärke und Mehl ziehen während der Quellzeit Wasser, danach halten die Bratlinge. In der mittelheißen Pfanne erst wenden, wenn sich die Kruste von selbst löst – zu frühes Wenden reißt sie auf."
+      "babyAfterStep": 2,
+      "baby": "Vor dem Salzen Nudeln und Ragù abnehmen – Linsen und geriebener Kürbis sind weich genug. Bandnudeln klein schneiden.",
+      "kniff": "Fein geriebener Kürbis verschwindet in der Tomatensauce und macht sie dicker und süßer – ein guter Trick, um Gemüse unterzubringen. Zitrone an den Nudeln bringt Frische gegen das erdige Ragù.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     }
   ]
 }

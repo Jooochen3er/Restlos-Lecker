@@ -6,31 +6,149 @@
   "title": "Rosenkohl, Grünkohl & Pilze",
   "intro": "Die Kohlwoche für alle, die Rosenkohl bisher nicht mochten: geröstet, glasiert und als Ragout. Berglinsen behalten ihren Biss und machen satt.",
   "shopping": [
-    { "id": "rosenkohl", "name": "Rosenkohl", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 3.49, "section": "Obst & Gemüse" },
-    { "id": "gruenkohl", "name": "Grünkohl, geschnitten", "qty": "200 g", "amount": 200, "unit": "g", "price": 1.99, "section": "Obst & Gemüse" },
-    { "id": "pilze", "name": "Braune Champignons", "qty": "500 g", "amount": 500, "unit": "g", "price": 2.49, "section": "Obst & Gemüse" },
-    { "id": "kartoffeln", "name": "Kartoffeln, festkochend", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 1.49, "section": "Obst & Gemüse" },
-    { "id": "schmand", "name": "Schmand", "qty": "200 g", "amount": 200, "unit": "g", "price": 0.89, "section": "Kühlregal" },
-    { "id": "hartkaese", "name": "Pecorino oder Grana Padano", "qty": "150 g", "amount": 150, "unit": "g", "price": 2.49, "section": "Kühlregal" },
-    { "id": "bacon", "name": "Bacon in Scheiben", "qty": "150 g", "amount": 150, "unit": "g", "price": 1.79, "section": "Fleisch & Fisch" },
-    { "id": "brot", "name": "Bauernbrot", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.79, "section": "Brot & Backwaren" }
+    {
+      "id": "rosenkohl",
+      "name": "Rosenkohl",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 3.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "gruenkohl",
+      "name": "Grünkohl, geschnitten",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "pilze",
+      "name": "Braune Champignons",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hartkaese",
+      "name": "Pecorino oder Grana Padano",
+      "qty": "150 g",
+      "amount": 150,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "bacon",
+      "name": "Bacon in Scheiben",
+      "qty": "150 g",
+      "amount": 150,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Räuchertofu",
+        "qty": "175 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Räuchertofu sehr fein würfeln und in etwas Öl knusprig braten – er bringt das gleiche Rauch-Aroma wie Bacon."
+      }
+    },
+    {
+      "id": "brot",
+      "name": "Bauernbrot",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Brot & Backwaren"
+    }
   ],
   "pantry": [
-    { "id": "nudeln", "name": "Tagliatelle", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" },
-    { "id": "berglinsen", "name": "Berg- oder Tellerlinsen", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.99, "section": "Trockenware & Konserven" }
+    {
+      "id": "nudeln",
+      "name": "Tagliatelle",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "berglinsen",
+      "name": "Berg- oder Tellerlinsen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "meals": [
     {
-      "id": "jan_w2_1", "day": 1, "label": "Alltag", "type": "fleisch", "time": 40,
+      "id": "jan_w2_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 40,
       "title": "Ofen-Rosenkohl mit Honig-Balsamico, Bacon-Crunch & Röstkartoffeln",
       "ingredients": [
-        { "text": "500 g Rosenkohl", "use": "rosenkohl", "amount": 500 },
-        { "text": "600 g Kartoffeln", "use": "kartoffeln", "amount": 600 },
-        { "text": "150 g Bacon", "use": "bacon", "amount": 150, "notForBaby": true },
-        { "text": "1 EL Honig", "notForBaby": true },
-        { "text": "2 EL Balsamico", "notForBaby": true },
-        { "text": "3 EL Rapsöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "500 g Rosenkohl",
+          "use": "rosenkohl",
+          "amount": 500
+        },
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "150 g Bacon",
+          "use": "bacon",
+          "amount": 150,
+          "notForBaby": true
+        },
+        {
+          "text": "1 EL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "2 EL Balsamico",
+          "notForBaby": true
+        },
+        {
+          "text": "3 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Kartoffeln mit Schale in 2 cm große Würfel schneiden, mit 2 EL Öl mischen und auf einem Blech 15 Min. rösten.",
@@ -40,18 +158,44 @@
       ],
       "babyAfterStep": 2,
       "baby": "Ungesalzene Kartoffeln und weiche Rosenkohlhälften (äußere Blätter ab) vom Blech nehmen. Bacon und Glasur weglassen – zu salzig, und Honig erst ab 1 Jahr.",
-      "kniff": "Schnittfläche nach unten: So liegt der Rosenkohl flach auf dem heißen Blech und bräunt kräftig. Dabei wird er süß und nussig statt bitter. Das ausgelassene Bacon-Fett ist die Basis der Glasur – kein Tropfen Aroma geht verloren."
+      "kniff": "Schnittfläche nach unten: So liegt der Rosenkohl flach auf dem heißen Blech und bräunt kräftig. Dabei wird er süß und nussig statt bitter. Das ausgelassene Bacon-Fett ist die Basis der Glasur – kein Tropfen Aroma geht verloren.",
+      "allergens": []
     },
     {
-      "id": "jan_w2_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 20,
+      "id": "jan_w2_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 20,
       "title": "Grünkohl-Cacio-e-Pepe mit Tagliatelle",
       "ingredients": [
-        { "text": "300 g Tagliatelle", "use": "nudeln", "amount": 300 },
-        { "text": "150 g Grünkohl", "use": "gruenkohl", "amount": 150 },
-        { "text": "80 g Pecorino oder Grana", "use": "hartkaese", "amount": 80, "notForBaby": true },
-        { "text": "2 TL schwarze Pfefferkörner", "notForBaby": true },
-        { "text": "1 EL Butter" },
-        { "text": "Salz", "notForBaby": true }
+        {
+          "text": "300 g Tagliatelle",
+          "use": "nudeln",
+          "amount": 300
+        },
+        {
+          "text": "150 g Grünkohl",
+          "use": "gruenkohl",
+          "amount": 150
+        },
+        {
+          "text": "80 g Pecorino oder Grana",
+          "use": "hartkaese",
+          "amount": 80,
+          "notForBaby": true
+        },
+        {
+          "text": "2 TL schwarze Pfefferkörner",
+          "notForBaby": true
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Nudeln in ungesalzenem Wasser kochen und den Grünkohl für die letzten 3 Min. mitkochen. Eine große Tasse Kochwasser abschöpfen, dann abgießen.",
@@ -61,22 +205,58 @@
       ],
       "babyAfterStep": 1,
       "baby": "Nudeln und Grünkohl direkt nach dem Abgießen abnehmen, klein schneiden und mit etwas Butter mischen. Grünkohl sehr fein hacken.",
-      "kniff": "Cacio e Pepe ist nur Käse, Pfeffer und Nudelwasser. Der Trick ist die Temperatur: Ist die Pfanne zu heiß, klumpt der Käse. Darum den Herd ausschalten und erst dann den Käse einrühren. Die Stärke im Nudelwasser macht die Sauce cremig."
+      "kniff": "Cacio e Pepe ist nur Käse, Pfeffer und Nudelwasser. Der Trick ist die Temperatur: Ist die Pfanne zu heiß, klumpt der Käse. Darum den Herd ausschalten und erst dann den Käse einrühren. Die Stärke im Nudelwasser macht die Sauce cremig.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     },
     {
-      "id": "jan_w2_3", "day": 3, "label": "Alltag", "type": "veggie", "time": 20,
+      "id": "jan_w2_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 20,
       "title": "Bistro-Pilztoast mit Thymian-Pfannensauce, Schmand & Spiegelei",
       "ingredients": [
-        { "text": "6–8 Scheiben Bauernbrot (ca. 350 g)", "use": "brot", "amount": 350 },
-        { "text": "250 g braune Champignons", "use": "pilze", "amount": 250 },
-        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
-        { "text": "3 Eier" },
-        { "text": "1 Zwiebel" },
-        { "text": "1 Knoblauchzehe" },
-        { "text": "1 TL getrockneter Thymian" },
-        { "text": "2 EL Butter" },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "6–8 Scheiben Bauernbrot (ca. 350 g)",
+          "use": "brot",
+          "amount": 350
+        },
+        {
+          "text": "250 g braune Champignons",
+          "use": "pilze",
+          "amount": 250
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "3 Eier"
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Pilze in Scheiben schneiden und in einer heißen Pfanne ohne Fett 5 Min. braun braten.",
@@ -86,25 +266,75 @@
       ],
       "babyAfterStep": 2,
       "baby": "Weiches, ungetoastetes Brot ohne Rinde mit Schmand bestreichen und klein gehackte, ungewürzte Pilze darauf geben. Das Ei ganz durchbraten.",
-      "kniff": "Pilze zuerst trocken braten: Ohne Fett verdampft ihr Wasser schneller, und sie bräunen, statt zu schwimmen. Der braune Satz am Pfannenboden (der Fond) wird mit etwas Wasser gelöst – daraus entsteht die Pfannensauce."
+      "kniff": "Pilze zuerst trocken braten: Ohne Fett verdampft ihr Wasser schneller, und sie bräunen, statt zu schwimmen. Der braune Satz am Pfannenboden (der Fond) wird mit etwas Wasser gelöst – daraus entsteht die Pfannensauce.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
     },
     {
-      "id": "jan_w2_4", "day": 4, "label": "Highlight", "type": "veggie", "time": 45,
+      "id": "jan_w2_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 45,
       "title": "Rosenkohl-Linsen-Ragout mit Pilzen, Balsamico-Reduktion & Hartkäse",
       "ingredients": [
-        { "text": "200 g Berglinsen", "use": "berglinsen", "amount": 200 },
-        { "text": "400 g Rosenkohl", "use": "rosenkohl", "amount": 400 },
-        { "text": "250 g braune Champignons", "use": "pilze", "amount": 250 },
-        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
-        { "text": "40 g Hartkäse", "use": "hartkaese", "amount": 40, "notForBaby": true },
-        { "text": "1 Zwiebel" },
-        { "text": "1 EL Tomatenmark" },
-        { "text": "1 Lorbeerblatt" },
-        { "text": "4 EL Balsamico", "notForBaby": true },
-        { "text": "1 TL Honig", "notForBaby": true },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "2 EL Olivenöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "200 g Berglinsen",
+          "use": "berglinsen",
+          "amount": 200
+        },
+        {
+          "text": "400 g Rosenkohl",
+          "use": "rosenkohl",
+          "amount": 400
+        },
+        {
+          "text": "250 g braune Champignons",
+          "use": "pilze",
+          "amount": 250
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "40 g Hartkäse",
+          "use": "hartkaese",
+          "amount": 40,
+          "notForBaby": true
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 EL Tomatenmark"
+        },
+        {
+          "text": "1 Lorbeerblatt"
+        },
+        {
+          "text": "4 EL Balsamico",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "2 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Linsen mit Lorbeer in 700 ml Wasser 25 Min. bissfest kochen und abgießen, dabei 100 ml Kochwasser auffangen.",
@@ -114,23 +344,65 @@
       ],
       "babyAfterStep": 3,
       "baby": "Ragout vor dem Würzen abnehmen, Rosenkohl klein schneiden, mit Schmand mischen und leicht zerdrücken. Ohne Käse und Reduktion.",
-      "kniff": "Eine Balsamico-Reduktion verwandelt günstigen Essig in einen dicken, süß-sauren Sirup. Die Säure mildert sich ab, und die Süße konzentriert sich. Berglinsen behalten im Gegensatz zu roten Linsen ihre Form und eignen sich deshalb für Ragouts und Salate."
+      "kniff": "Eine Balsamico-Reduktion verwandelt günstigen Essig in einen dicken, süß-sauren Sirup. Die Säure mildert sich ab, und die Süße konzentriert sich. Berglinsen behalten im Gegensatz zu roten Linsen ihre Form und eignen sich deshalb für Ragouts und Salate.",
+      "allergens": [
+        "milch"
+      ]
     },
     {
-      "id": "jan_w2_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 35,
+      "id": "jan_w2_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
       "title": "Grünkohl-Linsen-Kartoffel-Suppe mit Brot-Croutons",
       "ingredients": [
-        { "text": "400 g Kartoffeln", "use": "kartoffeln", "amount": 400 },
-        { "text": "150 g Berglinsen", "use": "berglinsen", "amount": 150 },
-        { "text": "50 g Grünkohl", "use": "gruenkohl", "amount": 50 },
-        { "text": "100 g Rosenkohl", "use": "rosenkohl", "amount": 100 },
-        { "text": "Brot-Rest (ca. 150 g)", "use": "brot", "amount": 150 },
-        { "text": "1 Zwiebel" },
-        { "text": "1 TL Paprikapulver" },
-        { "text": "2 EL Rapsöl" },
-        { "text": "1 EL Gemüsebrühe", "notForBaby": true },
-        { "text": "1 TL Senf", "notForBaby": true },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "400 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "150 g Berglinsen",
+          "use": "berglinsen",
+          "amount": 150
+        },
+        {
+          "text": "50 g Grünkohl",
+          "use": "gruenkohl",
+          "amount": 50
+        },
+        {
+          "text": "100 g Rosenkohl",
+          "use": "rosenkohl",
+          "amount": 100
+        },
+        {
+          "text": "Brot-Rest (ca. 150 g)",
+          "use": "brot",
+          "amount": 150
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "1 EL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Zwiebel und geschälte Kartoffeln würfeln und in 1 EL Öl 3 Min. anschwitzen. Linsen, Paprika und 1,2 l Wasser zugeben und 25 Min. köcheln.",
@@ -140,7 +412,11 @@
       ],
       "babyAfterStep": 2,
       "baby": "Vor dem Würzen eine Portion abnehmen und fein pürieren oder grob zerdrücken. Keine Croutons.",
-      "kniff": "Teilweise pürieren: Ein Drittel der Suppe wird cremig, der Rest bleibt stückig. So hat die Suppe Bindung und trotzdem Biss, ganz ohne Mehl oder Sahne. Altes Brot wird zu Croutons statt in den Müll."
+      "kniff": "Teilweise pürieren: Ein Drittel der Suppe wird cremig, der Rest bleibt stückig. So hat die Suppe Bindung und trotzdem Biss, ganz ohne Mehl oder Sahne. Altes Brot wird zu Croutons statt in den Müll.",
+      "allergens": [
+        "gluten",
+        "senf"
+      ]
     }
   ]
 }

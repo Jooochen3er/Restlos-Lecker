@@ -6,34 +6,179 @@
   "title": "Wirsing, Pastinake & Umami",
   "intro": "Neujahrswoche mit viel Röstaroma: knuspriger Tofu, Salbei-Nussbutter und gebratener Chicorée. Der Fisch kommt tiefgekühlt und taut für Tag 4 über Nacht im Kühlschrank auf.",
   "shopping": [
-    { "id": "wirsing", "name": "Wirsing (klein)", "qty": "1 Kopf (ca. 800 g)", "amount": 1, "unit": "Stück", "price": 1.99, "section": "Obst & Gemüse" },
-    { "id": "pastinaken", "name": "Pastinaken", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 3.49, "section": "Obst & Gemüse" },
-    { "id": "chicoree", "name": "Chicorée", "qty": "3 Stück", "amount": 3, "unit": "Stück", "price": 1.99, "section": "Obst & Gemüse" },
-    { "id": "orangen", "name": "Orangen", "qty": "3 Stück", "amount": 3, "unit": "Stück", "price": 1.49, "section": "Obst & Gemüse" },
-    { "id": "pilze", "name": "Braune Champignons", "qty": "250 g", "amount": 250, "unit": "g", "price": 1.99, "section": "Obst & Gemüse" },
-    { "id": "salbei", "name": "Salbei, frisch", "qty": "1 Bund / Töpfchen", "amount": 1, "unit": "Bund", "price": 1.49, "section": "Obst & Gemüse" },
-    { "id": "tofu", "name": "Natur-Tofu", "qty": "400 g", "amount": 400, "unit": "g", "price": 1.99, "section": "Kühlregal" },
-    { "id": "gnocchi", "name": "Frische Gnocchi", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.69, "section": "Kühlregal" },
-    { "id": "feta", "name": "Feta", "qty": "200 g", "amount": 200, "unit": "g", "price": 1.79, "section": "Kühlregal" },
-    { "id": "fisch", "name": "Seelachsfilet (TK)", "qty": "400 g", "amount": 400, "unit": "g", "price": 3.49, "section": "Tiefkühl", "store": "An Tag 3 abends in den Kühlschrank legen.", "tip": "Wer es feiner mag: TK-Kabeljau oder im Winter frischer Skrei." }
+    {
+      "id": "wirsing",
+      "name": "Wirsing (klein)",
+      "qty": "1 Kopf (ca. 800 g)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "pastinaken",
+      "name": "Pastinaken",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 3.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "chicoree",
+      "name": "Chicorée",
+      "qty": "3 Stück",
+      "amount": 3,
+      "unit": "Stück",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "orangen",
+      "name": "Orangen",
+      "qty": "3 Stück",
+      "amount": 3,
+      "unit": "Stück",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "pilze",
+      "name": "Braune Champignons",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "salbei",
+      "name": "Salbei, frisch",
+      "qty": "1 Bund / Töpfchen",
+      "amount": 1,
+      "unit": "Bund",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "tofu",
+      "name": "Natur-Tofu",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "gnocchi",
+      "name": "Frische Gnocchi",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.69,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "fisch",
+      "name": "Seelachsfilet (TK)",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 3.49,
+      "section": "Tiefkühl",
+      "store": "An Tag 3 abends in den Kühlschrank legen.",
+      "tip": "Wer es feiner mag: TK-Kabeljau oder im Winter frischer Skrei.",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, in fingerdicke Scheiben schneiden, leicht mehlieren und genau wie den Fisch braten. Zitrone, Butter und Kräuter passen genauso."
+      }
+    }
   ],
   "pantry": [
-    { "id": "reis", "name": "Basmatireis", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.29, "section": "Trockenware & Konserven" },
-    { "id": "couscous", "name": "Couscous", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" }
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "couscous",
+      "name": "Couscous",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "fleckerl",
+      "name": "Kleine Nudeln (Farfalle oder Fleckerl)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "meals": [
     {
-      "id": "jan_w1_1", "day": 1, "label": "Alltag", "type": "veggie", "time": 35,
+      "id": "jan_w1_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
       "title": "Knuspriger Tofu mit Wirsing, Teriyaki-Glanz & Reis",
       "ingredients": [
-        { "text": "400 g Natur-Tofu", "use": "tofu", "amount": 400 },
-        { "text": "500 g Wirsing (gut die Hälfte)", "use": "wirsing", "amount": 0.6 },
-        { "text": "250 g Basmatireis", "use": "reis", "amount": 250 },
-        { "text": "2 EL Mehl" },
-        { "text": "1 Knoblauchzehe" },
-        { "text": "3 EL Sojasauce", "notForBaby": true },
-        { "text": "1 EL Honig", "notForBaby": true },
-        { "text": "3 EL Rapsöl" }
+        {
+          "text": "400 g Natur-Tofu",
+          "use": "tofu",
+          "amount": 400
+        },
+        {
+          "text": "500 g Wirsing (gut die Hälfte)",
+          "use": "wirsing",
+          "amount": 0.6
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "2 EL Mehl"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "3 EL Sojasauce",
+          "notForBaby": true
+        },
+        {
+          "text": "1 EL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "3 EL Rapsöl"
+        }
       ],
       "steps": [
         "Reis waschen, mit 500 ml Wasser aufkochen und zugedeckt bei kleinster Hitze 12 Min. quellen lassen.",
@@ -44,18 +189,45 @@
       ],
       "babyAfterStep": 4,
       "baby": "Weiche, ungemehlte Tofuwürfel, Wirsingstreifen und Reis abnehmen, bevor Sojasauce und Honig kommen. Tofu ist ein gutes Eiweiß für Babys.",
-      "kniff": "Tofu pressen: Er besteht zum großen Teil aus Wasser. Wer es herausdrückt, bekommt eine knusprige Kruste statt gedämpfter Würfel. Die dünne Mehlschicht saugt die Glasur auf wie ein Schwamm."
+      "kniff": "Tofu pressen: Er besteht zum großen Teil aus Wasser. Wer es herausdrückt, bekommt eine knusprige Kruste statt gedämpfter Würfel. Die dünne Mehlschicht saugt die Glasur auf wie ein Schwamm.",
+      "allergens": [
+        "gluten",
+        "soja"
+      ]
     },
     {
-      "id": "jan_w1_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 25,
+      "id": "jan_w1_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
       "title": "Pastinaken-Gnocchi in Salbei-Nussbutter",
       "ingredients": [
-        { "text": "500 g frische Gnocchi", "use": "gnocchi", "amount": 500 },
-        { "text": "400 g Pastinaken", "use": "pastinaken", "amount": 400 },
-        { "text": "1 Bund Salbei", "use": "salbei", "amount": 1 },
-        { "text": "3 EL Butter" },
-        { "text": "1 EL Rapsöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "500 g frische Gnocchi",
+          "use": "gnocchi",
+          "amount": 500
+        },
+        {
+          "text": "400 g Pastinaken",
+          "use": "pastinaken",
+          "amount": 400
+        },
+        {
+          "text": "1 Bund Salbei",
+          "use": "salbei",
+          "amount": 1
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Pastinaken schälen und in 1 cm große Würfel schneiden. In ungesalzenem Wasser 6 Min. vorgaren, die Gnocchi für die letzten 2 Min. dazugeben. Abgießen und gut abtropfen lassen.",
@@ -65,20 +237,55 @@
       ],
       "babyAfterStep": 1,
       "baby": "Ein paar weiche Gnocchi und Pastinakenwürfel direkt nach dem Vorgaren abnehmen – ungesalzen und noch nicht angebraten, perfekt zum Selbergreifen.",
-      "kniff": "Salbei in brauner Butter frittieren: Die Blätter werden knusprig wie Chips und geben ihr Aroma an die Butter ab. Das Vorgaren macht die Pastinaken innen weich, damit sie in der Pfanne nur noch Farbe nehmen müssen."
+      "kniff": "Salbei in brauner Butter frittieren: Die Blätter werden knusprig wie Chips und geben ihr Aroma an die Butter ab. Das Vorgaren macht die Pastinaken innen weich, damit sie in der Pfanne nur noch Farbe nehmen müssen.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     },
     {
-      "id": "jan_w1_3", "day": 3, "label": "Alltag", "type": "veggie", "time": 25,
+      "id": "jan_w1_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
       "title": "Gebratener Chicorée mit Orangenglasur, Feta & Couscous",
       "ingredients": [
-        { "text": "3 Chicorée", "use": "chicoree", "amount": 3 },
-        { "text": "2 Orangen", "use": "orangen", "amount": 2 },
-        { "text": "150 g Feta", "use": "feta", "amount": 150, "notForBaby": true },
-        { "text": "200 g Couscous", "use": "couscous", "amount": 200 },
-        { "text": "1 EL Butter" },
-        { "text": "1 TL Honig", "notForBaby": true },
-        { "text": "3 EL Olivenöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "3 Chicorée",
+          "use": "chicoree",
+          "amount": 3
+        },
+        {
+          "text": "2 Orangen",
+          "use": "orangen",
+          "amount": 2
+        },
+        {
+          "text": "150 g Feta",
+          "use": "feta",
+          "amount": 150,
+          "notForBaby": true
+        },
+        {
+          "text": "200 g Couscous",
+          "use": "couscous",
+          "amount": 200
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "1 TL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "3 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Couscous mit 250 ml kochendem Wasser übergießen, zugedeckt 5 Min. quellen lassen und mit 1 EL Olivenöl auflockern.",
@@ -88,21 +295,56 @@
       ],
       "babyAfterStep": 2,
       "baby": "Ungesalzenen Couscous mit Orangenfilets (ohne Haut) geben. Gebratener Chicorée schmeckt Babys oft zu bitter – einfach probieren lassen.",
-      "kniff": "Bitter, süß und sauer im Gleichgewicht: Der Strunk enthält die meisten Bitterstoffe und muss raus. Die Glasur aus Orangensaft und Honig bringt Süße und Säure gegen den Rest. Filetieren heißt: Schale und weiße Haut abschneiden, dann die Spalten zwischen den Trennhäuten herausschneiden."
+      "kniff": "Bitter, süß und sauer im Gleichgewicht: Der Strunk enthält die meisten Bitterstoffe und muss raus. Die Glasur aus Orangensaft und Honig bringt Süße und Säure gegen den Rest. Filetieren heißt: Schale und weiße Haut abschneiden, dann die Spalten zwischen den Trennhäuten herausschneiden.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     },
     {
-      "id": "jan_w1_4", "day": 4, "label": "Highlight", "type": "fisch", "time": 40,
+      "id": "jan_w1_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "fisch",
+      "time": 40,
       "title": "Seelachs auf Pastinaken-Seidenpüree mit Röstpilzen & Orangenbutter",
       "ingredients": [
-        { "text": "400 g Seelachsfilet (aufgetaut)", "use": "fisch", "amount": 400 },
-        { "text": "600 g Pastinaken", "use": "pastinaken", "amount": 600 },
-        { "text": "250 g braune Champignons", "use": "pilze", "amount": 250 },
-        { "text": "1 Orange", "use": "orangen", "amount": 1 },
-        { "text": "4 EL kalte Butter" },
-        { "text": "100 ml Milch" },
-        { "text": "1 EL Mehl" },
-        { "text": "1 EL Rapsöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "400 g Seelachsfilet (aufgetaut)",
+          "use": "fisch",
+          "amount": 400
+        },
+        {
+          "text": "600 g Pastinaken",
+          "use": "pastinaken",
+          "amount": 600
+        },
+        {
+          "text": "250 g braune Champignons",
+          "use": "pilze",
+          "amount": 250
+        },
+        {
+          "text": "1 Orange",
+          "use": "orangen",
+          "amount": 1
+        },
+        {
+          "text": "4 EL kalte Butter"
+        },
+        {
+          "text": "100 ml Milch"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Pastinaken schälen, in Stücke schneiden und in Milch und 300 ml Wasser 15 Min. weich kochen. Mit etwas Kochflüssigkeit und 2 EL kalter Butter sehr fein pürieren.",
@@ -113,30 +355,72 @@
       ],
       "babyAfterStep": 1,
       "baby": "Ungesalzenes Pastinakenpüree abnehmen. Das durchgegarte Fischstück zerpflücken und gründlich auf Gräten prüfen.",
-      "kniff": "Monter au beurre: Kalte Butter wird in eine heiße, aber nicht mehr kochende Flüssigkeit geschwenkt. So bildet sie eine glänzende, sämige Emulsion statt einer Fettschicht. Dasselbe Prinzip macht das Püree seidig."
+      "kniff": "Monter au beurre: Kalte Butter wird in eine heiße, aber nicht mehr kochende Flüssigkeit geschwenkt. So bildet sie eine glänzende, sämige Emulsion statt einer Fettschicht. Dasselbe Prinzip macht das Püree seidig.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "fisch"
+      ]
     },
     {
-      "id": "jan_w1_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 30,
-      "title": "Knusprige Wirsing-Reis-Pfanne mit Ei & Feta",
+      "id": "jan_w1_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 30,
+      "title": "Wirsing-Krautfleckerl mit Kümmel & Feta",
       "ingredients": [
-        { "text": "Wirsing-Rest (ca. 300 g)", "use": "wirsing", "amount": 0.4 },
-        { "text": "200 g Basmatireis", "use": "reis", "amount": 200 },
-        { "text": "50 g Feta", "use": "feta", "amount": 50, "notForBaby": true },
-        { "text": "3 Eier" },
-        { "text": "1 Zwiebel" },
-        { "text": "1 EL Sojasauce", "notForBaby": true },
-        { "text": "3 EL Rapsöl" }
+        {
+          "text": "Wirsing-Rest (ca. 300 g)",
+          "use": "wirsing",
+          "amount": 0.4
+        },
+        {
+          "text": "250 g kleine Nudeln (Farfalle oder Fleckerl)",
+          "use": "fleckerl",
+          "amount": 250
+        },
+        {
+          "text": "50 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 50
+        },
+        {
+          "text": "2 Zwiebeln"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "½ TL Kümmel (oder Kreuzkümmel aus dem Vorrat)"
+        },
+        {
+          "text": "1 TL Zucker",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
-        "Reis in 400 ml Wasser quellen lassen, dann auf einem großen Teller ausbreiten und 10 Min. abdampfen lassen.",
-        "Wirsing in feine Streifen schneiden, Zwiebel würfeln. Beides in einer großen Pfanne mit Öl 4 Min. braten.",
-        "Reis zugeben, flach drücken und 4 Min. ohne Rühren braten, bis er unten knusprig ist. Wenden.",
-        "Eine Mulde machen, die Eier hineinschlagen, stocken lassen und dann unterrühren.",
-        "Mit Sojasauce würzen und mit zerbröseltem Feta servieren."
+        "Wirsing vom Strunk befreien und in 2 cm große Quadrate schneiden. Zwiebeln in feine Streifen schneiden.",
+        "Nudeln in Wasser ohne Salz bissfest kochen, eine Tasse Nudelwasser aufheben und abgießen.",
+        "Inzwischen Zwiebeln in Butter und Öl bei mittlerer Hitze 8 Min. goldgelb braten. Wirsing und Kümmel zugeben und 10 Min. unter gelegentlichem Wenden braten, bis er weich ist und an den Rändern bräunt.",
+        "Nudeln mit einem Schuss Nudelwasser unter den Wirsing schwenken.",
+        "Zucker darüberstreuen und 2 Min. karamellisieren lassen. Kräftig pfeffern, salzen und mit zerbröseltem Feta servieren."
       ],
       "babyAfterStep": 4,
-      "baby": "Reis mit Wirsing und gut gestocktem Ei vor Sojasauce und Feta abnehmen. Knusprige Stellen fürs Baby aussortieren.",
-      "kniff": "Gebratener Reis braucht trockene Körner. Statt Reis vom Vortag (der nur einen Tag im Kühlschrank bleiben darf) frisch gekochten Reis ausbreiten und abdampfen lassen. Das klappt fast genauso gut und ist sicherer."
+      "baby": "Nudeln mit weichem Wirsing vor Zucker, Salz und Feta abnehmen. Kleine Nudeln lassen sich gut greifen, größere Kohlstücke klein schneiden.",
+      "kniff": "Kohl braucht Zeit und Fett: Erst wenn er richtig Farbe nimmt, entsteht das nussig-süße Röstaroma der österreichischen Krautfleckerl. Eine Prise Zucker zum Schluss verstärkt die Karamellnoten, Kümmel macht Kohl bekömmlicher.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     }
   ]
 }

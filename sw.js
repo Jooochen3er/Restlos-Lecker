@@ -1,16 +1,11 @@
 /* Restlos Lecker – Service Worker
- * Strategie: Netz zuerst (mit 3 s Zeitlimit), sonst Cache.
- * So kommen neue Rezepte und App-Updates sofort an, und offline läuft alles aus dem Cache.
- * VERSION nur erhöhen, wenn sich die Liste der Dateien unten ändert.
+ * Strategie „sofort aus dem Speicher, im Hintergrund aktualisieren“ (stale-while-revalidate):
+ * Die App startet ohne Wartezeit aus dem Cache. Gleichzeitig wird im Hintergrund nachgesehen,
+ * ob es eine neuere Fassung gibt. Wenn ja, wird sie gespeichert und die App bekommt Bescheid.
+ * VERSION nur erhöhen, wenn neue Dateien in PRECACHE dazukommen.
  */
-const VERSION = 'v3.2.0';
+const VERSION = 'v6.0.0';
 const CACHE = `wochentopf-${VERSION}`;
-const WEEKS = [
-  'nov_w1', 'nov_w2', 'nov_w3', 'nov_w4',
-  'dez_w1', 'dez_w2', 'dez_w3', 'dez_w4',
-  'jan_w1', 'jan_w2', 'jan_w3', 'jan_w4',
-  'feb_w1', 'feb_w2', 'feb_w3', 'feb_w4'
-];
 const PRECACHE = [
   './',
   './index.html',
@@ -28,9 +23,10 @@ const PRECACHE = [
   './icons/apple-touch-icon.png',
   './icons/favicon-32.png',
   './icons/favicon-48.png',
-  './data/plan.json',
-  ...WEEKS.map(w => `./data/weeks/${w}.json`)
+  './data/bundle.json'
 ];
+// Dateien, bei deren Änderung die offene App einen Hinweis bekommt
+const WATCH = /\/(index\.html|js\/app\.js|css\/app\.css|data\/bundle\.json)$|\/$/;
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(c => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
@@ -44,11 +40,17 @@ self.addEventListener('activate', event => {
   );
 });
 
-function fromNetwork(request) {
-  return new Promise((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error('timeout')), 3000);
-    fetch(request).then(res => { clearTimeout(timer); resolve(res); }, err => { clearTimeout(timer); reject(err); });
-  });
+async function notify(url) {
+  const clients = await self.clients.matchAll({ type: 'window' });
+  clients.forEach(c => c.postMessage({ type: 'updated', url }));
+}
+
+function sameVersion(a, b) {
+  const ea = a.headers.get('etag'), eb = b.headers.get('etag');
+  if (ea && eb) return ea === eb;
+  const la = a.headers.get('last-modified'), lb = b.headers.get('last-modified');
+  if (la && lb) return la === lb;
+  return a.headers.get('content-length') === b.headers.get('content-length');
 }
 
 self.addEventListener('fetch', event => {
@@ -57,17 +59,20 @@ self.addEventListener('fetch', event => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
+  const key = req.mode === 'navigate' ? './index.html' : req;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
-    try {
-      const res = await fromNetwork(req);
-      if (res && res.ok) cache.put(req, res.clone());
+    const cached = await cache.match(key, { ignoreSearch: req.mode === 'navigate' || url.pathname.endsWith('bundle.json') });
+    const network = fetch(req, { cache: 'no-cache' }).then(async res => {
+      if (res && res.ok && res.type === 'basic') {
+        const changed = cached && !sameVersion(cached, res);
+        await cache.put(key, res.clone());
+        if (changed && WATCH.test(url.pathname)) notify(url.pathname);
+      }
       return res;
-    } catch (e) {
-      const cached = await cache.match(req, { ignoreSearch: req.mode === 'navigate' });
-      if (cached) return cached;
-      if (req.mode === 'navigate') return cache.match('./index.html');
-      return Response.error();
-    }
+    }).catch(() => null);
+    if (cached) { event.waitUntil(network); return cached; }
+    const res = await network;
+    return res || Response.error();
   })());
 });

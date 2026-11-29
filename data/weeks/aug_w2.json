@@ -1,0 +1,398 @@
+{
+  "id": "aug_w2",
+  "month": "August",
+  "monthNum": 8,
+  "week": 2,
+  "title": "Grüne Bohnen, Mais & Pflaumen",
+  "intro": "Ende August: Bohneneintopf wie bei Oma, selbstgemachte Kartoffelgnocchi und Kaiserschmarrn mit den ersten Pflaumen.",
+  "shopping": [
+    {
+      "id": "bohnen",
+      "name": "Grüne Bohnen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "mais",
+      "name": "Maiskolben (vorgegart)",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, mehligkochend",
+      "qty": "1,5 kg",
+      "amount": 1500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "pflaumen",
+      "name": "Pflaumen / Zwetschgen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "tomaten",
+      "name": "Tomaten",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hartkaese",
+      "name": "Bergkäse oder Hartkäse",
+      "qty": "150 g",
+      "amount": 150,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hack",
+      "name": "Rinderhackfleisch",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.49,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Sojahack (trocken)",
+        "qty": "150 g",
+        "price": 1.99,
+        "section": "Trockenware & Konserven",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Sojahack 10 Min. in 300 ml heißem Wasser quellen lassen, gut ausdrücken und dann genau wie Hackfleisch kräftig anbraten. Für Bällchen mit Ei und Paniermehl binden."
+      }
+    }
+  ],
+  "pantry": [
+    {
+      "id": "polenta",
+      "name": "Polenta (Maisgrieß)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "aug_w2_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 45,
+      "title": "Grüner Bohneneintopf mit Kartoffeln & Hackbällchen",
+      "ingredients": [
+        {
+          "text": "400 g Rinderhack",
+          "use": "hack",
+          "amount": 400
+        },
+        {
+          "text": "250 g grüne Bohnen",
+          "use": "bohnen",
+          "amount": 250
+        },
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 Ei"
+        },
+        {
+          "text": "2 EL Paniermehl oder Mehl"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "1 EL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Hack mit Ei, Paniermehl und Thymian verkneten und kleine Bällchen formen (noch ohne Salz).",
+        "Zwiebel würfeln, Kartoffeln schälen und würfeln, Bohnen in 3 cm Stücke brechen. Alles mit 1,2 l Wasser aufkochen und 15 Min. köcheln.",
+        "Hackbällchen hineingeben und 10 Min. leise ziehen lassen, bis sie durchgegart sind. Bohnen müssen ganz weich sein.",
+        "Mit Brühe, Salz und Pfeffer abschmecken."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungewürzte Bällchen zerteilen, mit weichen Bohnen und Kartoffeln aus dem Eintopf – vor Brühe und Salz.",
+      "kniff": "Hackbällchen in der Suppe garen: Sie geben ihren Geschmack an die Brühe ab und bleiben zart. Bohnenkraut ist der Klassiker im Bohneneintopf – Thymian ist ein guter Ersatz.",
+      "allergens": [
+        "gluten",
+        "ei"
+      ]
+    },
+    {
+      "id": "aug_w2_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
+      "title": "Maisfritter mit Tomaten-Salsa & Schmand",
+      "ingredients": [
+        {
+          "text": "2 Maiskolben",
+          "use": "mais",
+          "amount": 2
+        },
+        {
+          "text": "250 g Tomaten",
+          "use": "tomaten",
+          "amount": 250
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "2 Eier"
+        },
+        {
+          "text": "6 EL Mehl"
+        },
+        {
+          "text": "3 EL Milch"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Maiskörner mit einem Messer vom Kolben schneiden.",
+        "Mais mit Eiern, Mehl, Milch und Paprika verrühren. Fürs Baby einen Teil der Masse fein pürieren und kleine Taler braten.",
+        "Die übrige Masse salzen und in Öl esslöffelweise zu kleinen Fritters braten, je Seite 3 Min.",
+        "Tomaten fein würfeln, mit Salz und etwas Öl mischen und mit Schmand dazu servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Die pürierten, ungesalzenen Mais-Taler – ganze Maiskörner können sich verschlucken.",
+      "kniff": "Mais vom Kolben schneiden: Kolben aufrecht in eine große Schüssel stellen und von oben nach unten schneiden – so fliegen die Körner nicht durch die Küche.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "aug_w2_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
+      "title": "Cremige Polenta mit Tomaten-Zucchini-Ragout & Bergkäse",
+      "ingredients": [
+        {
+          "text": "250 g Polenta",
+          "use": "polenta",
+          "amount": 250
+        },
+        {
+          "text": "500 g Zucchini",
+          "use": "zucchini",
+          "amount": 500
+        },
+        {
+          "text": "250 g Tomaten",
+          "use": "tomaten",
+          "amount": 250
+        },
+        {
+          "text": "60 g Bergkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 60
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "2 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Zwiebel, Knoblauch und Zucchini würfeln und in Öl 6 Min. braten. Tomaten würfeln und 8 Min. mitschmoren.",
+        "1 l Wasser aufkochen, Polenta einrieseln lassen und 5–10 Min. cremig rühren. Butter einrühren.",
+        "Fürs Baby Polenta und Ragout ohne Salz und Käse abnehmen.",
+        "Polenta salzen, Käse einrühren, Ragout salzen und pfeffern."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzene Polenta mit weichem Gemüseragout.",
+      "kniff": "Polenta immer in kochendes Wasser einrieseln lassen und dabei rühren – dann klumpt sie nicht. Mit Butter und Käse zum Schluss wird sie seidig.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "aug_w2_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 60,
+      "title": "Hausgemachte Kartoffelgnocchi mit Bohnen & Salbei-Butter",
+      "ingredients": [
+        {
+          "text": "800 g mehligkochende Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 800
+        },
+        {
+          "text": "250 g grüne Bohnen",
+          "use": "bohnen",
+          "amount": 250
+        },
+        {
+          "text": "60 g Bergkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 60
+        },
+        {
+          "text": "1 Ei"
+        },
+        {
+          "text": "ca. 180 g Mehl"
+        },
+        {
+          "text": "4 EL Butter"
+        },
+        {
+          "text": "1 TL getrockneter Salbei oder Thymian"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln mit Schale 25 Min. garen, pellen und heiß durch eine Presse drücken oder sehr fein stampfen. Ausdampfen lassen.",
+        "Mit Ei und so viel Mehl verkneten, dass ein weicher, nicht klebriger Teig entsteht. Zu fingerdicken Rollen formen und in 2 cm Stücke schneiden.",
+        "Bohnen in Stücken 8 Min. in Wasser garen. Gnocchi portionsweise ins siedende Wasser geben und 1 Min. nach dem Aufsteigen herausheben.",
+        "Butter mit Salbei aufschäumen, Gnocchi und Bohnen darin schwenken, salzen, pfeffern und mit Käse bestreuen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Gnocchi und weiche Bohnen in ungesalzener Butter, ohne Käse – perfekt zum Greifen.",
+      "kniff": "Kartoffelgnocchi werden luftig, wenn der Teig so wenig Mehl wie möglich bekommt und nicht lange geknetet wird. Heiß pressen und ausdampfen lassen: trockene Kartoffeln brauchen weniger Mehl.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "aug_w2_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 30,
+      "title": "Kaiserschmarrn mit Pflaumenröster",
+      "ingredients": [
+        {
+          "text": "500 g Pflaumen",
+          "use": "pflaumen",
+          "amount": 500
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "4 Eier"
+        },
+        {
+          "text": "200 g Mehl"
+        },
+        {
+          "text": "300 ml Milch"
+        },
+        {
+          "text": "2 EL Zucker",
+          "notForBaby": true
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 Prise Salz"
+        }
+      ],
+      "steps": [
+        "Pflaumen entsteinen, vierteln und mit 3 EL Wasser 10 Min. zu einem Röster köcheln. Fürs Baby etwas abnehmen, den Rest mit 1 EL Zucker süßen.",
+        "Eier trennen. Eigelb mit Mehl, Milch und Salz glattrühren, Eiweiß steif schlagen und unterheben.",
+        "Teig in einer großen Pfanne in Butter bei mittlerer Hitze 4 Min. stocken lassen, vierteln, wenden und mit zwei Gabeln in Stücke reißen. Fürs Baby Stücke vor dem Zuckern abnehmen.",
+        "Restlichen Zucker darüberstreuen und kurz karamellisieren. Mit Röster und Schmand servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungezuckerte, gut durchgebratene Schmarrn-Stücke mit ungesüßtem Pflaumenmus.",
+      "kniff": "Kaiserschmarrn wird fluffig durch steif geschlagenes Eiweiß. Zum Schluss etwas Zucker in der Pfanne karamellisieren lassen – das gibt die typischen knusprigen Ränder.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    }
+  ]
+}

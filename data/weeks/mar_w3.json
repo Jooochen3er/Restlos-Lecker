@@ -1,0 +1,423 @@
+{
+  "id": "mar_w3",
+  "month": "März",
+  "monthNum": 3,
+  "week": 3,
+  "title": "Bärlauch, Lauch & Pilze",
+  "intro": "Der erste Bärlauch ist da! Er kommt an zwei Tagen frisch auf den Tisch. Der Fisch kommt tiefgekühlt, die Pilze halten bis Tag 4.",
+  "shopping": [
+    {
+      "id": "baerlauch",
+      "name": "Bärlauch",
+      "qty": "1 Bund (ca. 100 g)",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse",
+      "tip": "Selbst sammeln nur, wenn man ihn sicher von Maiglöckchen unterscheiden kann – der Bärlauch riecht beim Zerreiben nach Knoblauch."
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "2 kg",
+      "amount": 2000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "moehren",
+      "name": "Möhren",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "lauch",
+      "name": "Lauch",
+      "qty": "2 Stangen",
+      "amount": 2,
+      "unit": "Stangen",
+      "price": 1.58,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "pilze",
+      "name": "Braune Champignons",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "gnocchi",
+      "name": "Frische Gnocchi",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.69,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hartkaese",
+      "name": "Bergkäse oder Hartkäse",
+      "qty": "150 g",
+      "amount": 150,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "blaetterteig",
+      "name": "Blätterteig (Kühlregal)",
+      "qty": "1 Rolle (275 g)",
+      "amount": 1,
+      "unit": "Rolle",
+      "price": 1.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "fisch",
+      "name": "Seelachsfilet (TK)",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 3.49,
+      "section": "Tiefkühl",
+      "store": "An Tag 2 abends in den Kühlschrank legen.",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, in fingerdicke Scheiben schneiden, leicht mehlieren und genau wie den Fisch braten. Zitrone, Butter und Kräuter passen genauso."
+      }
+    }
+  ],
+  "pantry": [
+    {
+      "id": "paniermehl",
+      "name": "Paniermehl",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 0.79,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "mar_w3_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
+      "title": "Bärlauch-Kartoffelpüree mit Spiegelei & Röstzwiebeln",
+      "ingredients": [
+        {
+          "text": "800 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 800
+        },
+        {
+          "text": "50 g Bärlauch",
+          "use": "baerlauch",
+          "amount": 50
+        },
+        {
+          "text": "200 ml Milch"
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "4 Eier"
+        },
+        {
+          "text": "2 Zwiebeln"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln schälen und in Wasser 20 Min. weich kochen.",
+        "Bärlauch waschen, grob hacken und mit der warmen Milch fein pürieren.",
+        "Kartoffeln abgießen, ausdampfen lassen und mit Butter und der Bärlauchmilch stampfen.",
+        "Zwiebeln in Ringe schneiden, in Mehl wenden und in Öl knusprig braten. Spiegeleier braten. Püree salzen und alles anrichten."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Grünes Püree ungesalzen mit einem durchgebratenen Ei geben – Bärlauch ist mild genug für Babys.",
+      "kniff": "Bärlauch nie mitkochen: Hitze nimmt ihm Farbe und Aroma. Püriert in warmer (nicht kochender) Milch bleibt er leuchtend grün und schmeckt frisch-knoblauchig.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "mar_w3_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
+      "title": "Gebratene Gnocchi mit Pilzen, Lauch & Bergkäse",
+      "ingredients": [
+        {
+          "text": "500 g Gnocchi",
+          "use": "gnocchi",
+          "amount": 500
+        },
+        {
+          "text": "200 g Champignons",
+          "use": "pilze",
+          "amount": 200
+        },
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
+          "amount": 1
+        },
+        {
+          "text": "40 g Bergkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 40
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Pilze in Scheiben schneiden und ohne Fett 4 Min. braun braten. Herausnehmen.",
+        "Lauch in Ringe schneiden und in 1 EL Butter 4 Min. weich dünsten.",
+        "Gnocchi mit der restlichen Butter in die Pfanne geben und 6 Min. goldbraun braten. Pilze und Thymian unterheben.",
+        "Salzen, pfeffern und den Käse darüberreiben."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ein paar Gnocchi, Lauch und klein gehackte Pilze vor Salz und Käse abnehmen. Gnocchi halbieren.",
+      "kniff": "Gnocchi direkt braten: Frische Gnocchi aus dem Kühlregal müssen nicht gekocht werden – in Butter gebraten werden sie außen knusprig und innen weich. Pilze zuerst und ohne Fett braten, damit sie bräunen.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "mar_w3_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "fisch",
+      "time": 35,
+      "title": "Seelachs mit Bärlauchbutter, Kartoffeln & Möhren",
+      "ingredients": [
+        {
+          "text": "400 g Seelachs (aufgetaut)",
+          "use": "fisch",
+          "amount": 400
+        },
+        {
+          "text": "50 g Bärlauch",
+          "use": "baerlauch",
+          "amount": 50
+        },
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "400 g Möhren",
+          "use": "moehren",
+          "amount": 400
+        },
+        {
+          "text": "4 EL weiche Butter"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln schälen, vierteln und mit den in Scheiben geschnittenen Möhren in Wasser 18 Min. garen.",
+        "Bärlauch fein hacken und mit der weichen Butter verkneten.",
+        "Fisch trocken tupfen, in 3 Stücke teilen und mehlieren. In Öl je Seite 3 Min. braten, bis er blättrig zerfällt.",
+        "Kartoffeln und Möhren abgießen und in der Hälfte der Bärlauchbutter schwenken. Salzen. Den Fisch mit einer Scheibe Bärlauchbutter servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Fisch durchgaren, zerpflücken und auf Gräten prüfen. Mit Kartoffeln und Möhren in ungesalzener Bärlauchbutter geben.",
+      "kniff": "Kräuterbutter auf Vorrat: Bärlauchbutter lässt sich zu einer Rolle formen und einfrieren. Eine Scheibe auf heißem Fisch, Fleisch oder Kartoffeln schmilzt zu einer fertigen Sauce.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "fisch"
+      ]
+    },
+    {
+      "id": "mar_w3_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 50,
+      "title": "Blätterteig-Tarte mit Lauch, Pilzen & Bergkäse und Möhrensalat",
+      "ingredients": [
+        {
+          "text": "1 Rolle Blätterteig",
+          "use": "blaetterteig",
+          "amount": 1
+        },
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
+          "amount": 1
+        },
+        {
+          "text": "200 g Champignons",
+          "use": "pilze",
+          "amount": 200
+        },
+        {
+          "text": "200 g Schmand",
+          "use": "schmand",
+          "amount": 200
+        },
+        {
+          "text": "50 g Bergkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 50
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "2 Eier"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "1 EL Olivenöl, 1 EL Essig",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C vorheizen. Lauch in Ringe, Pilze in Scheiben schneiden und 5 Min. in einer Pfanne braten, bis die Flüssigkeit verdampft ist.",
+        "Schmand mit Eiern und Muskat verquirlen. Für das Baby 3 EL Gemüse mit 2 EL Eiermasse in eine kleine ofenfeste Tasse geben.",
+        "Die restliche Eiermasse salzen und pfeffern. Blätterteig mit dem Papier in eine Form oder aufs Blech legen, Rand hochklappen, Gemüse verteilen, Guss darübergießen und mit Käse bestreuen.",
+        "Tarte und Baby-Tasse 25 Min. backen, bis der Guss fest und der Rand goldbraun ist.",
+        "Möhren raspeln und mit Öl, Essig und Salz anmachen."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Das kleine, ungesalzene Gemüse-Ei-Törtchen aus der Tasse ist durchgegart und weich. Statt Möhrensalat weich gedünstete Möhren.",
+      "kniff": "Gemüse vorher trocken braten: Lauch und Pilze geben sonst im Ofen Wasser ab, und der Teig wird matschig. Blätterteig muss kalt in den heißen Ofen – nur so trennen sich die Schichten.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "mar_w3_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 30,
+      "title": "Kartoffel-Möhren-Suppe mit Käse-Bröseln",
+      "ingredients": [
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "60 g Bergkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 60
+        },
+        {
+          "text": "40 g Paniermehl",
+          "use": "paniermehl",
+          "amount": 40
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "200 ml Milch"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Muskat",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Zwiebel, Kartoffeln und Möhren würfeln und in 1 EL Butter 3 Min. anschwitzen. 800 ml Wasser zugeben und 18 Min. weich köcheln.",
+        "Milch zugeben und fein pürieren.",
+        "Mit Brühe, Salz und Muskat abschmecken.",
+        "Paniermehl in der restlichen Butter goldbraun rösten, vom Herd nehmen, den Käse untermischen und über die Suppe streuen."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Die ungesalzene Suppe ist ein milder Brei. Ohne Brösel.",
+      "kniff": "Brösel statt Croutons: In Butter geröstetes Paniermehl mit geriebenem Käse wird zu einem würzigen Knusper-Topping. Es geht schneller als Croutons und braucht kein frisches Brot.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    }
+  ]
+}

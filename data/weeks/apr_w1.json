@@ -1,0 +1,404 @@
+{
+  "id": "apr_w1",
+  "month": "April",
+  "monthNum": 4,
+  "week": 1,
+  "title": "Petersilie, Radieschen & Hähnchen",
+  "intro": "Frühling auf dem Teller: Kräuter-Hähnchen am ersten Tag, Pellkartoffeln mit Quark als Klassiker und Hasselback-Kartoffeln als Highlight.",
+  "shopping": [
+    {
+      "id": "petersilie",
+      "name": "Glatte Petersilie",
+      "qty": "1 großer Bund (ca. 60 g)",
+      "amount": 60,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "radieschen",
+      "name": "Radieschen",
+      "qty": "1 Bund",
+      "amount": 1,
+      "unit": "Bund",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "2 kg",
+      "amount": 2000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "moehren",
+      "name": "Möhren",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "quark",
+      "name": "Speisequark (Magerstufe oder 20 %)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hartkaese",
+      "name": "Bergkäse oder Hartkäse",
+      "qty": "150 g",
+      "amount": 150,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrustfilet",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, wie das Hähnchen in Streifen oder Stücke schneiden und rundum knusprig braten (ca. 8 Min.). Bei Ofengerichten die letzten 20 Min. mitbacken."
+      }
+    },
+    {
+      "id": "bauernbrot",
+      "name": "Bauernbrot oder Mischbrot (gern vom Vortag)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Brot & Backwaren"
+    }
+  ],
+  "pantry": [
+    {
+      "id": "nudeln",
+      "name": "Nudeln (z. B. Penne oder Fusilli)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "walnuss",
+      "name": "Walnusskerne",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "apr_w1_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 40,
+      "title": "Zitronen-Kräuter-Hähnchen mit Ofenkartoffeln & Möhren",
+      "ingredients": [
+        {
+          "text": "400 g Hähnchenbrust",
+          "use": "haehnchen",
+          "amount": 400
+        },
+        {
+          "text": "⅓ Bund Petersilie",
+          "use": "petersilie",
+          "amount": 20
+        },
+        {
+          "text": "Abrieb von ½ Zitrone (optional)"
+        },
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "3 EL weiche Butter"
+        },
+        {
+          "text": "3 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C vorheizen. Kartoffeln in Spalten, Möhren in Stifte schneiden, mit 2 EL Öl auf einem Blech 20 Min. rösten.",
+        "Petersilie fein hacken und mit der Butter, Zitronenabrieb und einer Prise Salz verkneten (fürs Baby etwas Butter ohne Salz abnehmen).",
+        "Hähnchen trocken tupfen und in 1 EL Öl je Seite 3 Min. anbraten. Auf das Blech legen und 12 Min. mitgaren, bis es durchgegart ist.",
+        "Gemüse und Hähnchen salzen. Hähnchen in Scheiben schneiden und mit Kräuterbutter belegen, die auf dem warmen Fleisch schmilzt."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzene Kartoffel- und Möhrenstücke, fein geschnittenes Hähnchen und etwas ungesalzene Kräuterbutter – perfektes Fingerfood.",
+      "kniff": "Kräuterbutter auf heißem Fleisch: Die Butter schmilzt langsam und wird zur Sauce, das Kräuteraroma bleibt frisch, weil es nicht mitbrät. Restliche Butter in Folie rollen und einfrieren.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "apr_w1_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
+      "title": "Pellkartoffeln mit Radieschen-Kräuterquark & Leinöl",
+      "ingredients": [
+        {
+          "text": "700 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 700
+        },
+        {
+          "text": "250 g Quark",
+          "use": "quark",
+          "amount": 250
+        },
+        {
+          "text": "½ Bund Radieschen",
+          "use": "radieschen",
+          "amount": 0.5
+        },
+        {
+          "text": "3 EL Milch"
+        },
+        {
+          "text": "1 TL getrocknete Kräuter"
+        },
+        {
+          "text": "2 EL Leinöl oder Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln mit Schale in Wasser 20–25 Min. garen.",
+        "Quark mit Milch und Kräutern glattrühren. Radieschen fein würfeln und unterheben.",
+        "Kartoffeln abgießen, kurz ausdampfen lassen und pellen.",
+        "Quark der Erwachsenen salzen und pfeffern. Kartoffeln mit Quark anrichten und Leinöl darüberträufeln."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Gepellte Kartoffeln zerdrücken und mit ungesalzenem Quark mischen. Radieschen fürs Baby weglassen oder sehr fein reiben.",
+      "kniff": "Pellkartoffeln mit Quark und Leinöl kommen aus der Lausitz und sind eines der günstigsten vollwertigen Abendessen überhaupt. Leinöl bringt Omega-3 und einen nussigen Geschmack – kühl lagern, es wird schnell bitter.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "apr_w1_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
+      "title": "Petersilien-Walnuss-Pesto mit Nudeln & Möhrenbändern",
+      "ingredients": [
+        {
+          "text": "300 g Nudeln",
+          "use": "nudeln",
+          "amount": 300
+        },
+        {
+          "text": "⅔ Bund Petersilie",
+          "use": "petersilie",
+          "amount": 40
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "30 g Walnüsse",
+          "use": "walnuss",
+          "amount": 30
+        },
+        {
+          "text": "40 g Hartkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 40
+        },
+        {
+          "text": "400 g Möhren",
+          "use": "moehren",
+          "amount": 400
+        },
+        {
+          "text": "5 EL Olivenöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Nudeln in ungesalzenem Wasser kochen. Möhren schälen und mit dem Sparschäler in lange Bänder hobeln. Für die letzten 2 Min. zu den Nudeln geben.",
+        "Petersilie mit Stielen, Knoblauch, geröstete Walnüsse und Öl fein pürieren.",
+        "Nudeln und Möhrenbänder abgießen und mit dem Pesto mischen.",
+        "Käse reiben und unterheben, salzen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Nudeln und Möhrenbänder mit ungesalzenem Pesto ohne Käse – die Nüsse sind fein püriert.",
+      "kniff": "Pesto ohne Pinienkerne: Walnüsse sind günstiger und passen wunderbar zu Petersilie. Die Stiele kommen mit in den Mixer – sie haben das meiste Aroma. Mit einer Schicht Öl bedeckt hält Pesto eine Woche im Kühlschrank.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "nuesse"
+      ]
+    },
+    {
+      "id": "apr_w1_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 60,
+      "title": "Hasselback-Kartoffeln mit Radieschen-Quark & Käsekruste",
+      "ingredients": [
+        {
+          "text": "700 g Kartoffeln (gleich groß)",
+          "use": "kartoffeln",
+          "amount": 700
+        },
+        {
+          "text": "250 g Quark",
+          "use": "quark",
+          "amount": 250
+        },
+        {
+          "text": "½ Bund Radieschen",
+          "use": "radieschen",
+          "amount": 0.5
+        },
+        {
+          "text": "30 g Hartkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 30
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "3 Eier (optional)"
+        },
+        {
+          "text": "1 TL getrocknete Kräuter"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 210 °C vorheizen. Kartoffeln waschen. Jede Kartoffel zwischen zwei Kochlöffel legen und im Abstand von 3 mm fast bis unten einschneiden – die Löffel verhindern, dass man durchschneidet.",
+        "Butter schmelzen. Kartoffeln in eine Form setzen, mit der Hälfte der Butter bepinseln und 35 Min. backen.",
+        "Mit der restlichen Butter bepinseln (die Baby-Kartoffeln ohne Salz), die übrigen salzen, mit Käse bestreuen und 15 Min. weiterbacken, bis sie fächerartig aufgehen und knusprig sind.",
+        "Quark mit Kräutern, Radieschen und etwas Salz verrühren. Wer mag, brät Spiegeleier dazu."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Eine ungesalzene Hasselback-Kartoffel ohne Käse auseinanderzupfen – die weichen Scheiben lassen sich gut greifen. Quark ohne Salz.",
+      "kniff": "Hasselback-Kartoffeln stammen aus einem Stockholmer Restaurant. Durch die vielen Einschnitte wird die Kartoffel außen knusprig wie Pommes und bleibt innen cremig. Der Kochlöffel-Trick sorgt für gleichmäßige Tiefe.",
+      "allergens": [
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "apr_w1_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 30,
+      "title": "Welsh Rarebit: überbackenes Käsebrot mit Ofenmöhren",
+      "ingredients": [
+        {
+          "text": "8 Scheiben Bauernbrot (ca. 400 g)",
+          "use": "bauernbrot",
+          "amount": 400
+        },
+        {
+          "text": "80 g Hartkäse, gerieben",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 80
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "150 ml Milch"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "1 TL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "1 Prise Paprikapulver"
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "1 TL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C vorheizen. Möhren längs vierteln, mit Öl mischen und auf einem Blech 20 Min. rösten.",
+        "Butter in einem Topf schmelzen, Mehl 1 Min. anschwitzen, Milch unter Rühren zugießen und 2 Min. zu einer dicken Sauce kochen.",
+        "Topf vom Herd nehmen, Käse, Senf, Paprika und Pfeffer einrühren, bis eine dicke, streichfähige Creme entsteht.",
+        "Brotscheiben auf einem zweiten Blech 3 Min. anrösten, dick mit der Käsecreme bestreichen und 6–8 Min. überbacken, bis sie blubbert und braune Flecken bekommt.",
+        "Möhren mit Honig und einer Prise Salz glasieren und zu den Käsebroten servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Vor Käse und Senf 2 EL der Milchsauce abnehmen, auf ein Stück Brot streichen und mitbacken. Dazu weiche Ofenmöhren ohne Honig und Salz, harte Rinde abschneiden.",
+      "kniff": "Welsh Rarebit ist das britische Käsebrot: Eine dicke Mehlschwitze mit Käse bleibt beim Überbacken als Creme auf dem Brot liegen, statt herunterzulaufen. Den Käse erst vom Herd genommen einrühren, sonst wird er fädig. So wird altes Brot zum Abendessen.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "senf"
+      ]
+    }
+  ]
+}

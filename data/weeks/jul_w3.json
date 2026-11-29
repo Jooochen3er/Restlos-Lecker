@@ -1,0 +1,460 @@
+{
+  "id": "jul_w3",
+  "month": "Juli",
+  "monthNum": 7,
+  "week": 3,
+  "title": "Paprika, Aubergine & Fisch",
+  "intro": "Mediterrane Woche: Aubergine zweimal, Ratatouille mit Polenta und selbstgemachte Fischstäbchen, die Kinder lieben.",
+  "shopping": [
+    {
+      "id": "aubergine",
+      "name": "Auberginen",
+      "qty": "3 Stück (ca. 900 g)",
+      "amount": 3,
+      "unit": "Stück",
+      "price": 2.97,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "paprikaschoten",
+      "name": "Paprika (bunt)",
+      "qty": "3 Stück",
+      "amount": 3,
+      "unit": "Stück",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "tomaten",
+      "name": "Tomaten",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "gurke",
+      "name": "Salatgurke",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.59,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "joghurt",
+      "name": "Naturjoghurt 3,5 %",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "mozzarella",
+      "name": "Mozzarella",
+      "qty": "2 × 125 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.58,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "fisch",
+      "name": "Seelachsfilet (TK)",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 3.49,
+      "section": "Tiefkühl",
+      "store": "An Tag 2 abends in den Kühlschrank legen.",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, in fingerdicke Scheiben schneiden, leicht mehlieren und genau wie den Fisch braten. Zitrone, Butter und Kräuter passen genauso."
+      }
+    },
+    {
+      "id": "kidney",
+      "name": "Kidneybohnen",
+      "qty": "1 Dose (400 g)",
+      "amount": 1,
+      "unit": "Dose",
+      "price": 0.79,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "pantry": [
+    {
+      "id": "berglinsen",
+      "name": "Berg- oder Tellerlinsen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "polenta",
+      "name": "Polenta (Maisgrieß)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "paniermehl",
+      "name": "Paniermehl",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 0.79,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "passiert",
+      "name": "Passierte Tomaten",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.69,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "jul_w3_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 45,
+      "title": "Ofen-Aubergine mit Tomaten-Linsen & Joghurt",
+      "ingredients": [
+        {
+          "text": "1 Aubergine",
+          "use": "aubergine",
+          "amount": 1
+        },
+        {
+          "text": "150 g Berglinsen",
+          "use": "berglinsen",
+          "amount": 150
+        },
+        {
+          "text": "400 g Tomaten",
+          "use": "tomaten",
+          "amount": 400
+        },
+        {
+          "text": "1 Paprika",
+          "use": "paprikaschoten",
+          "amount": 1
+        },
+        {
+          "text": "200 g Joghurt",
+          "use": "joghurt",
+          "amount": 200
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 TL Kreuzkümmel"
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C vorheizen. Aubergine längs halbieren, das Fruchtfleisch rautenförmig einschneiden, mit 2 EL Öl bepinseln und 30 Min. weich backen.",
+        "Linsen in 500 ml Wasser 25 Min. garen. Zwiebel, Paprika und Tomaten würfeln und mit Kreuzkümmel in 2 EL Öl 10 Min. schmoren, Linsen unterheben.",
+        "Fürs Baby Linsen, weiches Auberginenfleisch und Joghurt abnehmen.",
+        "Linsen salzen, Auberginen salzen und mit Linsen und Joghurt anrichten."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Weiches Auberginenfleisch ohne Schale mit ungewürzten Linsen und Joghurt zerdrücken.",
+      "kniff": "Aubergine rautenförmig einschneiden: So gart sie gleichmäßig, nimmt Öl auf und wird cremig wie Mus. Mit dem Löffel lässt sie sich direkt aus der Schale essen.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "jul_w3_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 40,
+      "title": "Ratatouille mit cremiger Polenta",
+      "ingredients": [
+        {
+          "text": "1 Paprika",
+          "use": "paprikaschoten",
+          "amount": 1
+        },
+        {
+          "text": "250 g Zucchini",
+          "use": "zucchini",
+          "amount": 250
+        },
+        {
+          "text": "300 g Tomaten",
+          "use": "tomaten",
+          "amount": 300
+        },
+        {
+          "text": "250 g Polenta",
+          "use": "polenta",
+          "amount": 250
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL getrocknete Kräuter"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "3 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Zwiebel, Paprika und Zucchini in 2 cm Würfel schneiden. Paprika und Zwiebel in Öl 5 Min. braten, Zucchini 3 Min. mitbraten.",
+        "Tomaten würfeln und mit Knoblauch und Kräutern zugeben. 15 Min. offen schmoren.",
+        "1 l Wasser aufkochen, Polenta einrieseln lassen und 5–10 Min. cremig rühren. Butter einrühren. Fürs Baby Polenta und Gemüse abnehmen.",
+        "Ratatouille und Polenta salzen und pfeffern."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzene Polenta mit weich geschmortem Gemüse.",
+      "kniff": "Gemüse nacheinander anbraten: Jedes Gemüse braucht eine andere Zeit. Wer alles gleichzeitig in die Pfanne gibt, bekommt Brei. In Frankreich wird jedes Gemüse sogar einzeln gebraten.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "jul_w3_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "fisch",
+      "time": 40,
+      "title": "Selbstgemachte Fischstäbchen mit Kartoffel-Gurken-Salat",
+      "ingredients": [
+        {
+          "text": "400 g Seelachs (aufgetaut)",
+          "use": "fisch",
+          "amount": 400
+        },
+        {
+          "text": "80 g Paniermehl",
+          "use": "paniermehl",
+          "amount": 80
+        },
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "1 Gurke",
+          "use": "gurke",
+          "amount": 1
+        },
+        {
+          "text": "150 g Joghurt",
+          "use": "joghurt",
+          "amount": 150
+        },
+        {
+          "text": "2 Eier"
+        },
+        {
+          "text": "3 EL Mehl"
+        },
+        {
+          "text": "Rapsöl zum Braten"
+        },
+        {
+          "text": "1 EL Essig"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln mit Schale 20 Min. garen, pellen und in Scheiben schneiden. Gurke hobeln. Mit Joghurt, Essig, Salz und Pfeffer anmachen (fürs Baby vorher Kartoffeln abnehmen).",
+        "Fisch trocken tupfen und in fingerdicke Streifen schneiden.",
+        "Streifen erst in Mehl, dann in verquirltem Ei, dann in Paniermehl wenden. Fürs Baby ein paar Streifen ohne Salz lassen, den Rest leicht salzen.",
+        "In 1 cm Öl je Seite 2–3 Min. goldbraun braten und auf Küchenpapier abtropfen lassen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzene Fischstäbchen innen ganz durchgaren, Panade abklopfen und zerpflücken. Dazu Kartoffeln mit Joghurt.",
+      "kniff": "Dreierpanade: Mehl, Ei, Brösel – in dieser Reihenfolge. Das Mehl lässt das Ei haften, das Ei die Brösel. Eine Hand für trocken, eine für nass, dann bleiben die Finger sauber.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei",
+        "fisch"
+      ]
+    },
+    {
+      "id": "jul_w3_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 60,
+      "title": "Auberginen-Parmigiana mit Mozzarella",
+      "ingredients": [
+        {
+          "text": "2 Auberginen",
+          "use": "aubergine",
+          "amount": 2
+        },
+        {
+          "text": "500 g passierte Tomaten",
+          "use": "passiert",
+          "amount": 500
+        },
+        {
+          "text": "250 g Mozzarella",
+          "use": "mozzarella",
+          "amount": 250
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL Oregano"
+        },
+        {
+          "text": "5 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Auberginen in 1 cm Scheiben schneiden, mit Öl bepinseln und im Ofen bei 220 °C 20 Min. weich und goldbraun backen.",
+        "Tomaten mit Knoblauch und Oregano 10 Min. einkochen. Fürs Baby einen Teil ungesalzen abnehmen.",
+        "Restliche Sauce salzen und pfeffern. Auberginen, Sauce und zerzupften Mozzarella in einer Form schichten, mit Mozzarella abschließen.",
+        "Bei 200 °C 25 Min. backen, 10 Min. ruhen lassen."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Weiche Auberginenscheiben ohne Schale mit ungesalzener Tomatensauce zerdrücken. Etwas Mozzarella ist in Ordnung.",
+      "kniff": "Auberginen im Ofen statt frittiert: Klassisch werden sie in viel Öl ausgebacken – im Ofen brauchen sie einen Bruchteil davon und werden genauso weich. Ruhen lassen, sonst läuft alles auseinander.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "jul_w3_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 55,
+      "title": "Ofenkartoffeln mit Bohnen-Paprika-Salsa & Knoblauch-Joghurt",
+      "ingredients": [
+        {
+          "text": "400 g Kartoffeln (2 große)",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "1 Dose Kidneybohnen",
+          "use": "kidney",
+          "amount": 1
+        },
+        {
+          "text": "1 Paprika",
+          "use": "paprikaschoten",
+          "amount": 1
+        },
+        {
+          "text": "250 g Zucchini",
+          "use": "zucchini",
+          "amount": 250
+        },
+        {
+          "text": "300 g Tomaten",
+          "use": "tomaten",
+          "amount": 300
+        },
+        {
+          "text": "150 g Joghurt",
+          "use": "joghurt",
+          "amount": 150
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 TL Kreuzkümmel, 1 TL Paprikapulver"
+        },
+        {
+          "text": "3 EL Olivenöl"
+        },
+        {
+          "text": "1 EL Balsamico-Essig"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C vorheizen. Kartoffeln waschen, mehrmals mit einer Gabel einstechen, mit 1 EL Öl einreiben und 45–50 Min. backen, bis sie sich weich drücken lassen.",
+        "Bohnen abgießen und abspülen. Zwiebel und Zucchini fein würfeln und in 1 EL Öl 6 Min. braten, bis die Zucchini weich ist. Kreuzkümmel, Paprikapulver und Bohnen 3 Min. mitbraten.",
+        "Paprika und Tomaten fein würfeln. Joghurt mit fein geriebenem Knoblauch verrühren.",
+        "Paprika, Tomaten, Essig und 1 EL Öl unter die warmen Bohnen mischen, salzen und pfeffern. Joghurt leicht salzen.",
+        "Kartoffeln kreuzweise einschneiden, auseinanderdrücken und mit Bohnen-Salsa und Knoblauch-Joghurt füllen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Weiche Kartoffel ohne Salz mit zerdrückten Bohnen und etwas Joghurt mischen. Paprika und Tomaten fürs Baby kurz mitdünsten statt roh.",
+      "kniff": "Ofenkartoffeln nicht in Alufolie wickeln: In Folie dämpfen sie nur, ohne Folie wird die Schale würzig und leicht knusprig. Das Einstechen lässt Dampf entweichen. Fertig sind sie, wenn sie beim Drücken mit einem Tuch nachgeben.",
+      "allergens": [
+        "milch"
+      ]
+    }
+  ]
+}

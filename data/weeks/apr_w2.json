@@ -1,0 +1,463 @@
+{
+  "id": "apr_w2",
+  "month": "April",
+  "monthNum": 4,
+  "week": 2,
+  "title": "Spinat, Erbsen & Frühlingszwiebeln",
+  "intro": "Grüne Osterwoche: Shakshuka, Gnocchi und Quetschkartoffeln. Das Hack wird am Einkaufstag eingefroren und kommt an Tag 3 als Keema auf den Tisch.",
+  "shopping": [
+    {
+      "id": "spinat",
+      "name": "Babyspinat",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "fruehlingszwiebeln",
+      "name": "Frühlingszwiebeln",
+      "qty": "1 Bund",
+      "amount": 1,
+      "unit": "Bund",
+      "price": 0.79,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitronen",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "joghurt",
+      "name": "Naturjoghurt 3,5 %",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "gnocchi",
+      "name": "Frische Gnocchi",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.69,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hack",
+      "name": "Rinderhackfleisch",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.49,
+      "section": "Fleisch & Fisch",
+      "store": "Am Einkaufstag einfrieren, an Tag 2 abends in den Kühlschrank legen.",
+      "veggie": {
+        "name": "Sojahack (trocken)",
+        "qty": "150 g",
+        "price": 1.99,
+        "section": "Trockenware & Konserven",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Sojahack 10 Min. in 300 ml heißem Wasser quellen lassen, gut ausdrücken und dann genau wie Hackfleisch kräftig anbraten. Für Bällchen mit Ei und Paniermehl binden."
+      }
+    },
+    {
+      "id": "fladenbrot",
+      "name": "Fladenbrot",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Brot & Backwaren"
+    },
+    {
+      "id": "erbsen",
+      "name": "Erbsen (TK)",
+      "qty": "750 g",
+      "amount": 750,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Tiefkühl"
+    },
+    {
+      "id": "kichererbsen",
+      "name": "Kichererbsen",
+      "qty": "1 Dose (400 g)",
+      "amount": 1,
+      "unit": "Dose",
+      "price": 0.79,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "pantry": [
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "passiert",
+      "name": "Passierte Tomaten",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.69,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "kokosmilch",
+      "name": "Kokosmilch",
+      "qty": "1 Dose (400 ml)",
+      "amount": 400,
+      "unit": "ml",
+      "price": 1.19,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "apr_w2_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
+      "title": "Grüne Shakshuka mit Spinat, Frühlingszwiebeln & Feta",
+      "ingredients": [
+        {
+          "text": "125 g Babyspinat",
+          "use": "spinat",
+          "amount": 125
+        },
+        {
+          "text": "½ Bund Frühlingszwiebeln",
+          "use": "fruehlingszwiebeln",
+          "amount": 0.5
+        },
+        {
+          "text": "100 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 100
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Fladenbrot",
+          "use": "fladenbrot",
+          "amount": 1
+        },
+        {
+          "text": "6 Eier"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 TL Kreuzkümmel"
+        },
+        {
+          "text": "2 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Frühlingszwiebeln in Ringe schneiden, Knoblauch hacken. In einer großen Pfanne in Öl 2 Min. dünsten, Kreuzkümmel 30 Sek. mitrösten.",
+        "Spinat zugeben und zusammenfallen lassen. Mit Zitronensaft beträufeln.",
+        "Sechs Mulden formen, die Eier hineinschlagen und zugedeckt bei kleiner Hitze 6–8 Min. stocken lassen. Das Baby-Ei länger, bis das Eigelb fest ist.",
+        "Feta darüberbröseln, salzen und pfeffern. Mit aufgebackenem Fladenbrot servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ein ganz durchgegartes Ei mit Spinat ohne Feta und Salz, dazu weiches Fladenbrot zum Tunken.",
+      "kniff": "Shakshuka gibt es auch in Grün: Statt Tomaten trägt Spinat die Eier. Deckel drauf und kleine Hitze – so stockt das Eiweiß, bevor der Boden ansetzt.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "apr_w2_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 20,
+      "title": "Gnocchi mit Erbsen, Spinat & Zitronenbutter",
+      "ingredients": [
+        {
+          "text": "500 g Gnocchi",
+          "use": "gnocchi",
+          "amount": 500
+        },
+        {
+          "text": "250 g TK-Erbsen",
+          "use": "erbsen",
+          "amount": 250
+        },
+        {
+          "text": "125 g Babyspinat",
+          "use": "spinat",
+          "amount": 125
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Gnocchi in 2 EL Butter 6 Min. goldbraun braten.",
+        "Erbsen und 3 EL Wasser zugeben, zugedeckt 3 Min. garen.",
+        "Spinat und restliche Butter unterschwenken, bis der Spinat zusammenfällt.",
+        "Mit Zitronenabrieb, -saft, Salz und Pfeffer abschmecken."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Gnocchi halbieren, Erbsen leicht zerdrücken und mit Spinat ungesalzen servieren.",
+      "kniff": "Zitronenabrieb statt Saft: Die Schale enthält die Aromaöle und schmeckt frisch, ohne sauer zu sein. Erst zum Schluss zugeben, damit das Aroma nicht verfliegt.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "apr_w2_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 35,
+      "title": "Erbsen-Hack-Keema mit Joghurt & Reis",
+      "ingredients": [
+        {
+          "text": "400 g Rinderhack (aufgetaut)",
+          "use": "hack",
+          "amount": 400
+        },
+        {
+          "text": "300 g TK-Erbsen",
+          "use": "erbsen",
+          "amount": 300
+        },
+        {
+          "text": "200 g Joghurt",
+          "use": "joghurt",
+          "amount": 200
+        },
+        {
+          "text": "300 g passierte Tomaten",
+          "use": "passiert",
+          "amount": 300
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL Kreuzkümmel, 2 TL Paprika"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Reis in 500 ml Wasser quellen lassen.",
+        "Hack flach in die heiße Pfanne drücken, 3 Min. bräunen, dann zerkrümeln. Zwiebel, Knoblauch und Gewürze 2 Min. mitbraten.",
+        "Tomaten zugeben und 10 Min. köcheln, Erbsen die letzten 4 Min. mitgaren.",
+        "Salzen und mit Reis und einem Klecks Joghurt servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Keema vor dem Salzen abnehmen und mit Reis und Joghurt mischen. Die Gewürze sind mild.",
+      "kniff": "Keema ist indisches Hackfleisch-Curry. Der kalte Joghurt obenauf kühlt die Würze und macht es familientauglich. Wer es schärfer mag, gibt Chili auf den eigenen Teller.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "apr_w2_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 50,
+      "title": "Ofen-Falafel mit Zitronenkartoffeln & Feta-Joghurt",
+      "ingredients": [
+        {
+          "text": "1 Dose Kichererbsen",
+          "use": "kichererbsen",
+          "amount": 1
+        },
+        {
+          "text": "600 g Kartoffeln (klein)",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "200 g Joghurt",
+          "use": "joghurt",
+          "amount": 200
+        },
+        {
+          "text": "100 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 100
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "2 EL Mehl"
+        },
+        {
+          "text": "1 TL Kreuzkümmel, 1 TL getrocknete Kräuter"
+        },
+        {
+          "text": "5 EL Olivenöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C vorheizen. Kartoffeln halbieren und auf einem Blech mit 3 EL Öl, abgeriebener Zitronenschale und den Kräutern mischen. 35 Min. rösten.",
+        "Kichererbsen abgießen und gut trocken tupfen. Mit Zwiebel, 1 Knoblauchzehe, Kreuzkümmel und Mehl im Mixer grob pürieren – die Masse soll noch körnig sein.",
+        "Die übrige Masse salzen. Mit nassen Händen 12 kleine, flache Bällchen formen, nach 15 Min. zu den Kartoffeln aufs Blech setzen, mit 2 EL Öl beträufeln und 20 Min. mitbacken, nach 10 Min. wenden.",
+        "Joghurt mit dem restlichen, fein geriebenen Knoblauch und etwas Zitronensaft verrühren, Feta darüberbröseln.",
+        "Kartoffeln mit Salz und dem restlichen Zitronensaft beträufeln und mit Falafel und Feta-Joghurt servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Vor dem Salzen 2 EL Masse abnehmen und flache Taler formen, die schön weich durchbacken. Mit ungesalzenen Kartoffeln und Joghurt ohne Feta servieren.",
+      "kniff": "Falafel aus Dosen-Kichererbsen gelingen, wenn sie richtig trocken sind: gut abtupfen und nur grob pürieren, sonst wird die Masse breiig und zerfällt. Im Ofen statt in der Fritteuse brauchen sie wenig Öl, flach geformt werden sie gleichmäßig knusprig.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "apr_w2_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 30,
+      "title": "Erbsen-Kartoffel-Kokos-Curry mit Frühlingszwiebeln",
+      "ingredients": [
+        {
+          "text": "400 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "200 g TK-Erbsen",
+          "use": "erbsen",
+          "amount": 200
+        },
+        {
+          "text": "400 ml Kokosmilch",
+          "use": "kokosmilch",
+          "amount": 400
+        },
+        {
+          "text": "½ Bund Frühlingszwiebeln",
+          "use": "fruehlingszwiebeln",
+          "amount": 0.5
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "200 g Basmatireis",
+          "use": "reis",
+          "amount": 200
+        },
+        {
+          "text": "100 g Joghurt",
+          "use": "joghurt",
+          "amount": 100
+        },
+        {
+          "text": "1 TL Kreuzkümmel, 1 TL Paprika"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Reis quellen lassen. Kartoffeln schälen und würfeln.",
+        "Gewürze in einem Topf 30 Sek. trocken rösten, Kokosmilch, 200 ml Wasser und Kartoffeln zugeben und 15 Min. köcheln. Erbsen 4 Min. mitgaren.",
+        "Frühlingszwiebeln in Ringe schneiden und unterheben.",
+        "Mit Salz und Zitronensaft abschmecken, mit Joghurt und Reis servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Das milde Curry vor Salz und Zitrone abnehmen und mit Reis zerdrücken.",
+      "kniff": "Kokosmilch ist der schnellste Weg zu einer cremigen Currysauce. Kartoffeln binden sie zusätzlich. Säure am Ende macht das Ganze frisch statt schwer.",
+      "allergens": [
+        "milch"
+      ]
+    }
+  ]
+}

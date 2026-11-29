@@ -6,36 +6,198 @@
   "title": "Brokkoli, Fisch & Möhren",
   "intro": "Zweimal Fisch: frischer Seelachs am ersten Tag, Lachs aus dem Tiefkühler als Highlight. Brokkoli wird zuerst verbraucht, Möhren und Zwiebeln halten bis zum Schluss.",
   "shopping": [
-    { "id": "brokkoli", "name": "Brokkoli", "qty": "1 großer Kopf (ca. 500 g)", "amount": 500, "unit": "g", "price": 1.49, "section": "Obst & Gemüse" },
-    { "id": "moehren", "name": "Möhren", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 1.29, "section": "Obst & Gemüse" },
-    { "id": "kartoffeln", "name": "Kartoffeln, festkochend", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 1.49, "section": "Obst & Gemüse" },
-    { "id": "rotezwiebeln", "name": "Rote Zwiebeln", "qty": "1 Netz (5 Stück)", "amount": 5, "unit": "Stück", "price": 0.99, "section": "Obst & Gemüse" },
-    { "id": "lauch", "name": "Lauch", "qty": "1 Stange", "amount": 1, "unit": "Stange", "price": 0.79, "section": "Obst & Gemüse" },
-    { "id": "ingwer", "name": "Ingwer", "qty": "1 Stück (ca. 30 g)", "amount": 30, "unit": "g", "price": 0.49, "section": "Obst & Gemüse" },
-    { "id": "zitrone", "name": "Bio-Zitronen", "qty": "2 Stück", "amount": 2, "unit": "Stück", "price": 1.29, "section": "Obst & Gemüse" },
-    { "id": "gnocchi", "name": "Frische Gnocchi", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.69, "section": "Kühlregal" },
-    { "id": "ricotta", "name": "Ricotta", "qty": "250 g", "amount": 250, "unit": "g", "price": 1.39, "section": "Kühlregal" },
-    { "id": "seelachs", "name": "Seelachsfilet, frisch", "qty": "400 g", "amount": 400, "unit": "g", "price": 4.99, "section": "Fleisch & Fisch" },
-    { "id": "lachs", "name": "Lachsfilet (TK)", "qty": "400 g", "amount": 400, "unit": "g", "price": 5.99, "section": "Tiefkühl", "store": "An Tag 3 abends in den Kühlschrank legen." }
+    {
+      "id": "brokkoli",
+      "name": "Brokkoli",
+      "qty": "1 großer Kopf (ca. 500 g)",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "moehren",
+      "name": "Möhren",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "rotezwiebeln",
+      "name": "Rote Zwiebeln",
+      "qty": "1 Netz (5 Stück)",
+      "amount": 5,
+      "unit": "Stück",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "lauch",
+      "name": "Lauch",
+      "qty": "1 Stange",
+      "amount": 1,
+      "unit": "Stange",
+      "price": 0.79,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "ingwer",
+      "name": "Ingwer",
+      "qty": "1 Stück (ca. 30 g)",
+      "amount": 30,
+      "unit": "g",
+      "price": 0.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitronen",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "gnocchi",
+      "name": "Frische Gnocchi",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.69,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "ricotta",
+      "name": "Ricotta",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.39,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "seelachs",
+      "name": "Seelachsfilet, frisch",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, in fingerdicke Scheiben schneiden, leicht mehlieren und genau wie den Fisch braten. Zitrone, Butter und Kräuter passen genauso."
+      }
+    },
+    {
+      "id": "lachs",
+      "name": "Lachsfilet (TK)",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 5.99,
+      "section": "Tiefkühl",
+      "store": "An Tag 3 abends in den Kühlschrank legen.",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, in fingerdicke Scheiben schneiden, leicht mehlieren und genau wie den Fisch braten. Zitrone, Butter und Kräuter passen genauso."
+      }
+    }
   ],
   "pantry": [
-    { "id": "reis", "name": "Basmatireis", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.29, "section": "Trockenware & Konserven" },
-    { "id": "rigatoni", "name": "Rigatoni", "qty": "500 g", "amount": 500, "unit": "g", "price": 0.99, "section": "Trockenware & Konserven" },
-    { "id": "kuerbiskerne", "name": "Kürbiskerne", "qty": "100 g", "amount": 100, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" }
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "rigatoni",
+      "name": "Rigatoni",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "kuerbiskerne",
+      "name": "Kürbiskerne",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "meals": [
     {
-      "id": "feb_w2_1", "day": 1, "label": "Alltag", "type": "fisch", "time": 25,
+      "id": "feb_w2_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fisch",
+      "time": 25,
       "title": "Seelachs auf Brokkoli & Zitronenbutter-Gnocchi",
       "ingredients": [
-        { "text": "400 g Seelachsfilet", "use": "seelachs", "amount": 400 },
-        { "text": "300 g Brokkoli", "use": "brokkoli", "amount": 300 },
-        { "text": "500 g frische Gnocchi", "use": "gnocchi", "amount": 500 },
-        { "text": "1 Bio-Zitrone", "use": "zitrone", "amount": 1 },
-        { "text": "4 EL kalte Butter" },
-        { "text": "1 EL Mehl" },
-        { "text": "1 EL Rapsöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "400 g Seelachsfilet",
+          "use": "seelachs",
+          "amount": 400
+        },
+        {
+          "text": "300 g Brokkoli",
+          "use": "brokkoli",
+          "amount": 300
+        },
+        {
+          "text": "500 g frische Gnocchi",
+          "use": "gnocchi",
+          "amount": 500
+        },
+        {
+          "text": "1 Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 1
+        },
+        {
+          "text": "4 EL kalte Butter"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Brokkoli in kleine Röschen teilen, den Stiel schälen und würfeln. In ungesalzenem Wasser 4 Min. garen, die Gnocchi für die letzten 2 Min. dazugeben. Abgießen und 3 EL Kochwasser auffangen.",
@@ -45,21 +207,61 @@
       ],
       "babyAfterStep": 2,
       "baby": "Weiche Brokkoliröschen und Gnocchi ungesalzen, dazu den durchgegarten Fisch zerpflückt und gründlich auf Gräten geprüft.",
-      "kniff": "Monter au beurre: Kalte Butter wird in eine heiße, aber nicht mehr kochende Flüssigkeit geschwenkt. Sie emulgiert zu einer glänzenden Sauce. Kocht die Flüssigkeit noch, trennt sich die Butter und wird ölig."
+      "kniff": "Monter au beurre: Kalte Butter wird in eine heiße, aber nicht mehr kochende Flüssigkeit geschwenkt. Sie emulgiert zu einer glänzenden Sauce. Kocht die Flüssigkeit noch, trennt sich die Butter und wird ölig.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "fisch"
+      ]
     },
     {
-      "id": "feb_w2_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 30,
+      "id": "feb_w2_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
       "title": "Rigatoni mit geschmolzenen roten Zwiebeln, Lauch, Ricotta & Kürbiskern-Crunch",
       "ingredients": [
-        { "text": "300 g Rigatoni", "use": "rigatoni", "amount": 300 },
-        { "text": "3 rote Zwiebeln", "use": "rotezwiebeln", "amount": 3 },
-        { "text": "1 Stange Lauch", "use": "lauch", "amount": 1 },
-        { "text": "100 g Ricotta", "use": "ricotta", "amount": 100 },
-        { "text": "20 g Kürbiskerne", "use": "kuerbiskerne", "amount": 20, "notForBaby": true },
-        { "text": "2 EL Butter" },
-        { "text": "1 TL Zucker" },
-        { "text": "1 EL Balsamico", "notForBaby": true },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "300 g Rigatoni",
+          "use": "rigatoni",
+          "amount": 300
+        },
+        {
+          "text": "3 rote Zwiebeln",
+          "use": "rotezwiebeln",
+          "amount": 3
+        },
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
+          "amount": 1
+        },
+        {
+          "text": "100 g Ricotta",
+          "use": "ricotta",
+          "amount": 100
+        },
+        {
+          "text": "20 g Kürbiskerne",
+          "use": "kuerbiskerne",
+          "amount": 20,
+          "notForBaby": true
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 TL Zucker"
+        },
+        {
+          "text": "1 EL Balsamico",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Zwiebeln in feine Streifen, Lauch in Ringe schneiden. In Butter mit Zucker bei kleiner Hitze zugedeckt 12–15 Min. schmelzen lassen, ab und zu umrühren.",
@@ -69,21 +271,60 @@
       ],
       "babyAfterStep": 3,
       "baby": "Nudeln mit dem weichen Zwiebel-Lauch-Gemüse und Ricotta vor dem Würzen abnehmen. Kürbiskerne nur gemahlen.",
-      "kniff": "Zwiebeln schmelzen statt braten: Bei kleiner Hitze und mit Deckel zerfallen sie, und ihr Zucker kommt heraus – ganz ohne Röstbitterstoffe. Ein Teelöffel Zucker beschleunigt das."
+      "kniff": "Zwiebeln schmelzen statt braten: Bei kleiner Hitze und mit Deckel zerfallen sie, und ihr Zucker kommt heraus – ganz ohne Röstbitterstoffe. Ein Teelöffel Zucker beschleunigt das.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     },
     {
-      "id": "feb_w2_3", "day": 3, "label": "Alltag", "type": "veggie", "time": 30,
+      "id": "feb_w2_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
       "title": "Samtige Möhren-Ingwer-Suppe mit Kürbiskern-Topping & Reis",
       "ingredients": [
-        { "text": "500 g Möhren", "use": "moehren", "amount": 500 },
-        { "text": "30 g Ingwer", "use": "ingwer", "amount": 30 },
-        { "text": "250 g Basmatireis", "use": "reis", "amount": 250 },
-        { "text": "20 g Kürbiskerne", "use": "kuerbiskerne", "amount": 20, "notForBaby": true },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 Zwiebel" },
-        { "text": "2 EL kalte Butter" },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "Salz", "notForBaby": true }
+        {
+          "text": "500 g Möhren",
+          "use": "moehren",
+          "amount": 500
+        },
+        {
+          "text": "30 g Ingwer",
+          "use": "ingwer",
+          "amount": 30
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "20 g Kürbiskerne",
+          "use": "kuerbiskerne",
+          "amount": 20,
+          "notForBaby": true
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 EL kalte Butter"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Reis in 500 ml Wasser ohne Salz quellen lassen.",
@@ -93,21 +334,59 @@
       ],
       "babyAfterStep": 3,
       "baby": "Die ungewürzte Suppe mit Reis vermischen. Diese Menge Ingwer ist mild und für Babys in Ordnung.",
-      "kniff": "Butter zum Schluss: Kalte Butter wird unter die fertige Suppe gemixt und sorgt für Glanz und eine samtige Textur. Ingwer bringt Wärme statt Schärfe, wenn er mitkocht."
+      "kniff": "Butter zum Schluss: Kalte Butter wird unter die fertige Suppe gemixt und sorgt für Glanz und eine samtige Textur. Ingwer bringt Wärme statt Schärfe, wenn er mitkocht.",
+      "allergens": [
+        "milch"
+      ]
     },
     {
-      "id": "feb_w2_4", "day": 4, "label": "Highlight", "type": "fisch", "time": 45,
+      "id": "feb_w2_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "fisch",
+      "time": 45,
       "title": "Knuspriger Lachs mit Ofenmöhren, Kräuterkartoffeln & Zitronen-Ricotta",
       "ingredients": [
-        { "text": "400 g Lachsfilet (aufgetaut)", "use": "lachs", "amount": 400 },
-        { "text": "400 g Möhren", "use": "moehren", "amount": 400 },
-        { "text": "600 g Kartoffeln", "use": "kartoffeln", "amount": 600 },
-        { "text": "150 g Ricotta", "use": "ricotta", "amount": 150 },
-        { "text": "1 rote Zwiebel", "use": "rotezwiebeln", "amount": 1 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 TL getrocknete Kräuter" },
-        { "text": "4 EL Olivenöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "400 g Lachsfilet (aufgetaut)",
+          "use": "lachs",
+          "amount": 400
+        },
+        {
+          "text": "400 g Möhren",
+          "use": "moehren",
+          "amount": 400
+        },
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "150 g Ricotta",
+          "use": "ricotta",
+          "amount": 150
+        },
+        {
+          "text": "1 rote Zwiebel",
+          "use": "rotezwiebeln",
+          "amount": 1
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 TL getrocknete Kräuter"
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Kartoffeln mit Schale in kleine Würfel, Möhren in Stifte, Zwiebel in Spalten schneiden. Mit 3 EL Öl und Kräutern auf einem Blech 30 Min. rösten.",
@@ -117,21 +396,57 @@
       ],
       "babyAfterStep": 3,
       "baby": "Weiche Kartoffel- und Möhrenstücke ohne Salz als Fingerfood, dazu zerpflückter, gut durchgegarter Lachs (Gräten prüfen) und ein Klecks Ricotta.",
-      "kniff": "Kleine Würfel rösten schneller und bekommen mehr Kruste. Beim Lachs gilt: trocken, heiß, nicht bewegen. Der kühle Zitronen-Ricotta ist ein Gegengewicht zu Fett und Röstaroma."
+      "kniff": "Kleine Würfel rösten schneller und bekommen mehr Kruste. Beim Lachs gilt: trocken, heiß, nicht bewegen. Der kühle Zitronen-Ricotta ist ein Gegengewicht zu Fett und Röstaroma.",
+      "allergens": [
+        "milch",
+        "fisch"
+      ]
     },
     {
-      "id": "feb_w2_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 30,
+      "id": "feb_w2_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 30,
       "title": "Brokkoli-Kartoffel-Cremesuppe mit Knusperzwiebeln",
       "ingredients": [
-        { "text": "200 g Brokkoli", "use": "brokkoli", "amount": 200 },
-        { "text": "400 g Kartoffeln", "use": "kartoffeln", "amount": 400 },
-        { "text": "100 g Möhren", "use": "moehren", "amount": 100 },
-        { "text": "1 rote Zwiebel", "use": "rotezwiebeln", "amount": 1 },
-        { "text": "200 ml Milch" },
-        { "text": "1 EL Mehl" },
-        { "text": "2 EL Butter" },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "Salz, Muskat", "notForBaby": true }
+        {
+          "text": "200 g Brokkoli",
+          "use": "brokkoli",
+          "amount": 200
+        },
+        {
+          "text": "400 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "100 g Möhren",
+          "use": "moehren",
+          "amount": 100
+        },
+        {
+          "text": "1 rote Zwiebel",
+          "use": "rotezwiebeln",
+          "amount": 1
+        },
+        {
+          "text": "200 ml Milch"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Muskat",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Kartoffeln und Möhren schälen und würfeln, Brokkoli in Röschen teilen. In 700 ml Wasser 15 Min. weich kochen.",
@@ -141,7 +456,11 @@
       ],
       "babyAfterStep": 2,
       "baby": "Die ungewürzte Suppe ist ein idealer Brei. Etwas dicker lassen und ohne Knusperzwiebeln servieren.",
-      "kniff": "Brokkoli-Stiele nicht wegwerfen: Geschält sind sie zart und süß – perfekt für Suppen. Die Kartoffel bindet die Suppe, sodass sie ohne Sahne cremig wird."
+      "kniff": "Brokkoli-Stiele nicht wegwerfen: Geschält sind sie zart und süß – perfekt für Suppen. Die Kartoffel bindet die Suppe, sodass sie ohne Sahne cremig wird.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     }
   ]
 }

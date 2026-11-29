@@ -1,6 +1,6 @@
 # Restlos Lecker – Familienküche
 
-Einmal einkaufen, fünf Abende kochen: saisonale Wochenpläne (November bis Februar) für 2 Erwachsene und ein Baby von 10–12 Monaten. Mit Einkaufsliste, Kostenschätzung, Baby-Abzweig und Küchen-Kniffen. Läuft als installierbare Web-App (PWA) auf GitHub Pages, auch offline.
+Einmal einkaufen, fünf Abende kochen: saisonale Wochenpläne für das ganze Jahr (48 Wochen, 240 Rezepte), gerechnet für 2 Erwachsene plus Kind. Mit Einkaufsliste, Kostenschätzung, Kinderportion, Küchen-Kniffen, Portionsrechner, vegetarischer Variante, Allergie-Hinweisen, Erinnerungen, Druckansicht und dunklem Design. Läuft als installierbare Web-App (PWA) auf GitHub Pages, auch offline.
 
 ## Ordnerstruktur
 
@@ -44,8 +44,18 @@ Jede Woche ist eine JSON-Datei in `data/weeks/`. Wichtige Felder:
 - `meals[].ingredients`: `use` + `amount` verweisen auf einen Einkauf. Daraus prüft das Skript, ob die Mengen aufgehen. `notForBaby: true` markiert Zutaten blau.
 - `meals[].babyAfterStep`: Nach welchem Schritt die Baby-Portion abgenommen wird (0 = Baby kocht separat).
 - `meals[].id` bleibt immer `woche_1` bis `woche_5` – daran hängen Bewertungen und „gekocht“.
+- `shopping[].veggie`: vegetarischer Ersatz für Fleisch und Fisch (`name`, `qty`, `price`, `section`, `hint`, optional `fromBase`, `notForBaby`, `allergens`). Pflicht für alles aus „Fleisch & Fisch“.
+- `meals[].allergens`: Liste aus `gluten`, `milch`, `ei`, `nuesse`, `erdnuss`, `sesam`, `fisch`, `soja`, `sellerie`, `senf`.
+- `shopping[].store`: Lagerhinweis. Steht darin „einfrieren“ oder „Tag N abends“, erzeugt die App daraus automatisch Erinnerungen.
+- `plan.json` → `basics`: die Grundlagen-Kniffe im Kniff-Lexikon.
 
-Vor dem Pushen (oder automatisch über GitHub Actions):
+Die App lädt nicht die einzelnen Wochen, sondern ein gebündeltes Datenpaket `data/bundle.json` (eine Datei statt 49 – deutlich schnellerer Start). Nach jeder Änderung an `data/` muss es neu gebaut werden:
+
+```
+node scripts/build-data.mjs
+```
+
+Das übernimmt die GitHub Action automatisch, sobald `.github/workflows/rezepte-pruefen.yml` im Repository liegt: Sie baut das Paket, prüft alles und speichert es selbst. Prüfen geht auch von Hand (oder automatisch über GitHub Actions):
 
 ```
 node scripts/validate.mjs
@@ -53,11 +63,11 @@ node scripts/validate.mjs
 
 Das Skript meldet z. B. „verbraucht 8 Möhren, gekauft nur 4“, Zutaten ohne Verwendung, fehlende Kniffe oder Baby-Hinweise und Wochen, die im Service Worker fehlen.
 
-**Neue Woche hinzufügen:** Datei in `data/weeks/` anlegen, die ID in `data/plan.json` unter `weeks` und in `sw.js` unter `WEEKS` eintragen, `VERSION` in `sw.js` erhöhen.
+**Neue Woche hinzufügen:** Datei in `data/weeks/` anlegen, die ID in `data/plan.json` unter `weeks` (Kalenderreihenfolge) eintragen und das Datenpaket neu bauen.
 
 ## Updates
 
-Der Service Worker lädt immer zuerst aus dem Netz und fällt nur offline auf den Cache zurück. Änderungen an Rezepten oder Code sind deshalb sofort sichtbar. `VERSION` in `sw.js` muss nur erhöht werden, wenn neue Dateien dazukommen.
+Der Service Worker startet die App sofort aus dem Speicher und sieht gleichzeitig im Hintergrund nach Neuem. Gibt es geänderte Rezepte oder eine neue App-Version, erscheint unten der Hinweis „Neu laden“. `VERSION` in `sw.js` muss nur erhöht werden, wenn neue Dateien dazukommen.
 
 ## Lizenzen
 

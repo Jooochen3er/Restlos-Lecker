@@ -1,0 +1,422 @@
+{
+  "id": "mar_w1",
+  "month": "März",
+  "monthNum": 3,
+  "week": 1,
+  "title": "Spinat, Kartoffeln & Hack",
+  "intro": "Frühlingsanfang mit Lagergemüse: Der Spinat kommt aus dem Tiefkühler und hält die ganze Woche, das Hack gibt es frisch am ersten Tag.",
+  "shopping": [
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, mehligkochend",
+      "qty": "2 kg",
+      "amount": 2000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "moehren",
+      "name": "Möhren",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "lauch",
+      "name": "Lauch",
+      "qty": "2 Stangen",
+      "amount": 2,
+      "unit": "Stangen",
+      "price": 1.58,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitrone",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.69,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hack",
+      "name": "Rinderhackfleisch",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.49,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Sojahack (trocken)",
+        "qty": "150 g",
+        "price": 1.99,
+        "section": "Trockenware & Konserven",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Sojahack 10 Min. in 300 ml heißem Wasser quellen lassen, gut ausdrücken und dann genau wie Hackfleisch kräftig anbraten. Für Bällchen mit Ei und Paniermehl binden."
+      }
+    },
+    {
+      "id": "spinat",
+      "name": "Blattspinat (TK)",
+      "qty": "750 g",
+      "amount": 750,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Tiefkühl"
+    }
+  ],
+  "pantry": [
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "nudeln",
+      "name": "Nudeln (z. B. Penne oder Fusilli)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "linsen",
+      "name": "Rote Linsen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "mar_w1_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 50,
+      "title": "Hirtenauflauf: Hack-Möhren-Ragout unter Kartoffelpüree-Haube",
+      "ingredients": [
+        {
+          "text": "400 g Rinderhack",
+          "use": "hack",
+          "amount": 400
+        },
+        {
+          "text": "700 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 700
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 EL Tomatenmark"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "150 ml Milch"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Kartoffeln schälen, vierteln und in Wasser 20 Min. weich kochen.",
+        "Zwiebel und Möhren fein würfeln. Hack in einer Pfanne flach andrücken, 3 Min. ohne Rühren bräunen, dann zerkrümeln. Gemüse 3 Min. mitbraten, Tomatenmark und Thymian 1 Min. mitrösten, 200 ml Wasser angießen und 10 Min. sämig köcheln.",
+        "Kartoffeln abgießen und mit warmer Milch, Butter und Muskat stampfen.",
+        "Ragout mit Brühe, Salz und Pfeffer würzen, Püree salzen. Ragout in eine Auflaufform geben, das Püree darauf verstreichen und mit einer Gabel Rillen ziehen.",
+        "Im Ofen 20 Min. backen, bis die Rillen goldbraun sind."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzenes Ragout und Püree vor dem Würzen abnehmen und in einem Schälchen mischen. Das Hack ist krümelig und gut zu löffeln.",
+      "kniff": "Rillen machen Kruste: Mit der Gabel gezogene Rillen vergrößern die Oberfläche des Pürees – die Spitzen bräunen im Ofen und werden knusprig. Shepherd’s Pie heißt das Gericht in England, dort mit Lamm.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "mar_w1_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
+      "title": "Spinat-Kartoffel-Curry (Saag Aloo) mit Feta & Reis",
+      "ingredients": [
+        {
+          "text": "450 g TK-Blattspinat (aufgetaut)",
+          "use": "spinat",
+          "amount": 450
+        },
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "100 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 100
+        },
+        {
+          "text": "200 g Basmatireis",
+          "use": "reis",
+          "amount": 200
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL Kreuzkümmel"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Spinat am Morgen in einem Sieb auftauen lassen und gut ausdrücken. Reis in 400 ml Wasser ohne Salz quellen lassen.",
+        "Kartoffeln schälen, in 2 cm große Würfel schneiden und in Wasser 10 Min. vorkochen.",
+        "Kreuzkümmel in Öl 30 Sek. rösten. Zwiebel und Knoblauch 3 Min. dünsten, Paprika, Kartoffeln und Spinat zugeben und mit 100 ml Wasser 8 Min. schmoren, bis alles weich ist.",
+        "Salzen und mit zerbröseltem Feta und Reis servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Das Curry ist mild – vor dem Salzen abnehmen, Kartoffeln zerdrücken und mit Reis mischen. Feta nur ein paar Krümel.",
+      "kniff": "Spinat gut ausdrücken: TK-Spinat bringt viel Wasser mit, das sonst alles verwässert. Kreuzkümmel 30 Sekunden im heißen Öl rösten – so entfaltet er sein Aroma, denn es ist fettlöslich.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "mar_w1_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
+      "title": "Möhren-Lauch-Linsensuppe mit Zitronen-Öl",
+      "ingredients": [
+        {
+          "text": "250 g rote Linsen",
+          "use": "linsen",
+          "amount": 250
+        },
+        {
+          "text": "400 g Möhren",
+          "use": "moehren",
+          "amount": 400
+        },
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
+          "amount": 1
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 TL Kreuzkümmel"
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Zwiebel würfeln, Möhren in Scheiben, Lauch in Ringe schneiden. In 1 EL Öl 3 Min. anschwitzen.",
+        "Linsen, Kreuzkümmel und 1,2 l Wasser zugeben und 15 Min. köcheln, bis Linsen und Möhren weich sind.",
+        "Die Hälfte der Suppe pürieren und zurückgeben.",
+        "Mit Brühe, Salz und Pfeffer abschmecken. Restliches Olivenöl mit Zitronenabrieb und 1 EL Zitronensaft verrühren und über die Suppe träufeln."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Die ungewürzte Suppe ganz pürieren – ein sämiger, milder Brei. Ohne Zitronen-Öl.",
+      "kniff": "Aromatisiertes Öl zum Schluss: Zitronenschale gibt ihr Aroma an Öl ab. Ein paar Tropfen auf der heißen Suppe duften intensiv und bringen Frische, ohne dass die Suppe sauer schmeckt.",
+      "allergens": []
+    },
+    {
+      "id": "mar_w1_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 70,
+      "title": "Kartoffel-Lauch-Pierogi mit Röstzwiebeln & Butter-Möhren",
+      "ingredients": [
+        {
+          "text": "700 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 700
+        },
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
+          "amount": 1
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "400 g Mehl"
+        },
+        {
+          "text": "1 Ei"
+        },
+        {
+          "text": "200 ml warmes Wasser"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "4 EL Butter"
+        },
+        {
+          "text": "2 Zwiebeln"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Mehl, Ei, Öl und 200 ml warmes Wasser 5 Min. zu einem glatten, weichen Teig kneten. In Folie gewickelt 20 Min. ruhen lassen.",
+        "Kartoffeln schälen und in Wasser 20 Min. weich kochen. Lauch in feine Ringe schneiden und in 1 EL Butter 6 Min. weich dünsten. Kartoffeln abgießen, ausdampfen lassen, stampfen und mit Lauch und Muskat mischen.",
+        "Die übrige Füllung kräftig salzen und pfeffern. Teig 2 mm dünn ausrollen, Kreise von 8 cm ausstechen (ein Glas geht auch), je 1 TL Füllung daraufsetzen, zu Halbmonden falten und die Ränder fest zusammendrücken.",
+        "Pierogi portionsweise in siedendes Salzwasser geben. Wenn sie oben schwimmen, noch 2 Min. ziehen lassen und mit einer Schaumkelle herausheben.",
+        "Möhren in Stifte schneiden und mit 1 EL Butter und 3 EL Wasser zugedeckt 8 Min. weich dünsten. Zwiebeln in Streifen in 2 EL Butter goldbraun braten und samt Butter über die Pierogi geben."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Vor dem Würzen 2 EL Füllung abnehmen und ein paar Baby-Pierogi daraus formen (Rand mit der Gabel markieren). In ungesalzenem Wasser garen, halbieren und mit weichen Möhrenstiften servieren.",
+      "kniff": "Pierogi-Teig mit warmem Wasser kneten: Er wird geschmeidig und lässt sich hauchdünn ausrollen. Keine Füllung an den Rand bringen und fest zudrücken, sonst gehen die Taschen im Wasser auf. Reste am nächsten Tag in Butter anbraten – in Polen fast beliebter als frisch.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "mar_w1_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 25,
+      "title": "Penne mit cremiger Spinat-Feta-Sauce & Zitrone",
+      "ingredients": [
+        {
+          "text": "300 g Penne",
+          "use": "nudeln",
+          "amount": 300
+        },
+        {
+          "text": "300 g TK-Blattspinat",
+          "use": "spinat",
+          "amount": 300
+        },
+        {
+          "text": "100 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 100
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "100 ml Milch"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Nudeln in ungesalzenem Wasser kochen, eine Tasse Kochwasser abschöpfen.",
+        "Knoblauch in Butter 1 Min. dünsten, aufgetauten, ausgedrückten Spinat und Milch zugeben und 3 Min. köcheln. Mit Muskat würzen und fein pürieren.",
+        "Nudeln unterheben und mit Nudelwasser cremig rühren.",
+        "Feta hineinbröseln, Zitronenabrieb und -saft zugeben und pfeffern."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Nudeln mit der grünen Sauce vor Feta und Pfeffer abnehmen. Penne halbieren.",
+      "kniff": "Spinat pürieren statt hacken: Die Sauce wird leuchtend grün und haftet an den Nudeln. Feta erst zum Schluss, so schmilzt er nur halb und bleibt in salzigen Stückchen.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    }
+  ]
+}

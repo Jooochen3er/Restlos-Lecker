@@ -1,0 +1,372 @@
+{
+  "id": "okt_w3",
+  "month": "Oktober",
+  "monthNum": 10,
+  "week": 3,
+  "title": "Weißkohl, Möhren & Hähnchenschenkel",
+  "intro": "Günstiger geht’s kaum: Ein Weißkohl reicht für vier Gerichte – vom Blech, als Curry, als Kohlsteak und im knusprigen Börek.",
+  "shopping": [
+    {
+      "id": "weisskohl",
+      "name": "Weißkohl",
+      "qty": "1 Kopf (ca. 1,5 kg)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "2 kg",
+      "amount": 2000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "moehren",
+      "name": "Möhren",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "schenkel",
+      "name": "Hähnchenschenkel",
+      "qty": "4 Stück (ca. 1 kg)",
+      "amount": 4,
+      "unit": "Stück",
+      "price": 3.99,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Kichererbsen",
+        "qty": "2 Dosen (je 400 g)",
+        "price": 1.58,
+        "section": "Trockenware & Konserven",
+        "hint": "Statt der Schenkel 1 Dose Kichererbsen abgießen, trocken tupfen und für die letzten 25 Min. mit aufs Blech oder in den Schmortopf geben. Wo am Folgetag Hähnchenreste verwendet werden, die zweite Dose nehmen."
+      }
+    },
+    {
+      "id": "yufka",
+      "name": "Yufka- oder Filoteig (Kühlregal)",
+      "qty": "1 Packung (ca. 250 g)",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Kühlregal"
+    }
+  ],
+  "pantry": [
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "kokosmilch",
+      "name": "Kokosmilch",
+      "qty": "1 Dose (400 ml)",
+      "amount": 400,
+      "unit": "ml",
+      "price": 1.19,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "okt_w3_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 55,
+      "title": "Hähnchenschenkel auf Kohl-Kartoffel-Blech",
+      "ingredients": [
+        {
+          "text": "4 Hähnchenschenkel",
+          "use": "schenkel",
+          "amount": 4
+        },
+        {
+          "text": "¼ Weißkohl",
+          "use": "weisskohl",
+          "amount": 0.3
+        },
+        {
+          "text": "700 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 700
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 TL Kümmel oder Kreuzkümmel"
+        },
+        {
+          "text": "2 TL Paprikapulver"
+        },
+        {
+          "text": "3 EL Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C vorheizen. Kohl in schmale Spalten (Strunk dranlassen), Kartoffeln in Spalten, Zwiebel in Achtel schneiden. Mit Öl und Kümmel auf einem Blech mischen – ohne Salz.",
+        "Schenkel trocken tupfen, Haut mit Paprika und Salz einreiben und auf das Gemüse legen. 45 Min. backen.",
+        "Gemüse der Erwachsenen salzen.",
+        "Von einem Schenkel das Fleisch für Tag 3 lösen und kühl stellen."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Ungesalzene Kartoffeln, weicher Kohl und hautloses Schenkelfleisch fein gezupft.",
+      "kniff": "Kohlspalten mit Strunk halten im Ofen zusammen. Die Ränder werden knusprig und süß, das Innere weich – geröstet schmeckt Weißkohl völlig anders als gekocht.",
+      "allergens": []
+    },
+    {
+      "id": "okt_w3_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
+      "title": "Weißkohl-Möhren-Curry mit Kokos & Reis",
+      "ingredients": [
+        {
+          "text": "¼ Weißkohl",
+          "use": "weisskohl",
+          "amount": 0.3
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "400 ml Kokosmilch",
+          "use": "kokosmilch",
+          "amount": 400
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL Kreuzkümmel, 1 TL Paprika"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Reis quellen lassen. Kohl in feine Streifen, Möhren in Stifte schneiden.",
+        "Zwiebel, Knoblauch und Gewürze in Öl 2 Min. braten, Kohl und Möhren 5 Min. mitbraten.",
+        "Kokosmilch zugeben und 8 Min. köcheln, bis das Gemüse weich ist.",
+        "Salzen und mit Reis servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Weiches Kohl-Möhren-Curry vor dem Salzen, mit Reis.",
+      "kniff": "In Südindien heißt so etwas Thoran: Fein geschnittener Kohl mit Kokos und Gewürzen. Kohl wird mild und süß, wenn er erst brät und dann in Kokosmilch gart.",
+      "allergens": []
+    },
+    {
+      "id": "okt_w3_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 35,
+      "title": "Kartoffel-Möhren-Eintopf mit Hähnchen vom Vortag",
+      "ingredients": [
+        {
+          "text": "Hähnchenfleisch von Tag 1"
+        },
+        {
+          "text": "700 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 700
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 Lorbeerblatt"
+        },
+        {
+          "text": "1 EL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Zwiebel, Kartoffeln und Möhren würfeln und mit Lorbeer und 1,2 l Wasser 20 Min. köcheln.",
+        "Ein Drittel der Kartoffeln im Topf zerdrücken, das Hähnchen zupfen und 3 Min. darin erhitzen.",
+        "Fürs Baby eine Portion ohne Lorbeer abnehmen.",
+        "Mit Brühe, Salz und Pfeffer abschmecken und mit einem Klecks Schmand servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Eintopf ohne Brühe und Salz, Fleisch fein gezupft, Gemüse zerdrückt.",
+      "kniff": "Zerdrückte Kartoffeln binden den Eintopf – keine Mehlschwitze nötig. Gegartes Fleisch kommt erst am Ende dazu, damit es zart bleibt.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "okt_w3_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 50,
+      "title": "Ofen-Kohlsteaks mit Senfbutter, Möhrenpüree & Röstzwiebeln",
+      "ingredients": [
+        {
+          "text": "¼ Weißkohl",
+          "use": "weisskohl",
+          "amount": 0.2
+        },
+        {
+          "text": "400 g Möhren",
+          "use": "moehren",
+          "amount": 400
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "2 Zwiebeln"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "1 TL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C vorheizen. Kohl in 2 cm dicke Scheiben schneiden, mit 1 EL Öl bepinseln und 30 Min. rösten, nach der Hälfte wenden.",
+        "Möhren in Wasser 15 Min. weich kochen und mit 1 EL Butter fein pürieren. Fürs Baby Püree und weichen Kohl abnehmen.",
+        "Restliche Butter mit Senf, Salz und Pfeffer verrühren und auf die heißen Kohlsteaks streichen.",
+        "Zwiebeln in Ringe schneiden, in Mehl wenden und knusprig braten. Alles anrichten."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Ungesalzenes Möhrenpüree mit fein geschnittenem, weichem Kohl.",
+      "kniff": "Kohlsteak – das Gemüse als Hauptgericht: Im heißen Ofen werden die Ränder braun und nussig. Die Senfbutter schmilzt hinein und würzt bis in die Mitte.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "senf"
+      ]
+    },
+    {
+      "id": "okt_w3_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 60,
+      "title": "Weißkohl-Kartoffel-Börek mit Schmand",
+      "ingredients": [
+        {
+          "text": "1 Packung Yufka- oder Filoteig (ca. 250 g)",
+          "use": "yufka",
+          "amount": 250
+        },
+        {
+          "text": "¼ Weißkohl",
+          "use": "weisskohl",
+          "amount": 0.2
+        },
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "2 Eier"
+        },
+        {
+          "text": "100 ml Milch"
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "3 EL Rapsöl"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln schälen, würfeln und in Wasser 12 Min. weich kochen, abgießen und grob zerdrücken. Weißkohl fein hobeln, Zwiebel würfeln und beides in 1 EL Öl 8 Min. weich braten.",
+        "Kartoffeln, Kohl und Paprikapulver mischen.",
+        "Die übrige Füllung salzen und pfeffern. Ofen auf 190 °C vorheizen. Eier mit Milch und 2 EL Öl verquirlen.",
+        "Eine Form (ca. 20 × 30 cm) einfetten. Teigblätter schichtweise hineinlegen und jedes mit etwas Eiermilch bestreichen. Nach der Hälfte die Füllung verteilen, mit den restlichen Blättern abdecken und die übrige Eiermilch darübergießen.",
+        "Börek in Stücke schneiden und 35 Min. goldbraun backen. Schmand mit 2 EL Wasser und einer Prise Salz glattrühren und dazu servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Vor dem Salzen 3 EL Füllung abnehmen. Mit Schmand und einem weichen Stück Teig aus der Mitte servieren, das Ei darin ist nach 35 Min. im Ofen ganz durchgegart.",
+      "kniff": "Börek lebt von Schichten: Jedes Teigblatt bekommt etwas Eiermilch, so werden die inneren Lagen saftig und die oberen knusprig. Vor dem Backen in Stücke schneiden – gebackener Teig zerbröselt sonst. Yufka gibt es im türkischen Supermarkt oft am günstigsten.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
+    }
+  ]
+}

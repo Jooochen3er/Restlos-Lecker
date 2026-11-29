@@ -1,0 +1,413 @@
+{
+  "id": "mai_w1",
+  "month": "Mai",
+  "monthNum": 5,
+  "week": 1,
+  "title": "Grüner Spargel, Erbsen & Radieschen",
+  "intro": "Grüner Spargel muss nicht geschält werden und ist in Minuten gar. Das Hähnchen gibt es frisch an Tag 2, Erbsen kommen aus dem Tiefkühler.",
+  "shopping": [
+    {
+      "id": "gruenerspargel",
+      "name": "Grüner Spargel",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 3.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "radieschen",
+      "name": "Radieschen",
+      "qty": "1 Bund",
+      "amount": 1,
+      "unit": "Bund",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend (neue)",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitronen",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "gnocchi",
+      "name": "Frische Gnocchi",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.69,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hartkaese",
+      "name": "Grana Padano / Hartkäse",
+      "qty": "150 g",
+      "amount": 150,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrustfilet",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Fleisch & Fisch",
+      "store": "Hält frisch gekauft bis Tag 2 im kältesten Fach des Kühlschranks.",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, wie das Hähnchen in Streifen oder Stücke schneiden und rundum knusprig braten (ca. 8 Min.). Bei Ofengerichten die letzten 20 Min. mitbacken."
+      }
+    },
+    {
+      "id": "erbsen",
+      "name": "Erbsen (TK)",
+      "qty": "750 g",
+      "amount": 750,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Tiefkühl"
+    }
+  ],
+  "pantry": [
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "risottoreis",
+      "name": "Risottoreis (Arborio)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "mai_w1_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 20,
+      "title": "Gnocchi mit grünem Spargel, Zitronenbutter & Hartkäse",
+      "ingredients": [
+        {
+          "text": "500 g Gnocchi",
+          "use": "gnocchi",
+          "amount": 500
+        },
+        {
+          "text": "250 g grüner Spargel",
+          "use": "gruenerspargel",
+          "amount": 250
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "40 g Hartkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 40
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Vom Spargel die holzigen Enden abbrechen, die Stangen schräg in 3 cm Stücke schneiden.",
+        "Gnocchi in 2 EL Butter 5 Min. goldbraun braten, Spargel zugeben und 4 Min. mitbraten.",
+        "Restliche Butter und Zitronenabrieb unterschwenken.",
+        "Mit Zitronensaft, Salz und Pfeffer würzen und Käse darüberhobeln."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Gnocchi und weiche Spargelstücke (keine Spitzen mit Fasern) ohne Salz und Käse.",
+      "kniff": "Grünen Spargel einfach biegen: Er bricht genau dort, wo das Holzige aufhört. Kein Schälen nötig – höchstens das untere Drittel bei dicken Stangen.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "mai_w1_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 35,
+      "title": "Hähnchen-Erbsen-Pilaw mit Zitrone",
+      "ingredients": [
+        {
+          "text": "400 g Hähnchenbrust",
+          "use": "haehnchen",
+          "amount": 400
+        },
+        {
+          "text": "300 g TK-Erbsen",
+          "use": "erbsen",
+          "amount": 300
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 TL Kreuzkümmel"
+        },
+        {
+          "text": "2 Lorbeerblätter"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Hähnchen würfeln und in 1 EL Butter 4 Min. anbraten. Herausnehmen.",
+        "Zwiebel würfeln und in der restlichen Butter glasig dünsten. Reis, Kreuzkümmel und Lorbeer 2 Min. mitrösten.",
+        "500 ml Wasser angießen, Hähnchen zurückgeben und zugedeckt bei kleinster Hitze 12 Min. garen. Erbsen obenauf legen und 5 Min. zugedeckt ziehen lassen.",
+        "Lorbeer entfernen, mit Brühe, Salz und Zitronensaft abschmecken und mit der Gabel auflockern."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Pilaw vor Brühe und Salz abnehmen, Lorbeer entfernen, Hähnchen fein schneiden.",
+      "kniff": "Pilaw-Prinzip: Reis wird erst im Fett geröstet, dann mit genau der richtigen Wassermenge gegart. So bleiben die Körner einzeln und nehmen alle Aromen auf. Deckel nicht heben!",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "mai_w1_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
+      "title": "Neue Kartoffeln mit Erbsen-Radieschen-Schmand & Spiegelei",
+      "ingredients": [
+        {
+          "text": "600 g neue Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "300 g TK-Erbsen",
+          "use": "erbsen",
+          "amount": 300
+        },
+        {
+          "text": "½ Bund Radieschen",
+          "use": "radieschen",
+          "amount": 0.5
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "3 Eier"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln mit Schale in Wasser 18 Min. garen.",
+        "Erbsen in 3 EL Wasser 4 Min. garen, mit einer Gabel grob zerdrücken und mit Schmand verrühren. Radieschen in Scheiben schneiden.",
+        "Spiegeleier braten.",
+        "Erbsen-Schmand salzen und pfeffern, Kartoffeln halbieren, Radieschen darüber und mit Ei servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Kartoffeln zerdrücken und mit ungesalzenem Erbsen-Schmand mischen, dazu ein durchgebratenes Ei.",
+      "kniff": "Neue Kartoffeln haben eine hauchdünne Schale, die man mitisst. Erbsen grob zerdrücken (wie Mushy Peas in England) ergibt einen frischen, süßen Dip, der Kindern meist schmeckt.",
+      "allergens": [
+        "milch",
+        "ei"
+      ]
+    },
+    {
+      "id": "mai_w1_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 40,
+      "title": "Spargel-Risotto mit Zitrone & Grana-Chip",
+      "ingredients": [
+        {
+          "text": "300 g Risottoreis",
+          "use": "risottoreis",
+          "amount": 300
+        },
+        {
+          "text": "250 g grüner Spargel",
+          "use": "gruenerspargel",
+          "amount": 250
+        },
+        {
+          "text": "50 g Hartkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 50
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "1 EL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Für die Chips 20 g Käse in 4 Häufchen in einer beschichteten Pfanne goldbraun schmelzen und abkühlen lassen.",
+        "Spargelspitzen abschneiden, die Stangen in Scheiben. 1 l Wasser erhitzen. Zwiebel in 1 EL Butter dünsten, Reis 2 Min. mitrösten.",
+        "Schöpfkellenweise Wasser angießen und 18 Min. rühren. Spargelscheiben nach 10 Min., die Spitzen nach 15 Min. zugeben.",
+        "Brühe, restliche Butter, Käse und Zitronenabrieb kräftig einrühren, 2 Min. ruhen lassen. Mit Pfeffer und Chip servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Risotto vor Brühe und Käse abnehmen – weich und cremig.",
+      "kniff": "Spargel in zwei Etappen: Die Scheiben geben Geschmack ins Risotto, die Spitzen kommen spät dazu und bleiben knackig und grün. Der Käsechip (Frico) bringt Crunch.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "mai_w1_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 25,
+      "title": "Lauwarmer Kartoffel-Erbsen-Radieschen-Salat mit Ei",
+      "ingredients": [
+        {
+          "text": "400 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "150 g TK-Erbsen",
+          "use": "erbsen",
+          "amount": 150
+        },
+        {
+          "text": "½ Bund Radieschen",
+          "use": "radieschen",
+          "amount": 0.5
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "60 g Hartkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 60
+        },
+        {
+          "text": "4 Eier"
+        },
+        {
+          "text": "1 TL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln mit Schale 18 Min. garen, Eier 9 Min. kochen, Erbsen 3 Min. mitkochen.",
+        "Kartoffeln halbieren, Radieschen in Scheiben schneiden.",
+        "Schmand mit Zitronensaft, Senf, Salz und Pfeffer verrühren und alles noch warm mischen.",
+        "Mit geviertelten Eiern und gehobeltem Käse servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Kartoffeln, Erbsen und Ei vor dem Dressing abnehmen und mit etwas Schmand zerdrücken.",
+      "kniff": "Lauwarm anmachen: Warme Kartoffeln saugen das Dressing auf, statt dass es außen klebt. Hartkäse gehobelt statt gerieben gibt dem Salat Biss.",
+      "allergens": [
+        "milch",
+        "ei",
+        "senf"
+      ]
+    }
+  ]
+}

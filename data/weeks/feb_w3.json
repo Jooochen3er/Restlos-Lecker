@@ -6,35 +6,177 @@
   "title": "Hähnchen, Kürbis & Polenta",
   "intro": "Ein letzter Hokkaido für die Saison, dazu cremige Polenta, die sich am nächsten Tag knusprig braten lässt. Hähnchen gibt es frisch an Tag 1, die Salsiccia wird für Tag 4 eingefroren.",
   "shopping": [
-    { "id": "kuerbis", "name": "Hokkaido-Kürbis", "qty": "1 Stück (ca. 1,2 kg)", "amount": 1, "unit": "Stück", "price": 2.49, "section": "Obst & Gemüse" },
-    { "id": "pastinaken", "name": "Pastinaken", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 3.49, "section": "Obst & Gemüse" },
-    { "id": "zitrone", "name": "Bio-Zitrone", "qty": "1 Stück", "amount": 1, "unit": "Stück", "price": 0.69, "section": "Obst & Gemüse" },
-    { "id": "schmand", "name": "Schmand", "qty": "200 g", "amount": 200, "unit": "g", "price": 0.89, "section": "Kühlregal" },
-    { "id": "grana", "name": "Grana Padano / ital. Hartkäse", "qty": "200 g", "amount": 200, "unit": "g", "price": 3.29, "section": "Kühlregal" },
-    { "id": "haehnchen", "name": "Hähnchenbrustfilet", "qty": "400 g", "amount": 400, "unit": "g", "price": 4.99, "section": "Fleisch & Fisch" },
-    { "id": "salsiccia", "name": "Salsiccia (ital. Bratwurst)", "qty": "400 g", "amount": 400, "unit": "g", "price": 4.99, "section": "Fleisch & Fisch", "store": "Am Einkaufstag einfrieren, an Tag 3 abends in den Kühlschrank legen.", "tip": "Günstiger: grobe Bratwurst – das Brät genauso verwenden." }
+    {
+      "id": "kuerbis",
+      "name": "Hokkaido-Kürbis",
+      "qty": "1 Stück (ca. 1,2 kg)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "pastinaken",
+      "name": "Pastinaken",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 3.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitrone",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.69,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "grana",
+      "name": "Grana Padano / ital. Hartkäse",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 3.29,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrustfilet",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, wie das Hähnchen in Streifen oder Stücke schneiden und rundum knusprig braten (ca. 8 Min.). Bei Ofengerichten die letzten 20 Min. mitbacken."
+      }
+    },
+    {
+      "id": "salsiccia",
+      "name": "Salsiccia (ital. Bratwurst)",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Fleisch & Fisch",
+      "store": "Am Einkaufstag einfrieren, an Tag 3 abends in den Kühlschrank legen.",
+      "tip": "Günstiger: grobe Bratwurst – das Brät genauso verwenden.",
+      "veggie": {
+        "name": "Vegetarische Bratwürste",
+        "qty": "4 Stück",
+        "price": 2.99,
+        "section": "Kühlregal",
+        "notForBaby": true,
+        "hint": "Vegetarische Bratwurst wie die Wurst verwenden, aber nur kurz braten (3–4 Min.), sie wird sonst trocken. Für Nocken oder Bällchen in Scheiben schneiden."
+      }
+    }
   ],
   "pantry": [
-    { "id": "reis", "name": "Basmatireis", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.29, "section": "Trockenware & Konserven" },
-    { "id": "fusilli", "name": "Fusilli", "qty": "500 g", "amount": 500, "unit": "g", "price": 0.99, "section": "Trockenware & Konserven" },
-    { "id": "polenta", "name": "Polenta (Maisgrieß)", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" },
-    { "id": "tomaten", "name": "Passierte Tomaten", "qty": "500 g", "amount": 500, "unit": "g", "price": 0.69, "section": "Trockenware & Konserven" }
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "fusilli",
+      "name": "Fusilli",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "polenta",
+      "name": "Polenta (Maisgrieß)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "tomaten",
+      "name": "Passierte Tomaten",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.69,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "meals": [
     {
-      "id": "feb_w3_1", "day": 1, "label": "Alltag", "type": "fleisch", "time": 30,
+      "id": "feb_w3_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 30,
       "title": "Zitronen-Hähnchen mit Thymian-Schmand-Sauce & Reis",
       "ingredients": [
-        { "text": "400 g Hähnchenbrust", "use": "haehnchen", "amount": 400 },
-        { "text": "250 g Basmatireis", "use": "reis", "amount": 250 },
-        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 Zwiebel" },
-        { "text": "1 TL getrockneter Thymian" },
-        { "text": "1 TL Mehl" },
-        { "text": "1 EL Rapsöl" },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "400 g Hähnchenbrust",
+          "use": "haehnchen",
+          "amount": 400
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "1 TL Mehl"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Reis in 500 ml Wasser ohne Salz quellen lassen.",
@@ -45,20 +187,52 @@
       ],
       "babyAfterStep": 4,
       "baby": "Hähnchen mit Schmandsauce und Reis vor Brühe, Zitrone und Salz abnehmen und fein schneiden.",
-      "kniff": "Zitronenabrieb bringt das Aroma, Zitronensaft die Säure – beides zusammen macht eine Rahmsauce frisch statt schwer. Den Abrieb erst am Ende zugeben, damit seine ätherischen Öle nicht verkochen."
+      "kniff": "Zitronenabrieb bringt das Aroma, Zitronensaft die Säure – beides zusammen macht eine Rahmsauce frisch statt schwer. Den Abrieb erst am Ende zugeben, damit seine ätherischen Öle nicht verkochen.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     },
     {
-      "id": "feb_w3_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 30,
+      "id": "feb_w3_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
       "title": "Fusilli mit cremiger Kürbis-Parmesan-Sauce & Thymian-Nussbutter",
       "ingredients": [
-        { "text": "300 g Fusilli", "use": "fusilli", "amount": 300 },
-        { "text": "½ Hokkaido-Kürbis", "use": "kuerbis", "amount": 0.5 },
-        { "text": "60 g Grana Padano", "use": "grana", "amount": 60, "notForBaby": true },
-        { "text": "1 Zwiebel" },
-        { "text": "3 EL Butter" },
-        { "text": "1 TL getrockneter Thymian" },
-        { "text": "1 Prise Muskat" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "300 g Fusilli",
+          "use": "fusilli",
+          "amount": 300
+        },
+        {
+          "text": "½ Hokkaido-Kürbis",
+          "use": "kuerbis",
+          "amount": 0.5
+        },
+        {
+          "text": "60 g Grana Padano",
+          "use": "grana",
+          "amount": 60,
+          "notForBaby": true
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Kürbis entkernen, die Hälfte mit Schale würfeln und mit der gewürfelten Zwiebel in 1 EL Butter 3 Min. anschwitzen. 300 ml Wasser zugeben und 12 Min. weich köcheln. Restlichen Kürbis in Folie kühl lagern.",
@@ -68,20 +242,51 @@
       ],
       "babyAfterStep": 3,
       "baby": "Fusilli mit der ungewürzten Kürbissauce vor dem Käse abnehmen – Fusilli lassen sich gut greifen.",
-      "kniff": "Hokkaido muss nicht geschält werden: Die Schale wird beim Kochen weich und färbt die Sauce kräftig orange. Gedrehte Nudeln wie Fusilli halten cremige Saucen in ihren Rillen fest."
+      "kniff": "Hokkaido muss nicht geschält werden: Die Schale wird beim Kochen weich und färbt die Sauce kräftig orange. Gedrehte Nudeln wie Fusilli halten cremige Saucen in ihren Rillen fest.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     },
     {
-      "id": "feb_w3_3", "day": 3, "label": "Alltag", "type": "veggie", "time": 40,
+      "id": "feb_w3_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 40,
       "title": "Ofen-Pastinaken-Pommes mit Zitronen-Schmand-Dip & Spiegelei",
       "ingredients": [
-        { "text": "700 g Pastinaken", "use": "pastinaken", "amount": 700 },
-        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "3 Eier" },
-        { "text": "1 EL Mehl" },
-        { "text": "1 TL Paprikapulver" },
-        { "text": "3 EL Rapsöl" },
-        { "text": "Salz", "notForBaby": true }
+        {
+          "text": "700 g Pastinaken",
+          "use": "pastinaken",
+          "amount": 700
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "3 Eier"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "3 EL Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Pastinaken schälen und in Pommes-Stifte schneiden.",
@@ -91,23 +296,67 @@
       ],
       "babyAfterStep": 2,
       "baby": "Weiche, ungesalzene Pastinakenstifte sind perfektes Fingerfood. Das Ei fürs Baby von beiden Seiten durchbraten und in Streifen schneiden.",
-      "kniff": "Ein Hauch Mehl macht Ofen-Pommes knuspriger: Es bindet die Feuchtigkeit an der Oberfläche. Wichtig ist Abstand auf dem Blech – liegen die Stifte zu eng, dämpfen sie statt zu rösten."
+      "kniff": "Ein Hauch Mehl macht Ofen-Pommes knuspriger: Es bindet die Feuchtigkeit an der Oberfläche. Wichtig ist Abstand auf dem Blech – liegen die Stifte zu eng, dämpfen sie statt zu rösten.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
     },
     {
-      "id": "feb_w3_4", "day": 4, "label": "Highlight", "type": "fleisch", "time": 45,
+      "id": "feb_w3_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "fleisch",
+      "time": 45,
       "title": "Salsiccia-Bällchen in Tomatenragù auf cremiger Polenta",
       "ingredients": [
-        { "text": "400 g Salsiccia (aufgetaut)", "use": "salsiccia", "amount": 400, "notForBaby": true },
-        { "text": "300 g Polenta (davon ⅓ für Tag 5)", "use": "polenta", "amount": 300 },
-        { "text": "500 g passierte Tomaten", "use": "tomaten", "amount": 500 },
-        { "text": "200 g Kürbis", "use": "kuerbis", "amount": 0.2 },
-        { "text": "60 g Grana Padano", "use": "grana", "amount": 60, "notForBaby": true },
-        { "text": "1 Zwiebel" },
-        { "text": "2 Knoblauchzehen" },
-        { "text": "1 EL Tomatenmark" },
-        { "text": "2 EL Butter" },
-        { "text": "1 Prise Zucker" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "400 g Salsiccia (aufgetaut)",
+          "use": "salsiccia",
+          "amount": 400,
+          "notForBaby": true
+        },
+        {
+          "text": "300 g Polenta (davon ⅓ für Tag 5)",
+          "use": "polenta",
+          "amount": 300
+        },
+        {
+          "text": "500 g passierte Tomaten",
+          "use": "tomaten",
+          "amount": 500
+        },
+        {
+          "text": "200 g Kürbis",
+          "use": "kuerbis",
+          "amount": 0.2
+        },
+        {
+          "text": "60 g Grana Padano",
+          "use": "grana",
+          "amount": 60,
+          "notForBaby": true
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 EL Tomatenmark"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 Prise Zucker"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Zwiebel und Knoblauch fein würfeln, Kürbis in kleine Würfel schneiden. In 1 EL Öl 3 Min. andünsten, Tomatenmark 1 Min. mitrösten, Tomaten, Zucker und 100 ml Wasser zugeben und 10 Min. köcheln.",
@@ -117,19 +366,48 @@
       ],
       "babyAfterStep": 2,
       "baby": "Ungesalzene Polenta mit Tomaten-Kürbis-Sauce abnehmen, bevor die Salsiccia hineinkommt. Die Wurst ist stark gesalzen und für Babys nicht geeignet.",
-      "kniff": "Die Sauce zuerst ohne Wurst kochen: So kann eine Baby-Portion abgenommen werden, und die Bällchen bleiben saftig, weil sie nur kurz darin garen. Polenta wird durch Butter und Käse zum Schluss erst richtig cremig."
+      "kniff": "Die Sauce zuerst ohne Wurst kochen: So kann eine Baby-Portion abgenommen werden, und die Bällchen bleiben saftig, weil sie nur kurz darin garen. Polenta wird durch Butter und Käse zum Schluss erst richtig cremig.",
+      "allergens": [
+        "milch"
+      ]
     },
     {
-      "id": "feb_w3_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 35,
+      "id": "feb_w3_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
       "title": "Knusprige Polenta-Schnitten mit Ofen-Kürbis & Pastinaken",
       "ingredients": [
-        { "text": "Polenta von Tag 4 (fest geworden)" },
-        { "text": "Kürbis-Rest (ca. 350 g)", "use": "kuerbis", "amount": 0.3 },
-        { "text": "300 g Pastinaken", "use": "pastinaken", "amount": 300 },
-        { "text": "80 g Grana Padano", "use": "grana", "amount": 80, "notForBaby": true },
-        { "text": "1 TL getrockneter Thymian" },
-        { "text": "4 EL Olivenöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "Polenta von Tag 4 (fest geworden)"
+        },
+        {
+          "text": "Kürbis-Rest (ca. 350 g)",
+          "use": "kuerbis",
+          "amount": 0.3
+        },
+        {
+          "text": "300 g Pastinaken",
+          "use": "pastinaken",
+          "amount": 300
+        },
+        {
+          "text": "80 g Grana Padano",
+          "use": "grana",
+          "amount": 80,
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Ofen auf 220 °C vorheizen. Kürbis und Pastinaken in Spalten schneiden, mit 2 EL Öl und Thymian mischen und 25 Min. rösten.",
@@ -138,7 +416,10 @@
       ],
       "babyAfterStep": 2,
       "baby": "Polentastreifen und weiche Gemüsespalten ohne Salz und Käse als Fingerfood – Polenta ist außen knusprig und innen weich.",
-      "kniff": "Polenta wird beim Abkühlen schnittfest. In der heißen Pfanne bildet sie eine knusprige Kruste, bleibt innen aber cremig. Erst wenden, wenn sie sich von selbst löst."
+      "kniff": "Polenta wird beim Abkühlen schnittfest. In der heißen Pfanne bildet sie eine knusprige Kruste, bleibt innen aber cremig. Erst wenden, wenn sie sich von selbst löst.",
+      "allergens": [
+        "milch"
+      ]
     }
   ]
 }

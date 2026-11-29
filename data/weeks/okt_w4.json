@@ -1,0 +1,439 @@
+{
+  "id": "okt_w4",
+  "month": "Oktober",
+  "monthNum": 10,
+  "week": 4,
+  "title": "Kürbis, Pilze & Lasagne",
+  "intro": "Herbst-Finale: Kürbis-Hack-Lasagne, Polenta mit Pilzen, Kürbissuppe mit Kokos und Rahmpilze auf Rösti.",
+  "shopping": [
+    {
+      "id": "kuerbis",
+      "name": "Hokkaido-Kürbis",
+      "qty": "1 Stück (ca. 1,2 kg)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "pilze",
+      "name": "Braune Champignons",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "lauch",
+      "name": "Lauch",
+      "qty": "1 Stange",
+      "amount": 1,
+      "unit": "Stange",
+      "price": 0.79,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hartkaese",
+      "name": "Grana Padano / Hartkäse",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.69,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hack",
+      "name": "Rinderhackfleisch",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.49,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Sojahack (trocken)",
+        "qty": "150 g",
+        "price": 1.99,
+        "section": "Trockenware & Konserven",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Sojahack 10 Min. in 300 ml heißem Wasser quellen lassen, gut ausdrücken und dann genau wie Hackfleisch kräftig anbraten. Für Bällchen mit Ei und Paniermehl binden."
+      }
+    },
+    {
+      "id": "kichererbsen",
+      "name": "Kichererbsen",
+      "qty": "1 Dose (400 g)",
+      "amount": 1,
+      "unit": "Dose",
+      "price": 0.79,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "pantry": [
+    {
+      "id": "lasagne",
+      "name": "Lasagneplatten",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "passiert",
+      "name": "Passierte Tomaten",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.69,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "polenta",
+      "name": "Polenta (Maisgrieß)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "kokosmilch",
+      "name": "Kokosmilch",
+      "qty": "1 Dose (400 ml)",
+      "amount": 400,
+      "unit": "ml",
+      "price": 1.19,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "kuerbiskerne",
+      "name": "Kürbiskerne",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "okt_w4_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 70,
+      "title": "Kürbis-Hack-Lasagne",
+      "ingredients": [
+        {
+          "text": "400 g Rinderhack",
+          "use": "hack",
+          "amount": 400
+        },
+        {
+          "text": "450 g Kürbis",
+          "use": "kuerbis",
+          "amount": 0.4
+        },
+        {
+          "text": "250 g Lasagneplatten",
+          "use": "lasagne",
+          "amount": 250
+        },
+        {
+          "text": "500 g passierte Tomaten",
+          "use": "passiert",
+          "amount": 500
+        },
+        {
+          "text": "60 g Hartkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 60
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "500 ml Milch"
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "3 EL Mehl"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 190 °C vorheizen. Hack bräunen, Zwiebel und fein gewürfelten Kürbis 5 Min. mitbraten, Tomaten zugeben und 10 Min. köcheln.",
+        "Für die Béchamel Butter schmelzen, Mehl 1 Min. anschwitzen, kalte Milch einrühren und 5 Min. köcheln, bis sie dick ist. Muskat zugeben.",
+        "Fürs Baby eine kleine Form mit ungesalzenem Ragout, Béchamel und einer Platte schichten.",
+        "Ragout und Béchamel salzen und pfeffern, mit den Platten in die Form schichten, mit Käse abschließen und 35 Min. backen. 10 Min. ruhen lassen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Die kleine, ungesalzene Lasagne ohne Käse – weich und gut zu zerteilen.",
+      "kniff": "Béchamel klumpt nie, wenn die Milch kalt in die heiße Mehlschwitze kommt und man dabei rührt. Kürbis im Ragout macht die Lasagne saftig und streckt das Hack.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "okt_w4_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
+      "title": "Cremige Polenta mit Pilz-Lauch-Ragout",
+      "ingredients": [
+        {
+          "text": "250 g Polenta",
+          "use": "polenta",
+          "amount": 250
+        },
+        {
+          "text": "200 g Champignons",
+          "use": "pilze",
+          "amount": 200
+        },
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
+          "amount": 1
+        },
+        {
+          "text": "40 g Hartkäse",
+          "notForBaby": true,
+          "use": "hartkaese",
+          "amount": 40
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Pilze in Scheiben ohne Fett 5 Min. braun braten. Lauch und Thymian mit 1 EL Butter 5 Min. mitdünsten, 100 ml Wasser zugeben.",
+        "1 l Wasser aufkochen, Polenta einrieseln lassen und 5–10 Min. cremig rühren. Restliche Butter einrühren.",
+        "Fürs Baby Polenta und Ragout abnehmen.",
+        "Ragout mit Brühe, Salz und Pfeffer würzen, Käse unter die Polenta rühren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzene Polenta mit fein gehacktem Pilz-Lauch-Ragout.",
+      "kniff": "Polenta ist ein günstiges Grundnahrungsmittel – Maisgrieß, Wasser, Butter. Wer mehr kocht, streicht den Rest in eine Form und brät ihn am nächsten Tag in Scheiben.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "okt_w4_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
+      "title": "Kürbissuppe mit Kokos & gerösteten Kernen",
+      "ingredients": [
+        {
+          "text": "350 g Kürbis",
+          "use": "kuerbis",
+          "amount": 0.3
+        },
+        {
+          "text": "400 ml Kokosmilch",
+          "use": "kokosmilch",
+          "amount": 400
+        },
+        {
+          "text": "30 g Kürbiskerne",
+          "notForBaby": true,
+          "use": "kuerbiskerne",
+          "amount": 30
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Zwiebel, Knoblauch und Kürbis würfeln und in Öl 4 Min. anschwitzen.",
+        "Kokosmilch und 500 ml Wasser zugeben und 18 Min. köcheln.",
+        "Fein pürieren. Fürs Baby eine Portion abnehmen.",
+        "Mit Brühe und Salz abschmecken. Kerne trocken rösten, mit Paprika bestäuben und darüberstreuen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Die ungesalzene Suppe ohne Kerne ist ein samtiger Brei.",
+      "kniff": "Kürbiskerne in der trockenen Pfanne rösten, bis sie poppen – dann sind sie knusprig und nussig. Kokosmilch macht die Suppe cremig ohne Sahne.",
+      "allergens": []
+    },
+    {
+      "id": "okt_w4_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 45,
+      "title": "Kartoffelrösti mit Rahmpilzen",
+      "ingredients": [
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "200 g Champignons",
+          "use": "pilze",
+          "amount": 200
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "4 EL Rapsöl"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln grob raspeln und kräftig auspressen. Fürs Baby einen kleinen Taler formen, den Rest salzen.",
+        "In Öl vier Rösti flach drücken und je Seite 5–6 Min. knusprig braten.",
+        "Pilze in Scheiben ohne Fett braun braten, Zwiebel, Thymian und Butter 3 Min. mitbraten. Schmand und 3 EL Wasser einrühren. Fürs Baby etwas abnehmen.",
+        "Rahmpilze salzen, pfeffern und auf den Rösti anrichten."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzener Rösti-Taler mit fein gehackten Rahmpilzen.",
+      "kniff": "Rösti braucht Geduld: Erst wenden, wenn die Unterseite goldbraun ist und sich die Rösti in der Pfanne verschieben lässt. Zu früh gewendet zerfällt sie.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "okt_w4_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 40,
+      "title": "Kartoffel-Wedges mit Kürbis-Hummus, Kürbiskernen & Schmand",
+      "ingredients": [
+        {
+          "text": "350 g Kürbis",
+          "use": "kuerbis",
+          "amount": 0.3
+        },
+        {
+          "text": "400 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "1 Dose Kichererbsen",
+          "use": "kichererbsen",
+          "amount": 1
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "30 g Kürbiskerne",
+          "notForBaby": true,
+          "use": "kuerbiskerne",
+          "amount": 30
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 EL Balsamico-Essig"
+        },
+        {
+          "text": "1 TL Kreuzkümmel, 1 TL Paprikapulver"
+        },
+        {
+          "text": "4 EL Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C vorheizen. Kartoffeln in Spalten schneiden und mit 2 EL Öl und Paprikapulver mischen. Kürbis würfeln und daneben aufs Blech legen. 30 Min. rösten, bis alles weich und gebräunt ist.",
+        "Kichererbsen abgießen und abspülen. Mit dem gerösteten Kürbis, Knoblauch, Kreuzkümmel, 2 EL Öl, Essig und 4 EL kaltem Wasser fein pürieren.",
+        "Hummus salzen. Kürbiskerne in einer trockenen Pfanne rösten, bis sie springen. Schmand glattrühren.",
+        "Wedges salzen. Hummus auf Teller streichen, mit Kürbiskernen bestreuen und mit Wedges und Schmand servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Ungesalzene, weiche Kartoffelspalten mit Kürbis-Hummus zum Dippen – Hummus ist perfektes Baby-Essen. Ganze Kürbiskerne weglassen.",
+      "kniff": "Hummus muss nicht immer aus Kichererbsen allein sein: Gerösteter Kürbis macht ihn süßlich und samtig. Wichtig ist kaltes Wasser – mit 3–4 EL püriert wird Hummus luftig statt pappig. Kürbiskerne trocken rösten, bis sie knacken, dann sind sie richtig nussig.",
+      "allergens": [
+        "milch"
+      ]
+    }
+  ]
+}

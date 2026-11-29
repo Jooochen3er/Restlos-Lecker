@@ -1,0 +1,436 @@
+{
+  "id": "jul_w1",
+  "month": "Juli",
+  "monthNum": 7,
+  "week": 1,
+  "title": "Tomaten, Gurke & Feta",
+  "intro": "Hochsommer mit griechischem Einschlag: Köfte, Shakshuka, Tzatziki-Bowl und Ofen-Feta. Viel frisch, wenig Herd.",
+  "shopping": [
+    {
+      "id": "tomaten",
+      "name": "Tomaten",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "gurke",
+      "name": "Salatgurken",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.18,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "paprikaschoten",
+      "name": "Paprika (bunt)",
+      "qty": "3 Stück",
+      "amount": 3,
+      "unit": "Stück",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "qty": "2 × 200 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 3.58,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "joghurt",
+      "name": "Naturjoghurt 3,5 %",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "hack",
+      "name": "Rinderhackfleisch",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.49,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Sojahack (trocken)",
+        "qty": "150 g",
+        "price": 1.99,
+        "section": "Trockenware & Konserven",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Sojahack 10 Min. in 300 ml heißem Wasser quellen lassen, gut ausdrücken und dann genau wie Hackfleisch kräftig anbraten. Für Bällchen mit Ei und Paniermehl binden."
+      }
+    },
+    {
+      "id": "fladenbrot",
+      "name": "Fladenbrot",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 2.58,
+      "section": "Brot & Backwaren"
+    },
+    {
+      "id": "kichererbsen",
+      "name": "Kichererbsen",
+      "qty": "1 Dose (400 g)",
+      "amount": 1,
+      "unit": "Dose",
+      "price": 0.79,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "pantry": [
+    {
+      "id": "bulgur",
+      "name": "Bulgur",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "spaghetti",
+      "name": "Spaghetti",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "jul_w1_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 35,
+      "title": "Köfte mit Bauernsalat, Joghurt & Fladenbrot",
+      "ingredients": [
+        {
+          "text": "400 g Rinderhack",
+          "use": "hack",
+          "amount": 400
+        },
+        {
+          "text": "300 g Tomaten",
+          "use": "tomaten",
+          "amount": 300
+        },
+        {
+          "text": "1 Gurke",
+          "use": "gurke",
+          "amount": 1
+        },
+        {
+          "text": "100 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 100
+        },
+        {
+          "text": "200 g Joghurt",
+          "use": "joghurt",
+          "amount": 200
+        },
+        {
+          "text": "1 Fladenbrot",
+          "use": "fladenbrot",
+          "amount": 1
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 TL Paprika, 1 TL Kreuzkümmel, 1 TL Oregano"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "3 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Hack mit halber, fein geriebener Zwiebel, Gewürzen und 2 EL Wasser verkneten. Für das Baby 3 kleine Köfte formen, den Rest salzen und zu 8 länglichen Köfte formen.",
+        "Köfte in einer heißen Pfanne mit 1 EL Öl rundum 8 Min. braten, bis sie durchgegart sind.",
+        "Tomaten und Gurke würfeln, restliche Zwiebel in Ringe schneiden, mit Feta, Öl, Salz und Pfeffer mischen.",
+        "Joghurt mit geriebenem Knoblauch verrühren. Fladenbrot kurz in der Pfanne anrösten und alles servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Ungesalzene Köfte gut durchbraten und zerteilen, dazu Joghurt, geschälte Gurke und weiches Fladenbrot.",
+      "kniff": "Fein geriebene Zwiebel statt gewürfelt: Ihr Saft hält die Köfte saftig, und es gibt keine harten Stückchen. Die Pfanne muss heiß sein, damit die Köfte eine Kruste bekommen und nicht kleben.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "jul_w1_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
+      "title": "Sommer-Shakshuka mit Paprika, Tomaten & Zucchini",
+      "ingredients": [
+        {
+          "text": "400 g Tomaten",
+          "use": "tomaten",
+          "amount": 400
+        },
+        {
+          "text": "1 Paprika",
+          "use": "paprikaschoten",
+          "amount": 1
+        },
+        {
+          "text": "250 g Zucchini",
+          "use": "zucchini",
+          "amount": 250
+        },
+        {
+          "text": "1 Fladenbrot",
+          "use": "fladenbrot",
+          "amount": 1
+        },
+        {
+          "text": "6 Eier"
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL Kreuzkümmel, 1 TL Paprikapulver"
+        },
+        {
+          "text": "2 EL Olivenöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Zwiebel, Paprika und Zucchini würfeln und in Öl 5 Min. braten. Knoblauch und Gewürze 1 Min. mitrösten.",
+        "Tomaten würfeln, zugeben und 10 Min. zu einer dicken Sauce einkochen.",
+        "Mulden formen, Eier hineinschlagen und zugedeckt 6–8 Min. stocken lassen. Das Baby-Ei länger, bis es ganz durch ist.",
+        "Sauce der Erwachsenen salzen und mit Fladenbrot servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ein durchgegartes Ei mit ungesalzener Gemüse-Tomatensauce, dazu weiches Brot zum Tunken.",
+      "kniff": "Mit frischen Sommertomaten gekocht schmeckt Shakshuka fruchtiger als aus der Dose. Die Sauce muss dick sein, sonst laufen die Eier auseinander – lieber zwei Minuten länger einkochen.",
+      "allergens": [
+        "gluten",
+        "ei"
+      ]
+    },
+    {
+      "id": "jul_w1_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
+      "title": "Tzatziki-Bowl mit Bulgur, Gurke, Paprika & Kichererbsen",
+      "ingredients": [
+        {
+          "text": "200 g Bulgur",
+          "use": "bulgur",
+          "amount": 200
+        },
+        {
+          "text": "1 Gurke",
+          "use": "gurke",
+          "amount": 1
+        },
+        {
+          "text": "1 Paprika",
+          "use": "paprikaschoten",
+          "amount": 1
+        },
+        {
+          "text": "1 Dose Kichererbsen",
+          "use": "kichererbsen",
+          "amount": 1
+        },
+        {
+          "text": "200 g Joghurt",
+          "use": "joghurt",
+          "amount": 200
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "3 EL Olivenöl"
+        },
+        {
+          "text": "1 EL Essig"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Bulgur mit 300 ml kochendem Wasser übergießen und 10 Min. quellen lassen.",
+        "Die halbe Gurke grob raspeln, ausdrücken und mit Joghurt, Knoblauch und 1 EL Öl zu Tzatziki verrühren. Rest der Gurke und Paprika würfeln.",
+        "Bulgur mit Öl, Essig, Salz und Pfeffer anmachen.",
+        "Bulgur, Gemüse, Kichererbsen und Tzatziki in Schalen anrichten."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Ungewürzter Bulgur mit zerdrückten Kichererbsen und Joghurt. Paprika gedünstet statt roh.",
+      "kniff": "Gurke für Tzatziki raspeln und ausdrücken: Sonst wird es wässrig. Das Gurkenwasser nicht wegschütten – mit Eiswürfeln ist es ein erfrischendes Sommergetränk.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "jul_w1_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 40,
+      "title": "Ofen-Feta mit geschmorten Tomaten & Spaghetti",
+      "ingredients": [
+        {
+          "text": "200 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 200
+        },
+        {
+          "text": "300 g Tomaten",
+          "use": "tomaten",
+          "amount": 300
+        },
+        {
+          "text": "300 g Spaghetti",
+          "use": "spaghetti",
+          "amount": 300
+        },
+        {
+          "text": "3 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL Oregano"
+        },
+        {
+          "text": "5 EL Olivenöl"
+        },
+        {
+          "text": "Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C vorheizen. Tomaten halbieren und mit Knoblauch, Oregano und Öl in eine Form geben. Den Feta-Block in die Mitte legen.",
+        "30 Min. backen, bis die Tomaten aufplatzen und der Feta weich ist. Ein paar Tomaten vor dem Zerdrücken fürs Baby abnehmen.",
+        "Spaghetti in ungesalzenem Wasser kochen.",
+        "Feta und Tomaten mit einer Gabel zu einer cremigen Sauce zerdrücken, Nudeln und etwas Nudelwasser unterheben, pfeffern."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Nudeln mit den geschmorten Tomaten (ohne Feta) – Haut abziehen und zerdrücken.",
+      "kniff": "Tomaten im Ofen konfieren: Langsam in viel Öl gegart, werden sie süß und intensiv. Der Feta schmilzt nicht ganz, sondern wird cremig und würzt die Sauce – Salz ist dann überflüssig.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "jul_w1_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 30,
+      "title": "Paprika-Zucchini-Reis mit Feta",
+      "ingredients": [
+        {
+          "text": "1 Paprika",
+          "use": "paprikaschoten",
+          "amount": 1
+        },
+        {
+          "text": "250 g Zucchini",
+          "use": "zucchini",
+          "amount": 250
+        },
+        {
+          "text": "100 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 100
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 EL Tomatenmark"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "2 EL Olivenöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Zwiebel, Paprika und Zucchini würfeln und in Öl 5 Min. braten. Tomatenmark und Paprikapulver 1 Min. mitrösten.",
+        "Reis zugeben, 500 ml Wasser angießen und zugedeckt bei kleiner Hitze 15 Min. garen.",
+        "5 Min. ruhen lassen und auflockern.",
+        "Salzen und mit zerbröseltem Feta servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Gemüsereis vor dem Salzen abnehmen – weich und mild.",
+      "kniff": "Alles in einem Topf: Wenn Reis im Gemüsesud gart, nimmt er alle Aromen auf. Die Ruhezeit mit Deckel lässt die restliche Feuchtigkeit einziehen, und der Reis wird locker.",
+      "allergens": [
+        "milch"
+      ]
+    }
+  ]
+}

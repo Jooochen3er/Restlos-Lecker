@@ -6,33 +6,181 @@
   "title": "Lachs, Fenchel & Pastinake",
   "intro": "Omega-3 und Wintergemüse: Der frische Lachs kommt am ersten Tag auf den Tisch, das Hähnchen wird für Tag 4 eingefroren. Fenchel und Pastinaken halten im Gemüsefach die ganze Woche.",
   "shopping": [
-    { "id": "gruenkohl", "name": "Grünkohl, geschnitten", "qty": "200 g", "amount": 200, "unit": "g", "price": 1.99, "section": "Obst & Gemüse" },
-    { "id": "fenchel", "name": "Fenchel", "qty": "2 Knollen", "amount": 2, "unit": "Stück", "price": 1.98, "section": "Obst & Gemüse" },
-    { "id": "pastinaken", "name": "Pastinaken", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 3.49, "section": "Obst & Gemüse" },
-    { "id": "orangen", "name": "Orangen", "qty": "2 Stück", "amount": 2, "unit": "Stück", "price": 1.19, "section": "Obst & Gemüse" },
-    { "id": "zitrone", "name": "Bio-Zitrone", "qty": "1 Stück", "amount": 1, "unit": "Stück", "price": 0.69, "section": "Obst & Gemüse" },
-    { "id": "schmand", "name": "Schmand", "qty": "200 g", "amount": 200, "unit": "g", "price": 0.89, "section": "Kühlregal" },
-    { "id": "lachs", "name": "Lachsfilet mit Haut", "qty": "400 g", "amount": 400, "unit": "g", "price": 7.99, "section": "Fleisch & Fisch", "tip": "Günstiger: TK-Lachs bei Aldi/Lidl, über Nacht im Kühlschrank auftauen." },
-    { "id": "haehnchen", "name": "Hähnchenbrustfilet", "qty": "400 g", "amount": 400, "unit": "g", "price": 4.99, "section": "Fleisch & Fisch", "store": "Am Einkaufstag einfrieren, an Tag 3 abends in den Kühlschrank legen." }
+    {
+      "id": "gruenkohl",
+      "name": "Grünkohl, geschnitten",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "fenchel",
+      "name": "Fenchel",
+      "qty": "2 Knollen",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.98,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "pastinaken",
+      "name": "Pastinaken",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 3.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "orangen",
+      "name": "Orangen",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.19,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitrone",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.69,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "lachs",
+      "name": "Lachsfilet mit Haut",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 7.99,
+      "section": "Fleisch & Fisch",
+      "tip": "Günstiger: TK-Lachs bei Aldi/Lidl, über Nacht im Kühlschrank auftauen.",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, in fingerdicke Scheiben schneiden, leicht mehlieren und genau wie den Fisch braten. Zitrone, Butter und Kräuter passen genauso."
+      }
+    },
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrustfilet",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Fleisch & Fisch",
+      "store": "Am Einkaufstag einfrieren, an Tag 3 abends in den Kühlschrank legen.",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, wie das Hähnchen in Streifen oder Stücke schneiden und rundum knusprig braten (ca. 8 Min.). Bei Ofengerichten die letzten 20 Min. mitbacken."
+      }
+    },
+    {
+      "id": "weissebohnen",
+      "name": "Weiße Bohnen (Dose)",
+      "qty": "1 Dose (400 g)",
+      "amount": 1,
+      "unit": "Dose",
+      "price": 0.79,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "pantry": [
-    { "id": "reis", "name": "Basmatireis", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.29, "section": "Trockenware & Konserven" },
-    { "id": "nudeln", "name": "Bandnudeln", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" },
-    { "id": "walnuss", "name": "Walnusskerne", "qty": "100 g", "amount": 100, "unit": "g", "price": 1.99, "section": "Trockenware & Konserven" }
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "nudeln",
+      "name": "Bandnudeln",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "walnuss",
+      "name": "Walnusskerne",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "meals": [
     {
-      "id": "jan_w3_1", "day": 1, "label": "Alltag", "type": "fisch", "time": 25,
+      "id": "jan_w3_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fisch",
+      "time": 25,
       "title": "Knuspriger Lachs auf Zitronen-Grünkohl mit Duftreis",
       "ingredients": [
-        { "text": "400 g Lachsfilet mit Haut", "use": "lachs", "amount": 400 },
-        { "text": "120 g Grünkohl", "use": "gruenkohl", "amount": 120 },
-        { "text": "250 g Basmatireis", "use": "reis", "amount": 250 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 Knoblauchzehe" },
-        { "text": "1 EL Butter" },
-        { "text": "2 EL Rapsöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "400 g Lachsfilet mit Haut",
+          "use": "lachs",
+          "amount": 400
+        },
+        {
+          "text": "120 g Grünkohl",
+          "use": "gruenkohl",
+          "amount": 120
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Reis waschen, mit 500 ml Wasser aufkochen und zugedeckt bei kleinster Hitze 12 Min. quellen lassen.",
@@ -42,21 +190,60 @@
       ],
       "babyAfterStep": 3,
       "baby": "Durchgegarten Lachs zerpflücken und gründlich auf Gräten prüfen. Mit ungesalzenem Reis und sehr fein gehacktem Grünkohl mischen.",
-      "kniff": "Knusprige Haut braucht drei Dinge: einen trockenen Fisch, eine heiße Pfanne und Geduld. Erst wenden, wenn sich die Haut von selbst löst. Die Restwärme gart den Lachs danach saftig-glasig."
+      "kniff": "Knusprige Haut braucht drei Dinge: einen trockenen Fisch, eine heiße Pfanne und Geduld. Erst wenden, wenn sich die Haut von selbst löst. Die Restwärme gart den Lachs danach saftig-glasig.",
+      "allergens": [
+        "milch",
+        "fisch"
+      ]
     },
     {
-      "id": "jan_w3_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 30,
+      "id": "jan_w3_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
       "title": "Warmes Fenchel-Pastinaken-Gemüse mit Orangen-Dressing, Walnüssen & Ei",
       "ingredients": [
-        { "text": "1 Fenchelknolle", "use": "fenchel", "amount": 1 },
-        { "text": "250 g Pastinaken", "use": "pastinaken", "amount": 250 },
-        { "text": "1 Orange", "use": "orangen", "amount": 1 },
-        { "text": "40 g Walnüsse", "use": "walnuss", "amount": 40, "notForBaby": true },
-        { "text": "200 g Basmatireis", "use": "reis", "amount": 200 },
-        { "text": "3 Eier" },
-        { "text": "1 TL Honig", "notForBaby": true },
-        { "text": "3 EL Olivenöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "1 Fenchelknolle",
+          "use": "fenchel",
+          "amount": 1
+        },
+        {
+          "text": "250 g Pastinaken",
+          "use": "pastinaken",
+          "amount": 250
+        },
+        {
+          "text": "1 Orange",
+          "use": "orangen",
+          "amount": 1
+        },
+        {
+          "text": "40 g Walnüsse",
+          "use": "walnuss",
+          "amount": 40,
+          "notForBaby": true
+        },
+        {
+          "text": "200 g Basmatireis",
+          "use": "reis",
+          "amount": 200
+        },
+        {
+          "text": "3 Eier"
+        },
+        {
+          "text": "1 TL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "3 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Reis in 400 ml Wasser quellen lassen. Eier 7 Min. wachsweich kochen (fürs Baby eins 10 Min.) und abschrecken.",
@@ -66,20 +253,54 @@
       ],
       "babyAfterStep": 2,
       "baby": "Weiche Fenchel- und Pastinakenstifte ohne Dressing mit Reis und dem hart gekochten Ei geben. Walnüsse nur gemahlen.",
-      "kniff": "Fenchel schmeckt roh stark nach Anis. Gebraten wird er süß und mild. Orangensaft verstärkt diese Süße und rundet die Anisnote ab. Das Fenchelgrün ist ein kostenloses Kraut."
+      "kniff": "Fenchel schmeckt roh stark nach Anis. Gebraten wird er süß und mild. Orangensaft verstärkt diese Süße und rundet die Anisnote ab. Das Fenchelgrün ist ein kostenloses Kraut.",
+      "allergens": [
+        "ei",
+        "nuesse"
+      ]
     },
     {
-      "id": "jan_w3_3", "day": 3, "label": "Alltag", "type": "veggie", "time": 30,
+      "id": "jan_w3_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
       "title": "Bandnudeln mit seidiger Fenchel-Pastinaken-Sauce & Zitrone",
       "ingredients": [
-        { "text": "300 g Bandnudeln", "use": "nudeln", "amount": 300 },
-        { "text": "1 Fenchelknolle", "use": "fenchel", "amount": 1 },
-        { "text": "200 g Pastinaken", "use": "pastinaken", "amount": 200 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 Zwiebel" },
-        { "text": "2 EL Butter" },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "300 g Bandnudeln",
+          "use": "nudeln",
+          "amount": 300
+        },
+        {
+          "text": "1 Fenchelknolle",
+          "use": "fenchel",
+          "amount": 1
+        },
+        {
+          "text": "200 g Pastinaken",
+          "use": "pastinaken",
+          "amount": 200
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Zwiebel, Fenchel und geschälte Pastinaken klein schneiden und in 1 EL Butter 4 Min. anschwitzen. 400 ml Wasser zugeben und 15 Min. weich köcheln.",
@@ -89,22 +310,61 @@
       ],
       "babyAfterStep": 3,
       "baby": "Ungewürzte Sauce mit kurz geschnittenen Nudeln mischen – sie ist mild und leicht süß.",
-      "kniff": "Gemüse als Sahneersatz: Pastinaken enthalten viel Stärke und Pektin, das ergibt püriert eine cremige Sauce. Die kalte Butter am Ende sorgt für Glanz. So ist die Sauce samtig und trotzdem leicht."
+      "kniff": "Gemüse als Sahneersatz: Pastinaken enthalten viel Stärke und Pektin, das ergibt püriert eine cremige Sauce. Die kalte Butter am Ende sorgt für Glanz. So ist die Sauce samtig und trotzdem leicht.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     },
     {
-      "id": "jan_w3_4", "day": 4, "label": "Highlight", "type": "fleisch", "time": 45,
+      "id": "jan_w3_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "fleisch",
+      "time": 45,
       "title": "Hähnchenbrust in Senf-Orangen-Pfannensauce auf Pastinaken-Stampf",
       "ingredients": [
-        { "text": "400 g Hähnchenbrust (aufgetaut)", "use": "haehnchen", "amount": 400 },
-        { "text": "550 g Pastinaken (davon 150 g für Tag 5)", "use": "pastinaken", "amount": 550 },
-        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
-        { "text": "1 Orange", "use": "orangen", "amount": 1 },
-        { "text": "2 EL Butter" },
-        { "text": "100 ml Milch" },
-        { "text": "1 EL Senf", "notForBaby": true },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "1 EL Rapsöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "400 g Hähnchenbrust (aufgetaut)",
+          "use": "haehnchen",
+          "amount": 400
+        },
+        {
+          "text": "550 g Pastinaken (davon 150 g für Tag 5)",
+          "use": "pastinaken",
+          "amount": 550
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "1 Orange",
+          "use": "orangen",
+          "amount": 1
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "100 ml Milch"
+        },
+        {
+          "text": "1 EL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Pastinaken schälen, in Stücke schneiden und in Wasser 15 Min. weich kochen. Mit Butter und warmer Milch stampfen. Ein Viertel für Tag 5 abfüllen und kühl stellen.",
@@ -114,30 +374,81 @@
       ],
       "babyAfterStep": 3,
       "baby": "Ungesalzenen Pastinakenstampf und fein geschnittenes Hähnchen mit etwas Sauce vor Senf und Brühe abnehmen.",
-      "kniff": "Pan Sauce (Pfannensauce): Der braune Bratsatz enthält konzentrierten Geschmack. Er wird mit Flüssigkeit gelöst, mit etwas Fett gebunden und zum Schluss gewürzt. „Nappieren“ heißt, das Fleisch mit der Sauce zu überziehen, statt es darin zu ertränken."
+      "kniff": "Pan Sauce (Pfannensauce): Der braune Bratsatz enthält konzentrierten Geschmack. Er wird mit Flüssigkeit gelöst, mit etwas Fett gebunden und zum Schluss gewürzt. „Nappieren“ heißt, das Fleisch mit der Sauce zu überziehen, statt es darin zu ertränken.",
+      "allergens": [
+        "milch",
+        "senf"
+      ]
     },
     {
-      "id": "jan_w3_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 25,
-      "title": "Grünkohl-Pastinaken-Puffer mit Schmand-Dip",
+      "id": "jan_w3_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
+      "title": "Toskanischer Grünkohl-Bohnen-Topf mit Pastinake & Schmand",
       "ingredients": [
-        { "text": "Pastinaken-Stampf von Tag 4" },
-        { "text": "80 g Grünkohl", "use": "gruenkohl", "amount": 80 },
-        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
-        { "text": "100 g Bandnudeln oder Brot als Beilage (optional)", "use": "nudeln", "amount": 100 },
-        { "text": "1 Ei" },
-        { "text": "4 EL Mehl" },
-        { "text": "Rapsöl zum Braten" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "1 Dose weiße Bohnen (400 g)",
+          "use": "weissebohnen",
+          "amount": 1
+        },
+        {
+          "text": "80 g Grünkohl",
+          "use": "gruenkohl",
+          "amount": 80
+        },
+        {
+          "text": "Pastinaken-Stampf von Tag 4"
+        },
+        {
+          "text": "100 g Bandnudeln, in Stücke gebrochen",
+          "use": "nudeln",
+          "amount": 100
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 EL Tomatenmark"
+        },
+        {
+          "text": "½ TL getrockneter Thymian"
+        },
+        {
+          "text": "2 EL Olivenöl"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
-        "Grünkohl sehr fein hacken, mit dem Stampf, dem Ei und dem Mehl zu einem festen Teig verrühren.",
-        "Die übrige Masse salzen und pfeffern.",
-        "In Öl handtellergroße Puffer bei mittlerer Hitze je Seite 3–4 Min. goldbraun braten.",
-        "Schmand mit etwas Salz glattrühren und als Dip dazu servieren."
+        "Zwiebel und Knoblauch fein würfeln und in Olivenöl 5 Min. glasig dünsten. Tomatenmark und Thymian 1 Min. mitrösten.",
+        "Bohnen abgießen und abspülen. Mit dem Pastinaken-Stampf und 900 ml Wasser in den Topf geben und aufkochen.",
+        "Grünkohl fein hacken und mit den Nudelstücken zugeben. 10 Min. leise köcheln, bis die Nudeln weich sind. Ein Drittel der Bohnen am Topfrand zerdrücken und unterrühren.",
+        "Brühe einrühren, 3 Min. weiterköcheln, salzen und pfeffern.",
+        "In tiefe Teller füllen und je einen Klecks Schmand und ein paar Tropfen Olivenöl daraufgeben."
       ],
-      "babyAfterStep": 1,
-      "baby": "Vor dem Würzen 2–3 EL Masse abnehmen, kleine dünne Puffer braten, bis sie ganz durch sind, und in Streifen schneiden.",
-      "kniff": "Pürees vom Vortag sind die beste Basis für Puffer, weil sie schon fest geworden sind. Mehl und Ei binden die Masse. Je kälter der Stampf, desto leichter lassen sich die Puffer formen."
+      "babyAfterStep": 3,
+      "baby": "Vor Brühe und Salz eine kleine Kelle abnehmen und mit der Gabel zerdrücken – Bohnen immer zerquetschen. Einen Löffel Schmand unterrühren, dann wird es mild und cremig.",
+      "kniff": "Ribollita heißt „wieder aufgekocht“: Toskanische Familien strecken Reste mit Bohnen und Kohl. Ein Teil der Bohnen am Topfrand zerdrückt macht den Eintopf ohne Sahne oder Mehl sämig – der Pastinaken-Stampf vom Vortag bindet zusätzlich.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     }
   ]
 }

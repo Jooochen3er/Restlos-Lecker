@@ -1,0 +1,428 @@
+{
+  "id": "okt_w2",
+  "month": "Oktober",
+  "monthNum": 10,
+  "week": 2,
+  "title": "Rote Bete, Fenchel & Möhren",
+  "intro": "Bunte Herbstküche: pinkes Rote-Bete-Risotto, Ofen-Fenchel, Fisch auf Stampf und ein Möhren-Curry zum Reste-Fest.",
+  "shopping": [
+    {
+      "id": "rotebete",
+      "name": "Rote Bete, vorgekocht",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "fenchel",
+      "name": "Fenchel",
+      "qty": "2 Knollen",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.98,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "moehren",
+      "name": "Möhren",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, mehligkochend",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitrone",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.69,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "joghurt",
+      "name": "Naturjoghurt 3,5 %",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "fisch",
+      "name": "Seelachsfilet (TK)",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 3.49,
+      "section": "Tiefkühl",
+      "store": "An Tag 2 abends in den Kühlschrank legen.",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, in fingerdicke Scheiben schneiden, leicht mehlieren und genau wie den Fisch braten. Zitrone, Butter und Kräuter passen genauso."
+      }
+    }
+  ],
+  "pantry": [
+    {
+      "id": "risottoreis",
+      "name": "Risottoreis (Arborio)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "couscous",
+      "name": "Couscous",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "berglinsen",
+      "name": "Berg- oder Tellerlinsen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "walnuss",
+      "name": "Walnusskerne",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "okt_w2_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 40,
+      "title": "Pinkes Rote-Bete-Risotto mit Feta",
+      "ingredients": [
+        {
+          "text": "300 g Risottoreis",
+          "use": "risottoreis",
+          "amount": 300
+        },
+        {
+          "text": "250 g Rote Bete",
+          "use": "rotebete",
+          "amount": 250
+        },
+        {
+          "text": "100 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 100
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 EL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "1 l Wasser erhitzen. Die Hälfte der Rote Bete fein pürieren, den Rest würfeln.",
+        "Zwiebel in 1 EL Butter dünsten, Reis 2 Min. mitrösten. Schöpfkellenweise Wasser angießen und 18 Min. rühren. Nach 10 Min. das Rote-Bete-Püree, nach 15 Min. die Würfel zugeben.",
+        "Fürs Baby eine Portion abnehmen.",
+        "Brühe und restliche Butter einrühren, pfeffern und mit zerbröseltem Feta servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Das ungewürzte pinke Risotto – Kinder lieben die Farbe. Windel wird rot, das ist normal.",
+      "kniff": "Püree für Farbe, Würfel für Biss: So wird das Risotto leuchtend pink und hat trotzdem Gemüsestücke. Feta statt Parmesan bringt Frische und Salz.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "okt_w2_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 40,
+      "title": "Ofen-Fenchel & Möhren mit Zitronen-Joghurt & Couscous",
+      "ingredients": [
+        {
+          "text": "1 Fenchel",
+          "use": "fenchel",
+          "amount": 1
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "250 g Joghurt",
+          "use": "joghurt",
+          "amount": 250
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "200 g Couscous",
+          "use": "couscous",
+          "amount": 200
+        },
+        {
+          "text": "1 TL Kreuzkümmel"
+        },
+        {
+          "text": "3 EL Olivenöl"
+        },
+        {
+          "text": "1 TL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C vorheizen. Fenchel in Spalten, Möhren längs in Stifte schneiden, mit 2 EL Öl und Kreuzkümmel 25 Min. rösten.",
+        "Couscous mit 250 ml kochendem Wasser quellen lassen.",
+        "Joghurt mit Zitronenabrieb und -saft verrühren. Fürs Baby Gemüse, Couscous und Joghurt abnehmen.",
+        "Gemüse mit Honig beträufeln, salzen und mit Couscous und Joghurt anrichten."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Weiche Fenchel- und Möhrenstücke, Couscous und Joghurt – ohne Honig und Salz.",
+      "kniff": "Fenchel im Ofen verliert seine Anis-Schärfe und wird süß und zart. Der kalte Zitronen-Joghurt ist der Kontrast zum heißen Röstgemüse.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "okt_w2_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "fisch",
+      "time": 35,
+      "title": "Seelachs auf Möhren-Kartoffel-Stampf mit Zitronenbutter",
+      "ingredients": [
+        {
+          "text": "400 g Seelachs (aufgetaut)",
+          "use": "fisch",
+          "amount": 400
+        },
+        {
+          "text": "600 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 600
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "4 EL Butter"
+        },
+        {
+          "text": "100 ml Milch"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Kartoffeln und Möhren schälen und 20 Min. weich kochen. Mit Milch und 1 EL Butter stampfen.",
+        "Fisch trocken tupfen, mehlieren und in 1 EL Butter je Seite 3 Min. braten.",
+        "Fürs Baby Stampf und Fisch abnehmen.",
+        "Restliche Butter mit Zitronenabrieb und -saft aufschäumen. Stampf salzen, Fisch darauf und mit Zitronenbutter beträufeln."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzener Stampf mit zerpflücktem, grätenfreiem Fisch.",
+      "kniff": "Fisch mehlieren: Eine hauchdünne Mehlschicht schützt das zarte Fleisch, sorgt für eine goldene Kruste und verhindert, dass er an der Pfanne klebt.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "fisch"
+      ]
+    },
+    {
+      "id": "okt_w2_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 45,
+      "title": "Ofen-Rote-Bete mit Linsen, Fenchel, Feta & Walnüssen",
+      "ingredients": [
+        {
+          "text": "250 g Rote Bete",
+          "use": "rotebete",
+          "amount": 250
+        },
+        {
+          "text": "150 g Berglinsen",
+          "use": "berglinsen",
+          "amount": 150
+        },
+        {
+          "text": "1 Fenchel",
+          "use": "fenchel",
+          "amount": 1
+        },
+        {
+          "text": "100 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 100
+        },
+        {
+          "text": "30 g Walnüsse",
+          "notForBaby": true,
+          "use": "walnuss",
+          "amount": 30
+        },
+        {
+          "text": "½ Bio-Zitrone oder 1 EL Essig"
+        },
+        {
+          "text": "2 EL Balsamico",
+          "notForBaby": true
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C vorheizen. Rote Bete in Spalten, Fenchel in dünne Spalten schneiden, mit 2 EL Öl 25 Min. rösten.",
+        "Linsen in 500 ml Wasser 25 Min. bissfest kochen.",
+        "Fürs Baby Linsen und weiche Bete abnehmen.",
+        "Linsen mit Balsamico, Öl, Salz und Pfeffer anmachen. Mit Gemüse anrichten, Feta und geröstete Walnüsse darüber."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Weiche Linsen mit Rote-Bete-Stückchen, ohne Feta, Nüsse und Dressing.",
+      "kniff": "Rote Bete im Ofen rösten konzentriert ihre Süße – sie schmeckt fast wie Karamell. Walnüsse und Feta bringen Crunch und Salz.",
+      "allergens": [
+        "milch",
+        "nuesse"
+      ]
+    },
+    {
+      "id": "okt_w2_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
+      "title": "Möhren-Kartoffel-Curry mit Joghurt & Chapati",
+      "ingredients": [
+        {
+          "text": "400 g Möhren",
+          "use": "moehren",
+          "amount": 400
+        },
+        {
+          "text": "400 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "250 g Joghurt",
+          "use": "joghurt",
+          "amount": 250
+        },
+        {
+          "text": "250 g Mehl"
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL Kreuzkümmel, 2 TL Paprika"
+        },
+        {
+          "text": "1 EL Tomatenmark"
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Für die Chapati Mehl, 1 EL Öl und 150 ml lauwarmes Wasser zu einem weichen Teig kneten und ruhen lassen. Zwiebel und Knoblauch würfeln und in Öl 3 Min. dünsten. Gewürze und Tomatenmark 1 Min. mitrösten.",
+        "Möhren und Kartoffeln würfeln, zugeben, 500 ml Wasser angießen und 18 Min. köcheln.",
+        "Fürs Baby eine Portion abnehmen und zerdrücken.",
+        "Teig in 8 Kugeln teilen, dünn ausrollen und in einer heißen, trockenen Pfanne je Seite 1 Min. backen. Curry salzen und mit Joghurt und Chapati servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Ungesalzenes Curry zerdrückt mit Joghurt, dazu ein Chapati in Streifen zum Tunken.",
+      "kniff": "Joghurt nie mitkochen, sonst flockt er aus. Als kühler Klecks auf dem heißen Curry ist er perfekt – und macht es kindgerecht mild.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    }
+  ]
+}

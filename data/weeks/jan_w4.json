@@ -6,40 +6,220 @@
   "title": "Wirsing, Süßkartoffel & Kokos",
   "intro": "Eine Woche mit Textur-Kontrasten: cremig gegen knusprig, warm gegen frisch. Der Wirsing landet im Risotto, im Krautsalat und als Chips auf dem Curry.",
   "shopping": [
-    { "id": "wirsing", "name": "Wirsing (klein)", "qty": "1 Kopf (ca. 800 g)", "amount": 1, "unit": "Stück", "price": 1.99, "section": "Obst & Gemüse" },
-    { "id": "suesskartoffel", "name": "Süßkartoffeln", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.49, "section": "Obst & Gemüse" },
-    { "id": "moehren", "name": "Möhren", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 1.29, "section": "Obst & Gemüse" },
-    { "id": "pilze", "name": "Braune Champignons", "qty": "250 g", "amount": 250, "unit": "g", "price": 1.99, "section": "Obst & Gemüse" },
-    { "id": "ingwer", "name": "Ingwer", "qty": "1 Stück (ca. 30 g)", "amount": 30, "unit": "g", "price": 0.49, "section": "Obst & Gemüse" },
-    { "id": "limette", "name": "Limette", "qty": "1 Stück", "amount": 1, "unit": "Stück", "price": 0.49, "section": "Obst & Gemüse" },
-    { "id": "zitrone", "name": "Bio-Zitrone", "qty": "1 Stück", "amount": 1, "unit": "Stück", "price": 0.69, "section": "Obst & Gemüse" },
-    { "id": "joghurt", "name": "Naturjoghurt 3,5 %", "qty": "500 g", "amount": 500, "unit": "g", "price": 0.89, "section": "Kühlregal" },
-    { "id": "haehnchen", "name": "Hähnchenbrustfilet", "qty": "400 g", "amount": 400, "unit": "g", "price": 4.99, "section": "Fleisch & Fisch", "store": "Am Einkaufstag einfrieren, an Tag 2 abends in den Kühlschrank legen." },
-    { "id": "kichererbsen", "name": "Kichererbsen", "qty": "2 Dosen (je 400 g)", "amount": 2, "unit": "Dosen", "price": 1.58, "section": "Trockenware & Konserven" },
-    { "id": "kokosmilch", "name": "Kokosmilch", "qty": "1 Dose (400 ml)", "amount": 400, "unit": "ml", "price": 1.19, "section": "Trockenware & Konserven" }
+    {
+      "id": "wirsing",
+      "name": "Wirsing (klein)",
+      "qty": "1 Kopf (ca. 800 g)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "suesskartoffel",
+      "name": "Süßkartoffeln",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "moehren",
+      "name": "Möhren",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "pilze",
+      "name": "Braune Champignons",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "ingwer",
+      "name": "Ingwer",
+      "qty": "1 Stück (ca. 30 g)",
+      "amount": 30,
+      "unit": "g",
+      "price": 0.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitrone",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.69,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "joghurt",
+      "name": "Naturjoghurt 3,5 %",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrustfilet",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Fleisch & Fisch",
+      "store": "Am Einkaufstag einfrieren, an Tag 2 abends in den Kühlschrank legen.",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, wie das Hähnchen in Streifen oder Stücke schneiden und rundum knusprig braten (ca. 8 Min.). Bei Ofengerichten die letzten 20 Min. mitbacken."
+      }
+    },
+    {
+      "id": "kichererbsen",
+      "name": "Kichererbsen",
+      "qty": "2 Dosen (je 400 g)",
+      "amount": 2,
+      "unit": "Dosen",
+      "price": 1.58,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "kokosmilch",
+      "name": "Kokosmilch",
+      "qty": "1 Dose (400 ml)",
+      "amount": 400,
+      "unit": "ml",
+      "price": 1.19,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "pantry": [
-    { "id": "risottoreis", "name": "Risottoreis (Arborio)", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.49, "section": "Trockenware & Konserven" },
-    { "id": "reis", "name": "Basmatireis", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.29, "section": "Trockenware & Konserven" },
-    { "id": "couscous", "name": "Couscous", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" },
-    { "id": "linsen", "name": "Rote Linsen", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.79, "section": "Trockenware & Konserven" },
-    { "id": "tahini", "name": "Tahini (Sesammus)", "qty": "250 g", "amount": 250, "unit": "g", "price": 2.99, "section": "Trockenware & Konserven" },
-    { "id": "walnuss", "name": "Walnusskerne", "qty": "100 g", "amount": 100, "unit": "g", "price": 1.99, "section": "Trockenware & Konserven" }
+    {
+      "id": "risottoreis",
+      "name": "Risottoreis (Arborio)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "couscous",
+      "name": "Couscous",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "linsen",
+      "name": "Rote Linsen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "tahini",
+      "name": "Tahini (Sesammus)",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 2.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "walnuss",
+      "name": "Walnusskerne",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "meals": [
     {
-      "id": "jan_w4_1", "day": 1, "label": "Alltag", "type": "veggie", "time": 40,
+      "id": "jan_w4_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 40,
       "title": "Cremiges Wirsing-Pilz-Risotto mit gerösteten Walnüssen",
       "ingredients": [
-        { "text": "300 g Risottoreis", "use": "risottoreis", "amount": 300 },
-        { "text": "400 g Wirsing (die Hälfte)", "use": "wirsing", "amount": 0.5 },
-        { "text": "250 g braune Champignons", "use": "pilze", "amount": 250 },
-        { "text": "40 g Walnüsse", "use": "walnuss", "amount": 40, "notForBaby": true },
-        { "text": "1 Zwiebel" },
-        { "text": "3 EL Butter" },
-        { "text": "1 TL getrockneter Thymian" },
-        { "text": "1 EL Gemüsebrühe", "notForBaby": true },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "300 g Risottoreis",
+          "use": "risottoreis",
+          "amount": 300
+        },
+        {
+          "text": "400 g Wirsing (die Hälfte)",
+          "use": "wirsing",
+          "amount": 0.5
+        },
+        {
+          "text": "250 g braune Champignons",
+          "use": "pilze",
+          "amount": 250
+        },
+        {
+          "text": "40 g Walnüsse",
+          "use": "walnuss",
+          "amount": 40,
+          "notForBaby": true
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "1 EL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "1 l Wasser erhitzen. Wirsing in feine Streifen, Pilze in Scheiben schneiden, Zwiebel fein würfeln.",
@@ -50,22 +230,61 @@
       ],
       "babyAfterStep": 3,
       "baby": "Risotto vor Brühe und Salz abnehmen. Wirsingstreifen und Pilze klein schneiden. Walnüsse nur fein gemahlen darüber.",
-      "kniff": "Risotto braucht keine Sahne, um cremig zu werden: Das ständige Rühren reibt Stärke von der Oberfläche der Körner ab. Am Ende bindet kalte Butter (Mantecatura) alles zu einer cremigen Masse. Fertig ist es, wenn es „all’onda“ fließt – wie eine Welle."
+      "kniff": "Risotto braucht keine Sahne, um cremig zu werden: Das ständige Rühren reibt Stärke von der Oberfläche der Körner ab. Am Ende bindet kalte Butter (Mantecatura) alles zu einer cremigen Masse. Fertig ist es, wenn es „all’onda“ fließt – wie eine Welle.",
+      "allergens": [
+        "milch",
+        "nuesse"
+      ]
     },
     {
-      "id": "jan_w4_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 40,
+      "id": "jan_w4_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 40,
       "title": "Süßkartoffelspalten & Knusper-Kichererbsen vom Blech mit Tahin-Joghurt",
       "ingredients": [
-        { "text": "600 g Süßkartoffeln", "use": "suesskartoffel", "amount": 600 },
-        { "text": "1 Dose Kichererbsen", "use": "kichererbsen", "amount": 1 },
-        { "text": "150 g Joghurt", "use": "joghurt", "amount": 150 },
-        { "text": "2 EL Tahini (40 g)", "use": "tahini", "amount": 40 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 TL Kreuzkümmel" },
-        { "text": "1 TL Paprikapulver" },
-        { "text": "1 Knoblauchzehe" },
-        { "text": "3 EL Olivenöl" },
-        { "text": "Salz", "notForBaby": true }
+        {
+          "text": "600 g Süßkartoffeln",
+          "use": "suesskartoffel",
+          "amount": 600
+        },
+        {
+          "text": "1 Dose Kichererbsen",
+          "use": "kichererbsen",
+          "amount": 1
+        },
+        {
+          "text": "150 g Joghurt",
+          "use": "joghurt",
+          "amount": 150
+        },
+        {
+          "text": "2 EL Tahini (40 g)",
+          "use": "tahini",
+          "amount": 40
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 TL Kreuzkümmel"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "3 EL Olivenöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Süßkartoffeln mit Schale in Spalten schneiden, mit 2 EL Öl und Kreuzkümmel mischen und auf einem Blech verteilen.",
@@ -75,23 +294,65 @@
       ],
       "babyAfterStep": 3,
       "baby": "Weiche Süßkartoffelspalten ohne Schale als Fingerfood, dazu Tahin-Joghurt zum Dippen. Knusprige Kichererbsen nicht geben, aber zerdrückte weiche sind in Ordnung.",
-      "kniff": "Tahini und Joghurt ergeben zusammen eine Sauce, die zugleich nussig, säuerlich und cremig ist. Wird sie zu dick, einfach etwas Wasser einrühren. Tahini dickt mit Säure erst an, bevor es wieder glatt wird – also weiterrühren."
+      "kniff": "Tahini und Joghurt ergeben zusammen eine Sauce, die zugleich nussig, säuerlich und cremig ist. Wird sie zu dick, einfach etwas Wasser einrühren. Tahini dickt mit Säure erst an, bevor es wieder glatt wird – also weiterrühren.",
+      "allergens": [
+        "milch",
+        "sesam"
+      ]
     },
     {
-      "id": "jan_w4_3", "day": 3, "label": "Alltag", "type": "fleisch", "time": 30,
+      "id": "jan_w4_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 30,
       "title": "Hähnchen-Gyros-Pfanne mit Wirsing-Möhren-Krautsalat, Joghurt & Couscous",
       "ingredients": [
-        { "text": "400 g Hähnchenbrust (aufgetaut)", "use": "haehnchen", "amount": 400 },
-        { "text": "250 g Wirsing", "use": "wirsing", "amount": 0.3 },
-        { "text": "300 g Möhren", "use": "moehren", "amount": 300 },
-        { "text": "250 g Joghurt", "use": "joghurt", "amount": 250 },
-        { "text": "200 g Couscous", "use": "couscous", "amount": 200 },
-        { "text": "2 Knoblauchzehen" },
-        { "text": "2 TL Paprikapulver, 1 TL Oregano, ½ TL Kreuzkümmel" },
-        { "text": "1 Zwiebel" },
-        { "text": "2 EL Essig, 1 TL Zucker", "notForBaby": true },
-        { "text": "3 EL Rapsöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "400 g Hähnchenbrust (aufgetaut)",
+          "use": "haehnchen",
+          "amount": 400
+        },
+        {
+          "text": "250 g Wirsing",
+          "use": "wirsing",
+          "amount": 0.3
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "250 g Joghurt",
+          "use": "joghurt",
+          "amount": 250
+        },
+        {
+          "text": "200 g Couscous",
+          "use": "couscous",
+          "amount": 200
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "2 TL Paprikapulver, 1 TL Oregano, ½ TL Kreuzkümmel"
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 EL Essig, 1 TL Zucker",
+          "notForBaby": true
+        },
+        {
+          "text": "3 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Wirsing sehr fein hobeln, Möhren raspeln. Mit Essig, Zucker, 1 EL Öl und ½ TL Salz kräftig durchkneten und ziehen lassen. Fürs Baby vorher eine Handvoll Möhrenraspel beiseitelegen.",
@@ -102,25 +363,74 @@
       ],
       "babyAfterStep": 4,
       "baby": "Hähnchen vor dem Salzen abnehmen, fein schneiden und mit ungesalzenem Couscous, Joghurt und weich gedünsteten Möhrenraspeln servieren. Den rohen Krautsalat weglassen.",
-      "kniff": "Kohl kneten: Salz und Säure brechen die Zellwände auf. Nach 10 Min. Kneten und Ziehen ist der rohe Wirsing zart wie ein Krautsalat vom Imbiss. Gyros-Würze geht auch in der Pfanne – entscheidend ist die große Hitze, damit das Fleisch Röststellen bekommt."
+      "kniff": "Kohl kneten: Salz und Säure brechen die Zellwände auf. Nach 10 Min. Kneten und Ziehen ist der rohe Wirsing zart wie ein Krautsalat vom Imbiss. Gyros-Würze geht auch in der Pfanne – entscheidend ist die große Hitze, damit das Fleisch Röststellen bekommt.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     },
     {
-      "id": "jan_w4_4", "day": 4, "label": "Highlight", "type": "veggie", "time": 40,
+      "id": "jan_w4_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 40,
       "title": "Rotes Linsen-Kokos-Curry mit Ingwer, Limette & Wirsing-Chips",
       "ingredients": [
-        { "text": "250 g rote Linsen", "use": "linsen", "amount": 250 },
-        { "text": "400 ml Kokosmilch", "use": "kokosmilch", "amount": 400 },
-        { "text": "400 g Möhren", "use": "moehren", "amount": 400 },
-        { "text": "4 große Wirsingblätter (ca. 160 g)", "use": "wirsing", "amount": 0.2 },
-        { "text": "30 g Ingwer", "use": "ingwer", "amount": 30 },
-        { "text": "1 Limette", "use": "limette", "amount": 1 },
-        { "text": "250 g Basmatireis", "use": "reis", "amount": 250 },
-        { "text": "1 Zwiebel" },
-        { "text": "2 Knoblauchzehen" },
-        { "text": "1 TL Paprikapulver, 1 TL Kreuzkümmel" },
-        { "text": "1 EL Tomatenmark" },
-        { "text": "2 EL Rapsöl" },
-        { "text": "Salz", "notForBaby": true }
+        {
+          "text": "250 g rote Linsen",
+          "use": "linsen",
+          "amount": 250
+        },
+        {
+          "text": "400 ml Kokosmilch",
+          "use": "kokosmilch",
+          "amount": 400
+        },
+        {
+          "text": "400 g Möhren",
+          "use": "moehren",
+          "amount": 400
+        },
+        {
+          "text": "4 große Wirsingblätter (ca. 160 g)",
+          "use": "wirsing",
+          "amount": 0.2
+        },
+        {
+          "text": "30 g Ingwer",
+          "use": "ingwer",
+          "amount": 30
+        },
+        {
+          "text": "1 Limette",
+          "use": "limette",
+          "amount": 1
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL Paprikapulver, 1 TL Kreuzkümmel"
+        },
+        {
+          "text": "1 EL Tomatenmark"
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Ofen auf 150 °C Umluft vorheizen. Wirsingblätter ohne Mittelrippe in Stücke zupfen, mit 1 EL Öl einmassieren und 12–15 Min. knusprig backen. Reis wie gewohnt quellen lassen.",
@@ -130,33 +440,84 @@
       ],
       "babyAfterStep": 3,
       "baby": "Das Curry ist mild – vor Salz und Limette abnehmen und mit Reis vermischen. Ingwer in dieser Menge ist für Babys unproblematisch. Keine Chips.",
-      "kniff": "Gemüsechips bei niedriger Temperatur: Bei 150 °C trocknen die Blätter, bevor sie verbrennen. Erst am Tisch salzen, sonst ziehen sie Wasser und werden weich. Limette ganz am Ende hebt die schwere Kokosmilch an."
+      "kniff": "Gemüsechips bei niedriger Temperatur: Bei 150 °C trocknen die Blätter, bevor sie verbrennen. Erst am Tisch salzen, sonst ziehen sie Wasser und werden weich. Limette ganz am Ende hebt die schwere Kokosmilch an.",
+      "allergens": []
     },
     {
-      "id": "jan_w4_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 30,
-      "title": "Süßkartoffel-Kichererbsen-Taler mit Tahin-Joghurt & Möhrenrohkost",
+      "id": "jan_w4_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
+      "title": "Süßkartoffel-Möhren-Tajine mit Kichererbsen, Couscous & Zitronen-Joghurt",
       "ingredients": [
-        { "text": "400 g Süßkartoffeln", "use": "suesskartoffel", "amount": 400 },
-        { "text": "1 Dose Kichererbsen", "use": "kichererbsen", "amount": 1 },
-        { "text": "300 g Möhren", "use": "moehren", "amount": 300 },
-        { "text": "100 g Joghurt", "use": "joghurt", "amount": 100 },
-        { "text": "1 EL Tahini (20 g)", "use": "tahini", "amount": 20 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 Ei" },
-        { "text": "4 EL Mehl" },
-        { "text": "1 TL Kreuzkümmel" },
-        { "text": "Rapsöl zum Braten" },
-        { "text": "Salz", "notForBaby": true }
+        {
+          "text": "400 g Süßkartoffeln",
+          "use": "suesskartoffel",
+          "amount": 400
+        },
+        {
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
+        },
+        {
+          "text": "1 Dose Kichererbsen",
+          "use": "kichererbsen",
+          "amount": 1
+        },
+        {
+          "text": "200 g Couscous",
+          "use": "couscous",
+          "amount": 200
+        },
+        {
+          "text": "100 g Joghurt",
+          "use": "joghurt",
+          "amount": 100
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 EL Tomatenmark"
+        },
+        {
+          "text": "1 TL Kreuzkümmel, 1 TL Paprikapulver, 1 Prise Zimt (falls da)"
+        },
+        {
+          "text": "2 EL Olivenöl"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
-        "Süßkartoffeln schälen, würfeln und 10 Min. in Wasser weich kochen. Abgießen und gut ausdampfen lassen.",
-        "Mit abgetropften Kichererbsen grob zerdrücken, Ei, Mehl und Kreuzkümmel unterrühren.",
-        "Die übrige Masse salzen, Taler formen und in Öl je Seite 3 Min. goldbraun braten.",
-        "Möhren raspeln und mit Zitronensaft, 1 EL Öl und Salz anmachen. Joghurt mit Tahini verrühren und dazu servieren."
+        "Süßkartoffeln schälen und in 2 cm Würfel, Möhren in dicke Scheiben schneiden. Zwiebel und Knoblauch würfeln.",
+        "Zwiebel in Olivenöl 4 Min. dünsten. Knoblauch, Tomatenmark und Gewürze 1 Min. mitrösten. Gemüse, abgespülte Kichererbsen und 400 ml Wasser zugeben und zugedeckt 18 Min. leise schmoren, bis alles weich ist.",
+        "Couscous mit 250 ml kochendem Wasser übergießen, zudecken und 5 Min. quellen lassen, dann mit einer Gabel auflockern. Joghurt mit Zitronenabrieb und 1 EL Saft verrühren.",
+        "Brühe in die Tajine rühren und mit Salz, Pfeffer und dem restlichen Zitronensaft abschmecken. Mit Couscous und einem Klecks Zitronen-Joghurt servieren."
       ],
-      "babyAfterStep": 2,
-      "baby": "Vor dem Salzen kleine Taler formen, gut durchbraten und in Streifen schneiden. Dazu Tahin-Joghurt zum Dippen. Statt Rohkost weich gedünstete Möhren.",
-      "kniff": "Gut ausdampfen lassen: Je trockener die Süßkartoffel ist, desto weniger Mehl braucht die Masse – und desto knuspriger werden die Taler. Grob zerdrücken statt pürieren sorgt für Biss."
+      "babyAfterStep": 3,
+      "baby": "Vor Brühe und Salz etwas Gemüse mit Kichererbsen abnehmen und zerdrücken. Mit ungesalzenem Couscous und Joghurt mischen – so klebt der Couscous besser am Löffel.",
+      "kniff": "Eine Tajine ist ein Schmorgericht, bei dem das Gemüse im eigenen Dampf gart. Gewürze und Tomatenmark vorher kurz im Öl anrösten: So entfalten sie ihr Aroma, statt roh und staubig zu schmecken. Süßes Gemüse und Zitrone sind das Gleichgewicht der marokkanischen Küche.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     }
   ]
 }

@@ -6,38 +6,196 @@
   "title": "Blumenkohl, Linsen & Hähnchen",
   "intro": "Die letzte Winterwoche: zweimal Kohl in Röschen, zweimal Linsen und ein knuspriges Ofenhähnchen. Das Hähnchen kommt für Tag 4 ins Gefrierfach.",
   "shopping": [
-    { "id": "blumenkohl", "name": "Blumenkohl", "qty": "1 Kopf", "amount": 1, "unit": "Stück", "price": 2.49, "section": "Obst & Gemüse" },
-    { "id": "brokkoli", "name": "Brokkoli", "qty": "1 Kopf (ca. 500 g)", "amount": 500, "unit": "g", "price": 1.49, "section": "Obst & Gemüse" },
-    { "id": "moehren", "name": "Möhren", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 1.29, "section": "Obst & Gemüse" },
-    { "id": "kartoffeln", "name": "Kartoffeln, festkochend", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 1.49, "section": "Obst & Gemüse" },
-    { "id": "suesskartoffel", "name": "Süßkartoffeln", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.49, "section": "Obst & Gemüse" },
-    { "id": "pilze", "name": "Champignons", "qty": "250 g", "amount": 250, "unit": "g", "price": 1.49, "section": "Obst & Gemüse" },
-    { "id": "orange", "name": "Orange", "qty": "1 Stück", "amount": 1, "unit": "Stück", "price": 0.49, "section": "Obst & Gemüse" },
-    { "id": "zitrone", "name": "Bio-Zitrone", "qty": "1 Stück", "amount": 1, "unit": "Stück", "price": 0.69, "section": "Obst & Gemüse" },
-    { "id": "schmand", "name": "Schmand", "qty": "200 g", "amount": 200, "unit": "g", "price": 0.89, "section": "Kühlregal" },
-    { "id": "haehnchen", "name": "Hähnchenbrustfilet", "qty": "400 g", "amount": 400, "unit": "g", "price": 4.99, "section": "Fleisch & Fisch", "store": "Am Einkaufstag einfrieren, an Tag 3 abends in den Kühlschrank legen." }
+    {
+      "id": "blumenkohl",
+      "name": "Blumenkohl",
+      "qty": "1 Kopf",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "brokkoli",
+      "name": "Brokkoli",
+      "qty": "1 Kopf (ca. 500 g)",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "moehren",
+      "name": "Möhren",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "suesskartoffel",
+      "name": "Süßkartoffeln",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "pilze",
+      "name": "Champignons",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitrone",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.69,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrustfilet",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Fleisch & Fisch",
+      "store": "Am Einkaufstag einfrieren, an Tag 3 abends in den Kühlschrank legen.",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, wie das Hähnchen in Streifen oder Stücke schneiden und rundum knusprig braten (ca. 8 Min.). Bei Ofengerichten die letzten 20 Min. mitbacken."
+      }
+    }
   ],
   "pantry": [
-    { "id": "linsen", "name": "Rote Linsen", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.79, "section": "Trockenware & Konserven" },
-    { "id": "berglinsen", "name": "Berg- oder Tellerlinsen", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.99, "section": "Trockenware & Konserven" },
-    { "id": "nudeln", "name": "Tagliatelle", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" },
-    { "id": "paniermehl", "name": "Paniermehl", "qty": "400 g", "amount": 400, "unit": "g", "price": 0.79, "section": "Trockenware & Konserven" }
+    {
+      "id": "linsen",
+      "name": "Rote Linsen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.79,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "berglinsen",
+      "name": "Berg- oder Tellerlinsen",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "nudeln",
+      "name": "Tagliatelle",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "paniermehl",
+      "name": "Paniermehl",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 0.79,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "meals": [
     {
-      "id": "feb_w4_1", "day": 1, "label": "Alltag", "type": "veggie", "time": 40,
+      "id": "feb_w4_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 40,
       "title": "Blumenkohl-Brokkoli-Gratin mit Schmand, Kartoffeln & Knusperbröseln",
       "ingredients": [
-        { "text": "700 g Blumenkohl", "use": "blumenkohl", "amount": 0.7 },
-        { "text": "300 g Brokkoli", "use": "brokkoli", "amount": 300 },
-        { "text": "500 g Kartoffeln", "use": "kartoffeln", "amount": 500 },
-        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
-        { "text": "50 g Paniermehl", "use": "paniermehl", "amount": 50 },
-        { "text": "2 Eier" },
-        { "text": "100 ml Milch" },
-        { "text": "2 EL Butter" },
-        { "text": "1 Prise Muskat" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "700 g Blumenkohl",
+          "use": "blumenkohl",
+          "amount": 0.7
+        },
+        {
+          "text": "300 g Brokkoli",
+          "use": "brokkoli",
+          "amount": 300
+        },
+        {
+          "text": "500 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 500
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "50 g Paniermehl",
+          "use": "paniermehl",
+          "amount": 50
+        },
+        {
+          "text": "2 Eier"
+        },
+        {
+          "text": "100 ml Milch"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Kartoffeln schälen, in Scheiben schneiden und 8 Min. in Wasser vorgaren. Blumenkohl und Brokkoli in Röschen teilen und für die letzten 4 Min. dazugeben. Abgießen.",
@@ -47,23 +205,64 @@
       ],
       "babyAfterStep": 2,
       "baby": "Für das Baby eine kleine ofenfeste Tasse mit Gemüse und ungesalzenem Guss füllen und ohne Brösel mitbacken. Weiche Röschen als Fingerfood.",
-      "kniff": "Pangrattato („Arme-Leute-Parmesan“): In Butter geröstete Brösel bringen Knusper und Röstaroma – früher in Italien als Ersatz für teuren Käse. Gemüse vorgaren, damit es im Ofen nur noch mit dem Guss verbinden muss."
+      "kniff": "Pangrattato („Arme-Leute-Parmesan“): In Butter geröstete Brösel bringen Knusper und Röstaroma – früher in Italien als Ersatz für teuren Käse. Gemüse vorgaren, damit es im Ofen nur noch mit dem Guss verbinden muss.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
     },
     {
-      "id": "feb_w4_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 30,
+      "id": "feb_w4_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
       "title": "Süßkartoffel-Möhren-Dal mit Orange & Knusperzwiebeln",
       "ingredients": [
-        { "text": "500 g Süßkartoffeln", "use": "suesskartoffel", "amount": 500 },
-        { "text": "200 g Möhren", "use": "moehren", "amount": 200 },
-        { "text": "250 g rote Linsen", "use": "linsen", "amount": 250 },
-        { "text": "1 Orange", "use": "orange", "amount": 1 },
-        { "text": "2 Zwiebeln" },
-        { "text": "2 Knoblauchzehen" },
-        { "text": "1 TL Kreuzkümmel, 1 TL Paprikapulver" },
-        { "text": "1 EL Mehl" },
-        { "text": "3 EL Rapsöl" },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "Salz", "notForBaby": true }
+        {
+          "text": "500 g Süßkartoffeln",
+          "use": "suesskartoffel",
+          "amount": 500
+        },
+        {
+          "text": "200 g Möhren",
+          "use": "moehren",
+          "amount": 200
+        },
+        {
+          "text": "250 g rote Linsen",
+          "use": "linsen",
+          "amount": 250
+        },
+        {
+          "text": "1 Orange",
+          "use": "orange",
+          "amount": 1
+        },
+        {
+          "text": "2 Zwiebeln"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL Kreuzkümmel, 1 TL Paprikapulver"
+        },
+        {
+          "text": "1 EL Mehl"
+        },
+        {
+          "text": "3 EL Rapsöl"
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "1 Zwiebel und Knoblauch würfeln, Süßkartoffeln und Möhren schälen und klein schneiden.",
@@ -73,21 +272,55 @@
       ],
       "babyAfterStep": 2,
       "baby": "Dal vor dem Salzen abnehmen und leicht zerdrücken – es ist mild und sämig. Ein Spritzer Orangensaft ist in Ordnung.",
-      "kniff": "Orange statt Zitrone: Die Säure macht das Dal frisch, die Süße passt zu Süßkartoffel und Möhre. Knusprige Zwiebeln geben dem weichen Dal Biss – das ist Textur-Kontrast."
+      "kniff": "Orange statt Zitrone: Die Säure macht das Dal frisch, die Süße passt zu Süßkartoffel und Möhre. Knusprige Zwiebeln geben dem weichen Dal Biss – das ist Textur-Kontrast.",
+      "allergens": [
+        "gluten"
+      ]
     },
     {
-      "id": "feb_w4_3", "day": 3, "label": "Alltag", "type": "veggie", "time": 20,
+      "id": "feb_w4_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 20,
       "title": "Tagliatelle mit Champignon-Rahm & Zitrone",
       "ingredients": [
-        { "text": "300 g Tagliatelle", "use": "nudeln", "amount": 300 },
-        { "text": "250 g Champignons", "use": "pilze", "amount": 250 },
-        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 Zwiebel" },
-        { "text": "1 Knoblauchzehe" },
-        { "text": "1 EL Butter" },
-        { "text": "1 TL getrockneter Thymian" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "300 g Tagliatelle",
+          "use": "nudeln",
+          "amount": 300
+        },
+        {
+          "text": "250 g Champignons",
+          "use": "pilze",
+          "amount": 250
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 EL Butter"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Nudeln in ungesalzenem Wasser kochen.",
@@ -97,21 +330,56 @@
       ],
       "babyAfterStep": 3,
       "baby": "Nudeln mit Pilzrahm vor dem Würzen abnehmen, Pilze klein hacken und Nudeln kurz schneiden.",
-      "kniff": "Erst trocken anbraten, dann Fett: So bräunen die Pilze, statt im eigenen Saft zu kochen. Zitrone zum Schluss macht die Rahmsauce leicht."
+      "kniff": "Erst trocken anbraten, dann Fett: So bräunen die Pilze, statt im eigenen Saft zu kochen. Zitrone zum Schluss macht die Rahmsauce leicht.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     },
     {
-      "id": "feb_w4_4", "day": 4, "label": "Highlight", "type": "fleisch", "time": 45,
+      "id": "feb_w4_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "fleisch",
+      "time": 45,
       "title": "Knuspriges Paprika-Hähnchen mit Ofenmöhren & Süßkartoffel-Stampf",
       "ingredients": [
-        { "text": "400 g Hähnchenbrust (aufgetaut)", "use": "haehnchen", "amount": 400 },
-        { "text": "600 g Möhren", "use": "moehren", "amount": 600 },
-        { "text": "500 g Süßkartoffeln", "use": "suesskartoffel", "amount": 500 },
-        { "text": "60 g Paniermehl", "use": "paniermehl", "amount": 60 },
-        { "text": "1 Ei" },
-        { "text": "2 TL Paprikapulver" },
-        { "text": "2 EL Butter" },
-        { "text": "4 EL Rapsöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "400 g Hähnchenbrust (aufgetaut)",
+          "use": "haehnchen",
+          "amount": 400
+        },
+        {
+          "text": "600 g Möhren",
+          "use": "moehren",
+          "amount": 600
+        },
+        {
+          "text": "500 g Süßkartoffeln",
+          "use": "suesskartoffel",
+          "amount": 500
+        },
+        {
+          "text": "60 g Paniermehl",
+          "use": "paniermehl",
+          "amount": 60
+        },
+        {
+          "text": "1 Ei"
+        },
+        {
+          "text": "2 TL Paprikapulver"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "4 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Möhren schälen, längs vierteln, mit 2 EL Öl auf ein Blech geben und 30 Min. rösten.",
@@ -121,21 +389,62 @@
       ],
       "babyAfterStep": 2,
       "baby": "Ungesalzenen Süßkartoffelstampf und weiche Möhrenstifte geben. Hähnchen ohne Panade fein schneiden.",
-      "kniff": "Panieren ohne Pfanne: Auf einem Gitter im Ofen wird die Panade rundum knusprig, weil heiße Luft auch unten hinkommt. Paprika im Paniermehl sorgt für Farbe und Würze. Das Hähnchen bleibt saftig, weil die Panade es schützt."
+      "kniff": "Panieren ohne Pfanne: Auf einem Gitter im Ofen wird die Panade rundum knusprig, weil heiße Luft auch unten hinkommt. Paprika im Paniermehl sorgt für Farbe und Würze. Das Hähnchen bleibt saftig, weil die Panade es schützt.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei"
+      ]
     },
     {
-      "id": "feb_w4_5", "day": 5, "label": "Reste-Fest", "type": "veggie", "time": 35,
+      "id": "feb_w4_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
       "title": "Lauwarmer Linsen-Kartoffel-Gemüsesalat mit Zitrone",
       "ingredients": [
-        { "text": "150 g Berglinsen", "use": "berglinsen", "amount": 150 },
-        { "text": "500 g Kartoffeln", "use": "kartoffeln", "amount": 500 },
-        { "text": "Blumenkohl-Rest (ca. 300 g)", "use": "blumenkohl", "amount": 0.3 },
-        { "text": "200 g Brokkoli", "use": "brokkoli", "amount": 200 },
-        { "text": "200 g Möhren", "use": "moehren", "amount": 200 },
-        { "text": "½ Bio-Zitrone", "use": "zitrone", "amount": 0.5 },
-        { "text": "1 TL Senf", "notForBaby": true },
-        { "text": "4 EL Olivenöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "150 g Berglinsen",
+          "use": "berglinsen",
+          "amount": 150
+        },
+        {
+          "text": "500 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 500
+        },
+        {
+          "text": "Blumenkohl-Rest (ca. 300 g)",
+          "use": "blumenkohl",
+          "amount": 0.3
+        },
+        {
+          "text": "200 g Brokkoli",
+          "use": "brokkoli",
+          "amount": 200
+        },
+        {
+          "text": "200 g Möhren",
+          "use": "moehren",
+          "amount": 200
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 TL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Linsen in 500 ml Wasser 25 Min. bissfest kochen. Kartoffeln mit Schale in Wasser 20 Min. garen.",
@@ -145,7 +454,10 @@
       ],
       "babyAfterStep": 2,
       "baby": "Weiche Kartoffel-, Möhren- und Blumenkohlstücke mit Linsen ohne Dressing geben – mit etwas Olivenöl beträufeln.",
-      "kniff": "Warm anmachen: Lauwarme Kartoffeln und Linsen nehmen das Dressing viel besser auf als kalte. Ein Teelöffel Senf hält Öl und Zitronensaft als Emulsion zusammen."
+      "kniff": "Warm anmachen: Lauwarme Kartoffeln und Linsen nehmen das Dressing viel besser auf als kalte. Ein Teelöffel Senf hält Öl und Zitronensaft als Emulsion zusammen.",
+      "allergens": [
+        "senf"
+      ]
     }
   ]
 }

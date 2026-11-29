@@ -1,0 +1,460 @@
+{
+  "id": "mar_w2",
+  "month": "März",
+  "monthNum": 3,
+  "week": 2,
+  "title": "Blumenkohl, Rote Bete & Kichererbsen",
+  "intro": "Orientalische Woche: Tandoori-Hähnchen am ersten Tag, danach viel Gemüse mit Joghurt, Zitrone und Kichererbsen.",
+  "shopping": [
+    {
+      "id": "blumenkohl",
+      "name": "Blumenkohl",
+      "qty": "1 Kopf",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "rotebete",
+      "name": "Rote Bete, vorgekocht",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "feldsalat",
+      "name": "Feldsalat",
+      "qty": "150 g",
+      "amount": 150,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitrone",
+      "name": "Bio-Zitronen",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "joghurt",
+      "name": "Naturjoghurt 3,5 %",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrustfilet",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 4.99,
+      "section": "Fleisch & Fisch",
+      "veggie": {
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
+        "section": "Kühlregal",
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, wie das Hähnchen in Streifen oder Stücke schneiden und rundum knusprig braten (ca. 8 Min.). Bei Ofengerichten die letzten 20 Min. mitbacken."
+      }
+    },
+    {
+      "id": "fladenbrot",
+      "name": "Fladenbrot",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Brot & Backwaren"
+    },
+    {
+      "id": "kichererbsen",
+      "name": "Kichererbsen",
+      "qty": "2 Dosen (je 400 g)",
+      "amount": 2,
+      "unit": "Dosen",
+      "price": 1.58,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "pantry": [
+    {
+      "id": "reis",
+      "name": "Basmatireis",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "couscous",
+      "name": "Couscous",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "walnuss",
+      "name": "Walnusskerne",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "passiert",
+      "name": "Passierte Tomaten",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.69,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "tahini",
+      "name": "Tahini (Sesammus)",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 2.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "nudeln",
+      "name": "Nudeln (z. B. Penne oder Fusilli)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    }
+  ],
+  "meals": [
+    {
+      "id": "mar_w2_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 40,
+      "title": "Tandoori-Hähnchen mit Ofen-Blumenkohl, Joghurt & Reis",
+      "ingredients": [
+        {
+          "text": "400 g Hähnchenbrust",
+          "use": "haehnchen",
+          "amount": 400
+        },
+        {
+          "text": "600 g Blumenkohl",
+          "use": "blumenkohl",
+          "amount": 0.6
+        },
+        {
+          "text": "150 g Joghurt",
+          "use": "joghurt",
+          "amount": 150
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "2 TL Paprikapulver, 1 TL Kreuzkümmel"
+        },
+        {
+          "text": "3 EL Rapsöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Hähnchen in große Stücke schneiden und mit 100 g Joghurt, Paprika, Kreuzkümmel, geriebenem Knoblauch und Zitronensaft mischen. 15 Min. marinieren.",
+        "Ofen auf 220 °C vorheizen. Blumenkohl in Röschen teilen, mit 2 EL Öl auf einem Blech verteilen und 10 Min. rösten. Reis in 500 ml Wasser quellen lassen.",
+        "Hähnchen mit auf das Blech legen und alles 15 Min. weitergaren, bis das Fleisch durchgegart ist und Röstränder hat.",
+        "Salzen und mit Reis und restlichem Joghurt servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Hähnchen, Blumenkohl und Reis vor dem Salzen abnehmen. Die Joghurt-Marinade ist mild, Fleisch fein schneiden.",
+      "kniff": "Joghurt macht Fleisch zart: Die Milchsäure lockert die Fasern, ohne sie zäh zu machen wie starke Säure. In Indien wird so mariniert – im Tandoor-Ofen, bei uns tut’s die höchste Ofenstufe.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "mar_w2_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
+      "title": "Warmer Rote-Bete-Couscous mit Feldsalat, Walnüssen & Ei",
+      "ingredients": [
+        {
+          "text": "250 g Rote Bete",
+          "use": "rotebete",
+          "amount": 250
+        },
+        {
+          "text": "75 g Feldsalat",
+          "notForBaby": true,
+          "use": "feldsalat",
+          "amount": 75
+        },
+        {
+          "text": "200 g Couscous",
+          "use": "couscous",
+          "amount": 200
+        },
+        {
+          "text": "40 g Walnüsse",
+          "notForBaby": true,
+          "use": "walnuss",
+          "amount": 40
+        },
+        {
+          "text": "3 Eier"
+        },
+        {
+          "text": "3 EL Olivenöl"
+        },
+        {
+          "text": "1 EL Balsamico",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Couscous mit 250 ml kochendem Wasser übergießen und 5 Min. quellen lassen. Eier 8 Min. kochen und abschrecken.",
+        "Rote Bete würfeln und in 1 EL Öl 3 Min. erwärmen. Mit dem Couscous mischen.",
+        "Öl, Balsamico, Salz und Pfeffer verrühren. Walnüsse grob hacken und trocken rösten.",
+        "Feldsalat waschen, mit Couscous und Dressing mischen, Walnüsse und halbierte Eier darauf."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Ungewürzten Bete-Couscous und fein gehacktes Ei geben. Feldsalat und ganze Nüsse weglassen.",
+      "kniff": "Lauwarm schlägt kalt: Warmer Couscous nimmt das Dressing auf, der Feldsalat welkt nur leicht an. Rote Bete färbt alles rosa – darum erst kurz vor dem Servieren mischen, wenn es hübsch bleiben soll.",
+      "allergens": [
+        "gluten",
+        "ei",
+        "nuesse"
+      ]
+    },
+    {
+      "id": "mar_w2_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 30,
+      "title": "Kichererbsen-Tomaten-Eintopf mit Zitronen-Joghurt & Couscous",
+      "ingredients": [
+        {
+          "text": "1 Dose Kichererbsen",
+          "use": "kichererbsen",
+          "amount": 1
+        },
+        {
+          "text": "500 g passierte Tomaten",
+          "use": "passiert",
+          "amount": 500
+        },
+        {
+          "text": "150 g Joghurt",
+          "use": "joghurt",
+          "amount": 150
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "150 g Couscous",
+          "use": "couscous",
+          "amount": 150
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL Kreuzkümmel, 1 TL Paprika"
+        },
+        {
+          "text": "2 EL Olivenöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Zwiebel und Knoblauch würfeln und in Öl 3 Min. dünsten. Gewürze 30 Sek. mitrösten.",
+        "Abgespülte Kichererbsen, Tomaten und 150 ml Wasser zugeben und 15 Min. köcheln. Couscous mit 200 ml kochendem Wasser quellen lassen.",
+        "Ein Drittel der Kichererbsen mit dem Kartoffelstampfer im Topf zerdrücken.",
+        "Salzen. Joghurt mit Zitronenabrieb verrühren und auf den Eintopf geben."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Eintopf vor dem Salzen abnehmen, Kichererbsen gut zerdrücken und mit Couscous und Joghurt mischen.",
+      "kniff": "Andrücken statt pürieren: Zerdrückte Kichererbsen binden den Eintopf, die ganzen geben Biss. Der kalte Zitronen-Joghurt obenauf ist der Kontrast zum warmen, würzigen Eintopf.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "mar_w2_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "veggie",
+      "time": 45,
+      "title": "Blumenkohl-Steaks mit Hummus, Knusper-Kichererbsen & Fladenbrot",
+      "ingredients": [
+        {
+          "text": "400 g Blumenkohl (Rest)",
+          "use": "blumenkohl",
+          "amount": 0.4
+        },
+        {
+          "text": "1 Dose Kichererbsen",
+          "use": "kichererbsen",
+          "amount": 1
+        },
+        {
+          "text": "200 g Joghurt",
+          "use": "joghurt",
+          "amount": 200
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "2 EL Tahini (40 g)",
+          "use": "tahini",
+          "amount": 40
+        },
+        {
+          "text": "1 Fladenbrot",
+          "use": "fladenbrot",
+          "amount": 1
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C vorheizen. Blumenkohl in 2 cm dicke Scheiben schneiden (Reste als Röschen mitbacken), mit 2 EL Öl bepinseln und 25 Min. rösten, nach der Hälfte wenden.",
+        "Die Hälfte der Kichererbsen trocken tupfen, mit 1 EL Öl und Paprika mischen und 20 Min. mitrösten.",
+        "Restliche Kichererbsen mit Tahini, Knoblauch, Zitronensaft, 3 EL Wasser und 1 EL Öl fein pürieren.",
+        "Hummus salzen, Blumenkohl salzen. Hummus auf die Teller streichen, Steaks darauf, mit Knusper-Kichererbsen und Joghurt toppen. Fladenbrot kurz im Ofen aufbacken."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Weiche Blumenkohlröschen ungesalzen mit ungesalzenem Hummus und Joghurt zum Dippen. Keine knusprigen Kichererbsen.",
+      "kniff": "Blumenkohl-Steak: Durch den Strunk geschnitten, halten die Scheiben zusammen und bräunen wie Fleisch. Hummus wird seidig, wenn er lange püriert wird und etwas Wasser bekommt.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "sesam"
+      ]
+    },
+    {
+      "id": "mar_w2_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 25,
+      "title": "Rote-Bete-Walnuss-Pasta mit Feldsalat",
+      "ingredients": [
+        {
+          "text": "300 g Nudeln",
+          "use": "nudeln",
+          "amount": 300
+        },
+        {
+          "text": "250 g Rote Bete",
+          "use": "rotebete",
+          "amount": 250
+        },
+        {
+          "text": "30 g Walnüsse",
+          "use": "walnuss",
+          "amount": 30
+        },
+        {
+          "text": "75 g Feldsalat",
+          "notForBaby": true,
+          "use": "feldsalat",
+          "amount": 75
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Nudeln in ungesalzenem Wasser kochen, eine Tasse Kochwasser abschöpfen.",
+        "Rote Bete mit gerösteten Walnüssen, Knoblauch, Öl, Zitronensaft und 4 EL Nudelwasser fein pürieren.",
+        "Nudeln mit der pinken Sauce mischen.",
+        "Salzen und pfeffern und mit Feldsalat servieren."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Nudeln mit der ungesalzenen Sauce abnehmen – die Nüsse sind fein püriert und damit sicher.",
+      "kniff": "Gemüse-Pesto: Gekochte Rote Bete wird mit Nüssen und Öl zu einer cremigen, knallpinken Sauce. Kinder lieben die Farbe. Mit Nudelwasser bekommt die Sauce die richtige Konsistenz.",
+      "allergens": [
+        "gluten",
+        "nuesse"
+      ]
+    }
+  ]
+}

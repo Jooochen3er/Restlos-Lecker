@@ -6,35 +6,161 @@
   "title": "Festtage: Ofenhähnchen, Rosenkohl & Orange",
   "intro": "Feiertagswoche mit einem ganzen Ofenhähnchen als Festessen. Es kommt tiefgekühlt nach Hause und taut ab Tag 2 im Kühlschrank auf. Die anderen Tage sind entspannt und günstig.",
   "shopping": [
-    { "id": "pilze", "name": "Braune Champignons", "qty": "400 g", "amount": 400, "unit": "g", "price": 2.49, "section": "Obst & Gemüse" },
-    { "id": "rosenkohl", "name": "Rosenkohl", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 3.49, "section": "Obst & Gemüse" },
-    { "id": "suesskartoffel", "name": "Süßkartoffeln", "qty": "1 kg", "amount": 1000, "unit": "g", "price": 2.49, "section": "Obst & Gemüse" },
-    { "id": "kartoffeln", "name": "Kartoffeln, festkochend", "qty": "2 kg", "amount": 2000, "unit": "g", "price": 2.49, "section": "Obst & Gemüse" },
-    { "id": "orangen", "name": "Orangen (unbehandelt)", "qty": "3 Stück", "amount": 3, "unit": "Stück", "price": 1.49, "section": "Obst & Gemüse" },
-    { "id": "schmand", "name": "Schmand", "qty": "200 g", "amount": 200, "unit": "g", "price": 0.89, "section": "Kühlregal" },
-    { "id": "haehnchen", "name": "Ganzes Hähnchen (TK)", "qty": "1 Stück (ca. 1,2 kg)", "amount": 1, "unit": "Stück", "price": 5.49, "section": "Tiefkühl", "store": "Tiefgekühlt lassen. An Tag 2 abends in einer Schale in den Kühlschrank legen – es braucht gut 36 Stunden zum Auftauen." }
+    {
+      "id": "pilze",
+      "name": "Braune Champignons",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "rosenkohl",
+      "name": "Rosenkohl",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 3.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "suesskartoffel",
+      "name": "Süßkartoffeln",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "2 kg",
+      "amount": 2000,
+      "unit": "g",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "orangen",
+      "name": "Orangen (unbehandelt)",
+      "qty": "3 Stück",
+      "amount": 3,
+      "unit": "Stück",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "schmand",
+      "name": "Schmand",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 0.89,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "haehnchen",
+      "name": "Ganzes Hähnchen (TK)",
+      "qty": "1 Stück (ca. 1,2 kg)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 5.49,
+      "section": "Tiefkühl",
+      "store": "Tiefgekühlt lassen. An Tag 2 abends in einer Schale in den Kühlschrank legen – es braucht gut 36 Stunden zum Auftauen.",
+      "veggie": {
+        "name": "Blumenkohl",
+        "qty": "1 großer Kopf",
+        "price": 2.49,
+        "section": "Obst & Gemüse",
+        "hint": "Statt des Hähnchens einen ganzen Blumenkohl 8 Min. in Wasser vorgaren, mit der Orangenbutter bestreichen und 45 Min. im Ofen goldbraun rösten. Die Reste kommen an Tag 5 in den Hash."
+      }
+    }
   ],
   "pantry": [
-    { "id": "nudeln", "name": "Bandnudeln", "qty": "500 g", "amount": 500, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" },
-    { "id": "gurken", "name": "Gewürzgurken (Glas)", "qty": "1 Glas (360 g)", "amount": 360, "unit": "g", "price": 1.29, "section": "Trockenware & Konserven" },
-    { "id": "walnuss", "name": "Walnusskerne", "qty": "100 g", "amount": 100, "unit": "g", "price": 1.99, "section": "Trockenware & Konserven" }
+    {
+      "id": "nudeln",
+      "name": "Bandnudeln",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "gurken",
+      "name": "Gewürzgurken (Glas)",
+      "qty": "1 Glas (360 g)",
+      "amount": 360,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "walnuss",
+      "name": "Walnusskerne",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    }
   ],
   "meals": [
     {
-      "id": "dez_w4_1", "day": 1, "label": "Alltag", "type": "veggie", "time": 25,
+      "id": "dez_w4_1",
+      "day": 1,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
       "title": "Pilz-Stroganoff mit Paprika, Gewürzgurke & Bandnudeln",
       "ingredients": [
-        { "text": "400 g braune Champignons", "use": "pilze", "amount": 400 },
-        { "text": "300 g Bandnudeln", "use": "nudeln", "amount": 300 },
-        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
-        { "text": "2 Gewürzgurken (60 g)", "use": "gurken", "amount": 60, "notForBaby": true },
-        { "text": "1 Zwiebel" },
-        { "text": "1 EL Tomatenmark" },
-        { "text": "2 TL Paprikapulver" },
-        { "text": "1 TL Senf", "notForBaby": true },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "2 EL Rapsöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "400 g braune Champignons",
+          "use": "pilze",
+          "amount": 400
+        },
+        {
+          "text": "300 g Bandnudeln",
+          "use": "nudeln",
+          "amount": 300
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "2 Gewürzgurken (60 g)",
+          "use": "gurken",
+          "amount": 60,
+          "notForBaby": true
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 EL Tomatenmark"
+        },
+        {
+          "text": "2 TL Paprikapulver"
+        },
+        {
+          "text": "1 TL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Nudeln in ungesalzenem Wasser kochen. Pilze in dicke Scheiben schneiden, Zwiebel in Streifen, Gurken in feine Stifte.",
@@ -44,20 +170,55 @@
       ],
       "babyAfterStep": 3,
       "baby": "Nudeln mit der Pilzsauce abnehmen, bevor Senf, Brühe und Gurken kommen. Pilze klein schneiden.",
-      "kniff": "Pilze in Portionen braten: In einer vollen Pfanne lassen sie Wasser und kochen grau. Bei wenig Pilzen und viel Hitze verdampft das Wasser sofort, und sie bräunen. Die Gewürzgurke bringt die typische säuerliche Frische eines Stroganoffs."
+      "kniff": "Pilze in Portionen braten: In einer vollen Pfanne lassen sie Wasser und kochen grau. Bei wenig Pilzen und viel Hitze verdampft das Wasser sofort, und sie bräunen. Die Gewürzgurke bringt die typische säuerliche Frische eines Stroganoffs.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "senf"
+      ]
     },
     {
-      "id": "dez_w4_2", "day": 2, "label": "Alltag", "type": "veggie", "time": 35,
+      "id": "dez_w4_2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
       "title": "Orangen-Rosenkohl auf Süßkartoffelpüree mit Walnussbutter",
       "ingredients": [
-        { "text": "700 g Süßkartoffeln", "use": "suesskartoffel", "amount": 700 },
-        { "text": "400 g Rosenkohl", "use": "rosenkohl", "amount": 400 },
-        { "text": "1 Orange", "use": "orangen", "amount": 1 },
-        { "text": "40 g Walnüsse", "use": "walnuss", "amount": 40, "notForBaby": true },
-        { "text": "3 EL Butter" },
-        { "text": "1 Prise Muskat" },
-        { "text": "3 Eier (optional als Spiegelei)" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "700 g Süßkartoffeln",
+          "use": "suesskartoffel",
+          "amount": 700
+        },
+        {
+          "text": "400 g Rosenkohl",
+          "use": "rosenkohl",
+          "amount": 400
+        },
+        {
+          "text": "1 Orange",
+          "use": "orangen",
+          "amount": 1
+        },
+        {
+          "text": "40 g Walnüsse",
+          "use": "walnuss",
+          "amount": 40,
+          "notForBaby": true
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "3 Eier (optional als Spiegelei)"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Süßkartoffeln schälen, würfeln und in Wasser 12–15 Min. weich kochen. Abgießen und mit 1 EL Butter und Muskat fein stampfen.",
@@ -67,21 +228,58 @@
       ],
       "babyAfterStep": 3,
       "baby": "Ungesalzenes Süßkartoffelpüree mit weichen, klein geschnittenen Rosenkohlhälften geben. Walnüsse nur fein gemahlen.",
-      "kniff": "Rosenkohl auf der Schnittfläche bräunen: Dabei entstehen süße Röstaromen, die das Bittere ausgleichen. Erst danach mit Deckel weich dünsten. Der Orangensaft kocht zu einer Glasur ein und passt perfekt zur Süßkartoffel."
+      "kniff": "Rosenkohl auf der Schnittfläche bräunen: Dabei entstehen süße Röstaromen, die das Bittere ausgleichen. Erst danach mit Deckel weich dünsten. Der Orangensaft kocht zu einer Glasur ein und passt perfekt zur Süßkartoffel.",
+      "allergens": [
+        "milch",
+        "ei",
+        "nuesse"
+      ]
     },
     {
-      "id": "dez_w4_3", "day": 3, "label": "Alltag", "type": "veggie", "time": 35,
+      "id": "dez_w4_3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
       "title": "Warmer Kartoffelsalat mit Gurke, Schmand-Senf & Ei",
       "ingredients": [
-        { "text": "800 g Kartoffeln", "use": "kartoffeln", "amount": 800 },
-        { "text": "4 Gewürzgurken (150 g) + 4 EL Gurkenwasser", "use": "gurken", "amount": 150, "notForBaby": true },
-        { "text": "100 g Schmand", "use": "schmand", "amount": 100 },
-        { "text": "4 Eier" },
-        { "text": "1 Zwiebel" },
-        { "text": "1 EL Senf", "notForBaby": true },
-        { "text": "1 TL Gemüsebrühe", "notForBaby": true },
-        { "text": "2 EL Rapsöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "800 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 800
+        },
+        {
+          "text": "4 Gewürzgurken (150 g) + 4 EL Gurkenwasser",
+          "use": "gurken",
+          "amount": 150,
+          "notForBaby": true
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "4 Eier"
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 EL Senf",
+          "notForBaby": true
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
+        },
+        {
+          "text": "2 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Kartoffeln mit Schale in Wasser 20 Min. kochen. Eier in 10 Min. hart kochen und abschrecken.",
@@ -91,22 +289,60 @@
       ],
       "babyAfterStep": 2,
       "baby": "Ein paar warme, ungewürzte Kartoffelscheiben mit einem Klecks Schmand und fein gehacktem, hart gekochtem Ei abnehmen.",
-      "kniff": "Kartoffeln warm marinieren: Warme Kartoffeln saugen die heiße Brühe auf und werden „schlotzig“, so heißt das in Schwaben. Kalte Kartoffeln nehmen kaum noch Flüssigkeit auf, und der Salat wird trocken."
+      "kniff": "Kartoffeln warm marinieren: Warme Kartoffeln saugen die heiße Brühe auf und werden „schlotzig“, so heißt das in Schwaben. Kalte Kartoffeln nehmen kaum noch Flüssigkeit auf, und der Salat wird trocken.",
+      "allergens": [
+        "milch",
+        "ei",
+        "senf"
+      ]
     },
     {
-      "id": "dez_w4_4", "day": 4, "label": "Highlight", "type": "fleisch", "time": 100,
+      "id": "dez_w4_4",
+      "day": 4,
+      "label": "Highlight",
+      "type": "fleisch",
+      "time": 100,
       "title": "Festtags-Ofenhähnchen mit Orangenbutter, Rosenkohl & Röstkartoffeln",
       "ingredients": [
-        { "text": "1 ganzes Hähnchen (ca. 1,2 kg, aufgetaut)", "use": "haehnchen", "amount": 1 },
-        { "text": "800 g Kartoffeln", "use": "kartoffeln", "amount": 800 },
-        { "text": "400 g Rosenkohl", "use": "rosenkohl", "amount": 400 },
-        { "text": "1½ Orangen", "use": "orangen", "amount": 1.5 },
-        { "text": "4 EL weiche Butter" },
-        { "text": "2 Knoblauchzehen" },
-        { "text": "1 TL getrockneter Thymian" },
-        { "text": "3 EL Rapsöl" },
-        { "text": "1 TL Mehl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "1 ganzes Hähnchen (ca. 1,2 kg, aufgetaut)",
+          "use": "haehnchen",
+          "amount": 1
+        },
+        {
+          "text": "800 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 800
+        },
+        {
+          "text": "400 g Rosenkohl",
+          "use": "rosenkohl",
+          "amount": 400
+        },
+        {
+          "text": "1½ Orangen",
+          "use": "orangen",
+          "amount": 1.5
+        },
+        {
+          "text": "4 EL weiche Butter"
+        },
+        {
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 TL getrockneter Thymian"
+        },
+        {
+          "text": "3 EL Rapsöl"
+        },
+        {
+          "text": "1 TL Mehl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Hähnchen innen und außen trocken tupfen. Butter mit Orangenabrieb, gehacktem Knoblauch und Thymian verkneten und vorsichtig unter die Brusthaut schieben. Die ausgepresste Orangenhälfte in den Bauch legen.",
@@ -117,23 +353,65 @@
       ],
       "babyAfterStep": 2,
       "baby": "Ungesalzene Kartoffel- und Rosenkohlstücke abnehmen. Brustfleisch ohne Haut fein zupfen und mit etwas ungesalzenem Bratensaft befeuchten.",
-      "kniff": "Butter unter die Haut: So würzt sie das Brustfleisch direkt von oben und hält es saftig, während die Haut außen knusprig wird. Das Hähnchen nach dem Braten ruhen lassen, damit sich der Fleischsaft verteilt. Den Bratensaft zur Sauce einkochen – das ist Restaurantküche."
+      "kniff": "Butter unter die Haut: So würzt sie das Brustfleisch direkt von oben und hält es saftig, während die Haut außen knusprig wird. Das Hähnchen nach dem Braten ruhen lassen, damit sich der Fleischsaft verteilt. Den Bratensaft zur Sauce einkochen – das ist Restaurantküche.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
     },
     {
-      "id": "dez_w4_5", "day": 5, "label": "Reste-Fest", "type": "fleisch", "time": 30,
+      "id": "dez_w4_5",
+      "day": 5,
+      "label": "Reste-Fest",
+      "type": "fleisch",
+      "time": 30,
       "title": "Festtags-Hash: Hähnchen, Süßkartoffel, Rosenkohl & Spiegelei",
       "ingredients": [
-        { "text": "Hähnchenreste von Tag 4" },
-        { "text": "400 g Kartoffeln", "use": "kartoffeln", "amount": 400 },
-        { "text": "300 g Süßkartoffeln", "use": "suesskartoffel", "amount": 300 },
-        { "text": "200 g Rosenkohl", "use": "rosenkohl", "amount": 200 },
-        { "text": "½ Orange", "use": "orangen", "amount": 0.5 },
-        { "text": "150 g Gewürzgurken (Rest)", "use": "gurken", "amount": 150, "notForBaby": true },
-        { "text": "3 Eier" },
-        { "text": "1 Zwiebel" },
-        { "text": "1 TL Paprikapulver" },
-        { "text": "3 EL Rapsöl" },
-        { "text": "Salz, Pfeffer", "notForBaby": true }
+        {
+          "text": "Hähnchenreste von Tag 4"
+        },
+        {
+          "text": "400 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 400
+        },
+        {
+          "text": "300 g Süßkartoffeln",
+          "use": "suesskartoffel",
+          "amount": 300
+        },
+        {
+          "text": "200 g Rosenkohl",
+          "use": "rosenkohl",
+          "amount": 200
+        },
+        {
+          "text": "½ Orange",
+          "use": "orangen",
+          "amount": 0.5
+        },
+        {
+          "text": "150 g Gewürzgurken (Rest)",
+          "use": "gurken",
+          "amount": 150,
+          "notForBaby": true
+        },
+        {
+          "text": "3 Eier"
+        },
+        {
+          "text": "1 Zwiebel"
+        },
+        {
+          "text": "1 TL Paprikapulver"
+        },
+        {
+          "text": "3 EL Rapsöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
       ],
       "steps": [
         "Kartoffeln und Süßkartoffeln schälen, in 1 cm große Würfel schneiden und in einer großen Pfanne mit Öl zugedeckt 10 Min. braten.",
@@ -143,7 +421,10 @@
       ],
       "babyAfterStep": 3,
       "baby": "Weiche Würfel, Rosenkohl und gezupftes Hähnchen abnehmen, bevor gesalzen wird. Das Spiegelei fürs Baby von beiden Seiten durchbraten.",
-      "kniff": "Hash ist die klassische Resteküche Amerikas: Gewürfelte Kartoffeln braten in einer Schicht, bis sie Kruste haben, dann kommt alles andere dazu. Säure (Orange, Gurke) macht die gehaltvollen Reste wieder frisch."
+      "kniff": "Hash ist die klassische Resteküche Amerikas: Gewürfelte Kartoffeln braten in einer Schicht, bis sie Kruste haben, dann kommt alles andere dazu. Säure (Orange, Gurke) macht die gehaltvollen Reste wieder frisch.",
+      "allergens": [
+        "ei"
+      ]
     }
   ]
 }
