@@ -1,0 +1,39 @@
+name: Rezepte prüfen und Datenpaket bauen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/plan.json'
+      - 'data/weeks/**'
+      - 'scripts/**'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Datenpaket bauen (data/bundle.json)
+        run: node scripts/build-data.mjs
+      - name: Mengenbilanz, Pflichtfelder und Datenpaket prüfen
+        run: node scripts/validate.mjs
+      - name: Datenpaket speichern, falls es sich geändert hat
+        if: github.event_name != 'pull_request'
+        run: |
+          if git diff --quiet -- data/bundle.json; then
+            echo "Datenpaket unverändert"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/bundle.json
+            git commit -m "Datenpaket automatisch neu gebaut"
+            git push
+          fi
