@@ -3,8 +3,9 @@
   "month": "Januar",
   "monthNum": 1,
   "week": 1,
-  "title": "Wirsing, Pastinake & Umami",
-  "intro": "Neujahrswoche mit viel Röstaroma: knuspriger Tofu, Salbei-Nussbutter und gebratener Chicorée. Der Fisch kommt tiefgekühlt und taut für Tag 4 über Nacht im Kühlschrank auf.",
+  "format": 2,
+  "title": "Wirsing, Pastinake & Salbei",
+  "intro": "Neujahrswoche mit viel Röstaroma: Salbei-Nussbutter, gebratener Chicorée mit Orange und Seelachs auf Pastinaken-Seidenpüree. Der Fisch kommt tiefgekühlt und taut ab Tag 2 im Kühlschrank auf. Der restliche Wirsing wird am Reste-Tag zu Krautfleckerl.",
   "shopping": [
     {
       "id": "wirsing",
@@ -61,15 +62,6 @@
       "section": "Obst & Gemüse"
     },
     {
-      "id": "tofu",
-      "name": "Natur-Tofu",
-      "qty": "400 g",
-      "amount": 400,
-      "unit": "g",
-      "price": 1.99,
-      "section": "Kühlregal"
-    },
-    {
       "id": "gnocchi",
       "name": "Frische Gnocchi",
       "qty": "500 g",
@@ -95,7 +87,7 @@
       "unit": "g",
       "price": 3.49,
       "section": "Tiefkühl",
-      "store": "An Tag 3 abends in den Kühlschrank legen.",
+      "store": "Tiefgekühlt lagern, an Tag 2 abends in den Kühlschrank legen.",
       "tip": "Wer es feiner mag: TK-Kabeljau oder im Winter frischer Skrei.",
       "veggie": {
         "name": "Natur-Tofu",
@@ -110,15 +102,6 @@
     }
   ],
   "pantry": [
-    {
-      "id": "reis",
-      "name": "Basmatireis",
-      "qty": "1 kg",
-      "amount": 1000,
-      "unit": "g",
-      "price": 2.29,
-      "section": "Trockenware & Konserven"
-    },
     {
       "id": "couscous",
       "name": "Couscous",
@@ -140,68 +123,12 @@
   ],
   "meals": [
     {
-      "id": "jan_w1_1",
+      "id": "jan_w1_2",
       "day": 1,
       "label": "Alltag",
       "type": "veggie",
-      "time": 35,
-      "title": "Knuspriger Tofu mit Wirsing, Teriyaki-Glanz & Reis",
-      "ingredients": [
-        {
-          "text": "400 g Natur-Tofu",
-          "use": "tofu",
-          "amount": 400
-        },
-        {
-          "text": "500 g Wirsing (gut die Hälfte)",
-          "use": "wirsing",
-          "amount": 0.6
-        },
-        {
-          "text": "250 g Basmatireis",
-          "use": "reis",
-          "amount": 250
-        },
-        {
-          "text": "2 EL Mehl"
-        },
-        {
-          "text": "1 Knoblauchzehe"
-        },
-        {
-          "text": "3 EL Sojasauce",
-          "notForBaby": true
-        },
-        {
-          "text": "1 EL Honig",
-          "notForBaby": true
-        },
-        {
-          "text": "3 EL Rapsöl"
-        }
-      ],
-      "steps": [
-        "Reis waschen, mit 500 ml Wasser aufkochen und zugedeckt bei kleinster Hitze 12 Min. quellen lassen.",
-        "Tofu in ein Küchentuch wickeln, mit einem Topf beschweren und 10 Min. pressen. In 2 cm große Würfel schneiden, eine Handvoll fürs Baby beiseitelegen, den Rest in Mehl wenden.",
-        "2 EL Öl in einer Pfanne erhitzen und die bemehlten Würfel 8 Min. rundum knusprig braten. Die Baby-Würfel ohne Mehl daneben sanft mitbraten. Herausnehmen.",
-        "Wirsing in Streifen schneiden und mit Knoblauch im restlichen Öl 4–5 Min. braten, bis er weich ist und Röststellen hat.",
-        "Sojasauce, Honig und 2 EL Wasser verrühren, in die Pfanne geben, den knusprigen Tofu zurückgeben und 1 Min. glasieren."
-      ],
-      "babyAfterStep": 4,
-      "baby": "Weiche, ungemehlte Tofuwürfel, Wirsingstreifen und Reis abnehmen, bevor Sojasauce und Honig kommen. Tofu ist ein gutes Eiweiß für Babys.",
-      "kniff": "Tofu pressen: Er besteht zum großen Teil aus Wasser. Wer es herausdrückt, bekommt eine knusprige Kruste statt gedämpfter Würfel. Die dünne Mehlschicht saugt die Glasur auf wie ein Schwamm.",
-      "allergens": [
-        "gluten",
-        "soja"
-      ]
-    },
-    {
-      "id": "jan_w1_2",
-      "day": 2,
-      "label": "Alltag",
-      "type": "veggie",
-      "time": 25,
-      "title": "Pastinaken-Gnocchi in Salbei-Nussbutter",
+      "time": 30,
+      "title": "Pastinaken-Gnocchi mit Wirsing in Salbei-Nussbutter",
       "ingredients": [
         {
           "text": "500 g frische Gnocchi",
@@ -212,6 +139,11 @@
           "text": "400 g Pastinaken",
           "use": "pastinaken",
           "amount": 400
+        },
+        {
+          "text": "400 g Wirsing (gut die Hälfte)",
+          "use": "wirsing",
+          "amount": 0.5
         },
         {
           "text": "1 Bund Salbei",
@@ -230,13 +162,13 @@
         }
       ],
       "steps": [
-        "Pastinaken schälen und in 1 cm große Würfel schneiden. In ungesalzenem Wasser 6 Min. vorgaren, die Gnocchi für die letzten 2 Min. dazugeben. Abgießen und gut abtropfen lassen.",
-        "Öl in einer großen Pfanne erhitzen, Pastinaken und Gnocchi darin 6–8 Min. goldbraun braten.",
+        "Pastinaken schälen und in 1 cm große Würfel schneiden, Wirsing vom Strunk befreien und in feine Streifen schneiden. Pastinaken in ungesalzenem Wasser 6 Min. vorgaren, Wirsing und Gnocchi für die letzten 3 Min. dazugeben. Abgießen und gut abtropfen lassen.",
+        "Öl in einer großen Pfanne erhitzen, Pastinaken, Wirsing und Gnocchi darin 6–8 Min. goldbraun braten.",
         "Butter zugeben. Sobald sie schäumt, die Salbeiblätter darin 1–2 Min. knusprig braten, bis die Butter hellbraun ist und nussig duftet.",
         "Mit Salz und Pfeffer würzen und sofort servieren."
       ],
       "babyAfterStep": 1,
-      "baby": "Ein paar weiche Gnocchi und Pastinakenwürfel direkt nach dem Vorgaren abnehmen – ungesalzen und noch nicht angebraten, perfekt zum Selbergreifen.",
+      "baby": "Ein paar weiche Gnocchi, Pastinakenwürfel und Wirsingstreifen direkt nach dem Vorgaren abnehmen – ungesalzen und noch nicht angebraten, perfekt zum Selbergreifen. Wirsing klein schneiden.",
       "kniff": "Salbei in brauner Butter frittieren: Die Blätter werden knusprig wie Chips und geben ihr Aroma an die Butter ab. Das Vorgaren macht die Pastinaken innen weich, damit sie in der Pfanne nur noch Farbe nehmen müssen.",
       "allergens": [
         "gluten",
@@ -245,7 +177,7 @@
     },
     {
       "id": "jan_w1_3",
-      "day": 3,
+      "day": 2,
       "label": "Alltag",
       "type": "veggie",
       "time": 25,
@@ -303,8 +235,8 @@
     },
     {
       "id": "jan_w1_4",
-      "day": 4,
-      "label": "Highlight",
+      "day": 3,
+      "label": "Alltag",
       "type": "fisch",
       "time": 40,
       "title": "Seelachs auf Pastinaken-Seidenpüree mit Röstpilzen & Orangenbutter",
@@ -364,7 +296,7 @@
     },
     {
       "id": "jan_w1_5",
-      "day": 5,
+      "day": 4,
       "label": "Reste-Fest",
       "type": "veggie",
       "time": 30,

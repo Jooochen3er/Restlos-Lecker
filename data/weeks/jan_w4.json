@@ -3,8 +3,9 @@
   "month": "Januar",
   "monthNum": 1,
   "week": 4,
-  "title": "Wirsing, Süßkartoffel & Kokos",
-  "intro": "Eine Woche mit Textur-Kontrasten: cremig gegen knusprig, warm gegen frisch. Der Wirsing landet im Risotto, im Krautsalat und als Chips auf dem Curry.",
+  "format": 2,
+  "title": "Wirsing, Möhre & Kokos",
+  "intro": "Eine Woche mit Textur-Kontrasten: cremiges Linsen-Curry mit Wirsing-Chips, Gyros mit Krautsalat und apulische Orecchiette mit Knoblauchbröseln. Am Reste-Tag schmort alles Übrige zur Tajine.",
   "shopping": [
     {
       "id": "wirsing",
@@ -18,10 +19,10 @@
     {
       "id": "suesskartoffel",
       "name": "Süßkartoffeln",
-      "qty": "1 kg",
-      "amount": 1000,
+      "qty": "500 g",
+      "amount": 500,
       "unit": "g",
-      "price": 2.49,
+      "price": 1.29,
       "section": "Obst & Gemüse"
     },
     {
@@ -31,15 +32,6 @@
       "amount": 1000,
       "unit": "g",
       "price": 1.29,
-      "section": "Obst & Gemüse"
-    },
-    {
-      "id": "pilze",
-      "name": "Braune Champignons",
-      "qty": "250 g",
-      "amount": 250,
-      "unit": "g",
-      "price": 1.99,
       "section": "Obst & Gemüse"
     },
     {
@@ -86,7 +78,7 @@
       "unit": "g",
       "price": 4.99,
       "section": "Fleisch & Fisch",
-      "store": "Am Einkaufstag einfrieren, an Tag 2 abends in den Kühlschrank legen.",
+      "store": "Am Einkaufstag einfrieren, an Tag 1 abends in den Kühlschrank legen.",
       "veggie": {
         "name": "Natur-Tofu",
         "qty": "400 g",
@@ -119,15 +111,6 @@
   ],
   "pantry": [
     {
-      "id": "risottoreis",
-      "name": "Risottoreis (Arborio)",
-      "qty": "500 g",
-      "amount": 500,
-      "unit": "g",
-      "price": 1.49,
-      "section": "Trockenware & Konserven"
-    },
-    {
       "id": "reis",
       "name": "Basmatireis",
       "qty": "1 kg",
@@ -155,131 +138,87 @@
       "section": "Trockenware & Konserven"
     },
     {
-      "id": "tahini",
-      "name": "Tahini (Sesammus)",
-      "qty": "250 g",
-      "amount": 250,
+      "id": "orecchiette",
+      "name": "Orecchiette",
+      "qty": "500 g",
+      "amount": 500,
       "unit": "g",
-      "price": 2.99,
+      "price": 1.29,
       "section": "Trockenware & Konserven"
     },
     {
-      "id": "walnuss",
-      "name": "Walnusskerne",
-      "qty": "100 g",
-      "amount": 100,
+      "id": "paniermehl",
+      "name": "Paniermehl",
+      "qty": "400 g",
+      "amount": 400,
       "unit": "g",
-      "price": 1.99,
+      "price": 0.79,
       "section": "Trockenware & Konserven"
     }
   ],
   "meals": [
     {
-      "id": "jan_w4_1",
+      "id": "jan_w4_4",
       "day": 1,
       "label": "Alltag",
       "type": "veggie",
       "time": 40,
-      "title": "Cremiges Wirsing-Pilz-Risotto mit gerösteten Walnüssen",
+      "title": "Rotes Linsen-Kokos-Curry mit Ingwer, Limette & Wirsing-Chips",
       "ingredients": [
         {
-          "text": "300 g Risottoreis",
-          "use": "risottoreis",
-          "amount": 300
-        },
-        {
-          "text": "400 g Wirsing (die Hälfte)",
-          "use": "wirsing",
-          "amount": 0.5
-        },
-        {
-          "text": "250 g braune Champignons",
-          "use": "pilze",
+          "text": "250 g rote Linsen",
+          "use": "linsen",
           "amount": 250
         },
         {
-          "text": "40 g Walnüsse",
-          "use": "walnuss",
-          "amount": 40,
-          "notForBaby": true
+          "text": "400 ml Kokosmilch",
+          "use": "kokosmilch",
+          "amount": 400
+        },
+        {
+          "text": "400 g Möhren",
+          "use": "moehren",
+          "amount": 400
+        },
+        {
+          "text": "4 große Wirsingblätter (ca. 160 g)",
+          "use": "wirsing",
+          "amount": 0.2
+        },
+        {
+          "text": "30 g Ingwer",
+          "use": "ingwer",
+          "amount": 30
+        },
+        {
+          "text": "1 Limette",
+          "use": "limette",
+          "amount": 1
+        },
+        {
+          "text": "100 g Joghurt zum Servieren",
+          "use": "joghurt",
+          "amount": 100
+        },
+        {
+          "text": "250 g Basmatireis",
+          "use": "reis",
+          "amount": 250
         },
         {
           "text": "1 Zwiebel"
         },
         {
-          "text": "3 EL Butter"
+          "text": "2 Knoblauchzehen"
         },
         {
-          "text": "1 TL getrockneter Thymian"
+          "text": "1 TL Paprikapulver, 1 TL Kreuzkümmel"
         },
         {
-          "text": "1 EL Gemüsebrühe",
-          "notForBaby": true
+          "text": "1 EL Tomatenmark"
         },
         {
-          "text": "Salz, Pfeffer",
-          "notForBaby": true
-        }
-      ],
-      "steps": [
-        "1 l Wasser erhitzen. Wirsing in feine Streifen, Pilze in Scheiben schneiden, Zwiebel fein würfeln.",
-        "Pilze in einem breiten Topf ohne Fett 4 Min. braun braten und herausnehmen. 1 EL Butter und die Zwiebel in den Topf geben, den Reis 2 Min. glasig mitrösten.",
-        "Schöpfkellenweise heißes Wasser angießen und unter häufigem Rühren 18 Min. garen. Nach 10 Min. Wirsing und Thymian zugeben, am Ende die Pilze.",
-        "Brühe und 2 EL kalte Butter kräftig einrühren und zugedeckt 2 Min. ruhen lassen. Salzen und pfeffern.",
-        "Walnüsse grob hacken, trocken rösten und über das Risotto streuen."
-      ],
-      "babyAfterStep": 3,
-      "baby": "Risotto vor Brühe und Salz abnehmen. Wirsingstreifen und Pilze klein schneiden. Walnüsse nur fein gemahlen darüber.",
-      "kniff": "Risotto braucht keine Sahne, um cremig zu werden: Das ständige Rühren reibt Stärke von der Oberfläche der Körner ab. Am Ende bindet kalte Butter (Mantecatura) alles zu einer cremigen Masse. Fertig ist es, wenn es „all’onda“ fließt – wie eine Welle.",
-      "allergens": [
-        "milch",
-        "nuesse"
-      ]
-    },
-    {
-      "id": "jan_w4_2",
-      "day": 2,
-      "label": "Alltag",
-      "type": "veggie",
-      "time": 40,
-      "title": "Süßkartoffelspalten & Knusper-Kichererbsen vom Blech mit Tahin-Joghurt",
-      "ingredients": [
-        {
-          "text": "600 g Süßkartoffeln",
-          "use": "suesskartoffel",
-          "amount": 600
-        },
-        {
-          "text": "1 Dose Kichererbsen",
-          "use": "kichererbsen",
-          "amount": 1
-        },
-        {
-          "text": "150 g Joghurt",
-          "use": "joghurt",
-          "amount": 150
-        },
-        {
-          "text": "2 EL Tahini (40 g)",
-          "use": "tahini",
-          "amount": 40
-        },
-        {
-          "text": "½ Bio-Zitrone",
-          "use": "zitrone",
-          "amount": 0.5
-        },
-        {
-          "text": "1 TL Kreuzkümmel"
-        },
-        {
-          "text": "1 TL Paprikapulver"
-        },
-        {
-          "text": "1 Knoblauchzehe"
-        },
-        {
-          "text": "3 EL Olivenöl"
+          "text": "2 EL Rapsöl"
         },
         {
           "text": "Salz",
@@ -287,22 +226,21 @@
         }
       ],
       "steps": [
-        "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Süßkartoffeln mit Schale in Spalten schneiden, mit 2 EL Öl und Kreuzkümmel mischen und auf einem Blech verteilen.",
-        "Kichererbsen abgießen, gut trocken tupfen, mit 1 EL Öl und Paprika mischen und dazugeben. Alles 25–30 Min. rösten, bis die Spalten weich und die Kichererbsen knusprig sind.",
-        "Joghurt mit Tahini, Zitronensaft und geriebenem Knoblauch glattrühren.",
-        "Spalten und Kichererbsen salzen und mit dem Tahin-Joghurt servieren."
+        "Ofen auf 150 °C Umluft vorheizen. Wirsingblätter ohne Mittelrippe in Stücke zupfen, mit 1 EL Öl einmassieren und 12–15 Min. knusprig backen. Reis wie gewohnt quellen lassen.",
+        "Zwiebel, Knoblauch und Ingwer fein hacken, Möhren in Scheiben schneiden. In 1 EL Öl 3 Min. anschwitzen, die Gewürze und das Tomatenmark 1 Min. mitrösten.",
+        "Linsen, Kokosmilch und 400 ml Wasser zugeben und 15 Min. köcheln, bis Linsen und Möhren weich sind.",
+        "Mit Salz, Limettensaft und Limettenabrieb abschmecken. Curry mit Reis und einem Klecks Joghurt anrichten, die Wirsing-Chips erst am Tisch darüberstreuen und mit etwas Salz bestreuen."
       ],
       "babyAfterStep": 3,
-      "baby": "Weiche Süßkartoffelspalten ohne Schale als Fingerfood, dazu Tahin-Joghurt zum Dippen. Knusprige Kichererbsen nicht geben, aber zerdrückte weiche sind in Ordnung.",
-      "kniff": "Tahini und Joghurt ergeben zusammen eine Sauce, die zugleich nussig, säuerlich und cremig ist. Wird sie zu dick, einfach etwas Wasser einrühren. Tahini dickt mit Säure erst an, bevor es wieder glatt wird – also weiterrühren.",
+      "baby": "Das Curry ist mild – vor Salz und Limette abnehmen und mit Reis vermischen. Ingwer in dieser Menge ist für Babys unproblematisch. Keine Chips.",
+      "kniff": "Gemüsechips bei niedriger Temperatur: Bei 150 °C trocknen die Blätter, bevor sie verbrennen. Erst am Tisch salzen, sonst ziehen sie Wasser und werden weich. Limette ganz am Ende hebt die schwere Kokosmilch an.",
       "allergens": [
-        "milch",
-        "sesam"
+        "milch"
       ]
     },
     {
       "id": "jan_w4_3",
-      "day": 3,
+      "day": 2,
       "label": "Alltag",
       "type": "fleisch",
       "time": 30,
@@ -370,82 +308,70 @@
       ]
     },
     {
-      "id": "jan_w4_4",
-      "day": 4,
-      "label": "Highlight",
+      "id": "jan_w4_n3",
+      "day": 3,
+      "label": "Alltag",
       "type": "veggie",
-      "time": 40,
-      "title": "Rotes Linsen-Kokos-Curry mit Ingwer, Limette & Wirsing-Chips",
+      "time": 25,
+      "title": "Orecchiette mit Wirsing, Kichererbsen, Zitrone & Knoblauchbröseln",
       "ingredients": [
         {
-          "text": "250 g rote Linsen",
-          "use": "linsen",
-          "amount": 250
+          "text": "300 g Orecchiette",
+          "use": "orecchiette",
+          "amount": 300
         },
         {
-          "text": "400 ml Kokosmilch",
-          "use": "kokosmilch",
-          "amount": 400
-        },
-        {
-          "text": "400 g Möhren",
-          "use": "moehren",
-          "amount": 400
-        },
-        {
-          "text": "4 große Wirsingblätter (ca. 160 g)",
+          "text": "250 g Wirsing",
           "use": "wirsing",
-          "amount": 0.2
+          "amount": 0.3
         },
         {
-          "text": "30 g Ingwer",
-          "use": "ingwer",
-          "amount": 30
-        },
-        {
-          "text": "1 Limette",
-          "use": "limette",
+          "text": "1 Dose Kichererbsen",
+          "use": "kichererbsen",
           "amount": 1
         },
         {
-          "text": "250 g Basmatireis",
-          "use": "reis",
-          "amount": 250
+          "text": "½ Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 0.5
         },
         {
-          "text": "1 Zwiebel"
+          "text": "40 g Paniermehl",
+          "use": "paniermehl",
+          "amount": 40
         },
         {
-          "text": "2 Knoblauchzehen"
+          "text": "3 Knoblauchzehen"
         },
         {
-          "text": "1 TL Paprikapulver, 1 TL Kreuzkümmel"
+          "text": "1 Prise Chiliflocken (nach Geschmack)",
+          "notForBaby": true
         },
         {
-          "text": "1 EL Tomatenmark"
+          "text": "5 EL Olivenöl"
         },
         {
-          "text": "2 EL Rapsöl"
-        },
-        {
-          "text": "Salz",
+          "text": "Salz, Pfeffer",
           "notForBaby": true
         }
       ],
       "steps": [
-        "Ofen auf 150 °C Umluft vorheizen. Wirsingblätter ohne Mittelrippe in Stücke zupfen, mit 1 EL Öl einmassieren und 12–15 Min. knusprig backen. Reis wie gewohnt quellen lassen.",
-        "Zwiebel, Knoblauch und Ingwer fein hacken, Möhren in Scheiben schneiden. In 1 EL Öl 3 Min. anschwitzen, die Gewürze und das Tomatenmark 1 Min. mitrösten.",
-        "Linsen, Kokosmilch und 400 ml Wasser zugeben und 15 Min. köcheln, bis Linsen und Möhren weich sind.",
-        "Mit Salz, Limettensaft und Limettenabrieb abschmecken. Curry mit Reis anrichten, die Wirsing-Chips erst am Tisch darüberstreuen und mit etwas Salz bestreuen."
+        "Wirsing vom Strunk befreien und in feine Streifen schneiden. Kichererbsen abgießen und abspülen.",
+        "Orecchiette in Wasser ohne Salz kochen, den Wirsing die letzten 5 Min. mitkochen, bis er weich ist. Eine Tasse Nudelwasser aufheben und abgießen.",
+        "Inzwischen Paniermehl mit 1 fein gehackten Knoblauchzehe in 2 EL Öl goldbraun rösten, Zitronenabrieb unterheben und in eine Schale geben.",
+        "Restlichen Knoblauch in Scheiben in 3 EL Öl sanft anschwitzen und die Kichererbsen 3 Min. mitbraten. Nudeln, Wirsing und einen Schuss Nudelwasser zugeben und schwenken, bis alles glänzt.",
+        "Mit Zitronensaft, Salz, Pfeffer und nach Geschmack Chili abschmecken und mit den Knoblauchbröseln bestreuen."
       ],
-      "babyAfterStep": 3,
-      "baby": "Das Curry ist mild – vor Salz und Limette abnehmen und mit Reis vermischen. Ingwer in dieser Menge ist für Babys unproblematisch. Keine Chips.",
-      "kniff": "Gemüsechips bei niedriger Temperatur: Bei 150 °C trocknen die Blätter, bevor sie verbrennen. Erst am Tisch salzen, sonst ziehen sie Wasser und werden weich. Limette ganz am Ende hebt die schwere Kokosmilch an.",
-      "allergens": []
+      "babyAfterStep": 4,
+      "baby": "Nudeln, weichen Wirsing und zerdrückte Kichererbsen vor Salz, Chili und Bröseln abnehmen. Orecchiette sind klein und gut zu greifen.",
+      "kniff": "Ein Topf, zwei Zutaten: Der Wirsing gart die letzten Minuten im Nudelwasser mit und wird dabei butterweich. In Apulien heißen die gerösteten Knoblauchbrösel „Parmesan der Armen“ – sie bringen Knusper und Würze ganz ohne Käse. Wasser als Werkzeug, ganz im Sinne von Ruhlman.",
+      "allergens": [
+        "gluten"
+      ]
     },
     {
       "id": "jan_w4_5",
-      "day": 5,
+      "day": 4,
       "label": "Reste-Fest",
       "type": "veggie",
       "time": 35,
@@ -457,7 +383,7 @@
           "amount": 400
         },
         {
-          "text": "300 g Möhren",
+          "text": "300 g Möhren (Rest der Woche)",
           "use": "moehren",
           "amount": 300
         },

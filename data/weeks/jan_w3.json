@@ -3,25 +3,26 @@
   "month": "Januar",
   "monthNum": 1,
   "week": 3,
+  "format": 2,
   "title": "Lachs, Fenchel & Pastinake",
-  "intro": "Omega-3 und Wintergemüse: Der frische Lachs kommt am ersten Tag auf den Tisch, das Hähnchen wird für Tag 4 eingefroren. Fenchel und Pastinaken halten im Gemüsefach die ganze Woche.",
+  "intro": "Omega-3 und Wintergemüse: Lachs am ersten Tag, dann seidige Fenchel-Pastinaken-Nudeln und eine Suppe nach Art der Bouillabaisse. Fenchel und Pastinaken halten im Gemüsefach die ganze Woche.",
   "shopping": [
     {
       "id": "gruenkohl",
       "name": "Grünkohl, geschnitten",
-      "qty": "200 g",
-      "amount": 200,
+      "qty": "150 g",
+      "amount": 150,
       "unit": "g",
-      "price": 1.99,
+      "price": 1.69,
       "section": "Obst & Gemüse"
     },
     {
       "id": "fenchel",
       "name": "Fenchel",
-      "qty": "2 Knollen",
-      "amount": 2,
+      "qty": "3 Knollen",
+      "amount": 3,
       "unit": "Stück",
-      "price": 1.98,
+      "price": 2.97,
       "section": "Obst & Gemüse"
     },
     {
@@ -81,26 +82,6 @@
       }
     },
     {
-      "id": "haehnchen",
-      "name": "Hähnchenbrustfilet",
-      "qty": "400 g",
-      "amount": 400,
-      "unit": "g",
-      "price": 4.99,
-      "section": "Fleisch & Fisch",
-      "store": "Am Einkaufstag einfrieren, an Tag 3 abends in den Kühlschrank legen.",
-      "veggie": {
-        "name": "Natur-Tofu",
-        "qty": "400 g",
-        "price": 1.99,
-        "section": "Kühlregal",
-        "allergens": [
-          "soja"
-        ],
-        "hint": "Tofu 10 Min. pressen, wie das Hähnchen in Streifen oder Stücke schneiden und rundum knusprig braten (ca. 8 Min.). Bei Ofengerichten die letzten 20 Min. mitbacken."
-      }
-    },
-    {
       "id": "weissebohnen",
       "name": "Weiße Bohnen (Dose)",
       "qty": "1 Dose (400 g)",
@@ -108,6 +89,15 @@
       "unit": "Dose",
       "price": 0.79,
       "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "baguette",
+      "name": "Baguette",
+      "qty": "1 Stück (ca. 250 g)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.99,
+      "section": "Brot & Backwaren"
     }
   ],
   "pantry": [
@@ -137,6 +127,15 @@
       "unit": "g",
       "price": 1.99,
       "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "tomatenstueckig",
+      "name": "Stückige Tomaten",
+      "qty": "1 Dose (400 g)",
+      "amount": 400,
+      "unit": "g",
+      "price": 0.69,
+      "section": "Trockenware & Konserven"
     }
   ],
   "meals": [
@@ -154,9 +153,9 @@
           "amount": 400
         },
         {
-          "text": "120 g Grünkohl",
+          "text": "150 g Grünkohl",
           "use": "gruenkohl",
-          "amount": 120
+          "amount": 150
         },
         {
           "text": "250 g Basmatireis",
@@ -197,71 +196,8 @@
       ]
     },
     {
-      "id": "jan_w3_2",
-      "day": 2,
-      "label": "Alltag",
-      "type": "veggie",
-      "time": 30,
-      "title": "Warmes Fenchel-Pastinaken-Gemüse mit Orangen-Dressing, Walnüssen & Ei",
-      "ingredients": [
-        {
-          "text": "1 Fenchelknolle",
-          "use": "fenchel",
-          "amount": 1
-        },
-        {
-          "text": "250 g Pastinaken",
-          "use": "pastinaken",
-          "amount": 250
-        },
-        {
-          "text": "1 Orange",
-          "use": "orangen",
-          "amount": 1
-        },
-        {
-          "text": "40 g Walnüsse",
-          "use": "walnuss",
-          "amount": 40,
-          "notForBaby": true
-        },
-        {
-          "text": "200 g Basmatireis",
-          "use": "reis",
-          "amount": 200
-        },
-        {
-          "text": "3 Eier"
-        },
-        {
-          "text": "1 TL Honig",
-          "notForBaby": true
-        },
-        {
-          "text": "3 EL Olivenöl"
-        },
-        {
-          "text": "Salz, Pfeffer",
-          "notForBaby": true
-        }
-      ],
-      "steps": [
-        "Reis in 400 ml Wasser quellen lassen. Eier 7 Min. wachsweich kochen (fürs Baby eins 10 Min.) und abschrecken.",
-        "Fenchel in dünne Spalten schneiden (das Grün aufheben), Pastinaken schälen und in Stifte schneiden. In 1 EL Öl 8 Min. braten, bis alles weich und leicht gebräunt ist.",
-        "Orangensaft, Honig und 2 EL Öl zu einem Dressing verrühren, salzen und pfeffern. Walnüsse grob hacken und trocken rösten.",
-        "Gemüse mit dem Dressing mischen, auf dem Reis anrichten, mit Walnüssen, Fenchelgrün und halbierten Eiern servieren."
-      ],
-      "babyAfterStep": 2,
-      "baby": "Weiche Fenchel- und Pastinakenstifte ohne Dressing mit Reis und dem hart gekochten Ei geben. Walnüsse nur gemahlen.",
-      "kniff": "Fenchel schmeckt roh stark nach Anis. Gebraten wird er süß und mild. Orangensaft verstärkt diese Süße und rundet die Anisnote ab. Das Fenchelgrün ist ein kostenloses Kraut.",
-      "allergens": [
-        "ei",
-        "nuesse"
-      ]
-    },
-    {
       "id": "jan_w3_3",
-      "day": 3,
+      "day": 2,
       "label": "Alltag",
       "type": "veggie",
       "time": 30,
@@ -317,27 +253,27 @@
       ]
     },
     {
-      "id": "jan_w3_4",
-      "day": 4,
-      "label": "Highlight",
-      "type": "fleisch",
-      "time": 45,
-      "title": "Hähnchenbrust in Senf-Orangen-Pfannensauce auf Pastinaken-Stampf",
+      "id": "jan_w3_n3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 35,
+      "title": "Fenchel-Tomaten-Suppe nach Bouillabaisse-Art mit Orangenschale & Rouille-Brot",
       "ingredients": [
         {
-          "text": "400 g Hähnchenbrust (aufgetaut)",
-          "use": "haehnchen",
-          "amount": 400
+          "text": "1 Fenchelknolle",
+          "use": "fenchel",
+          "amount": 1
         },
         {
-          "text": "550 g Pastinaken (davon 150 g für Tag 5)",
+          "text": "250 g Pastinaken",
           "use": "pastinaken",
-          "amount": 550
+          "amount": 250
         },
         {
-          "text": "100 g Schmand",
-          "use": "schmand",
-          "amount": 100
+          "text": "1 Dose stückige Tomaten (400 g)",
+          "use": "tomatenstueckig",
+          "amount": 400
         },
         {
           "text": "1 Orange",
@@ -345,69 +281,13 @@
           "amount": 1
         },
         {
-          "text": "2 EL Butter"
-        },
-        {
-          "text": "100 ml Milch"
-        },
-        {
-          "text": "1 EL Senf",
-          "notForBaby": true
-        },
-        {
-          "text": "1 TL Gemüsebrühe",
-          "notForBaby": true
-        },
-        {
-          "text": "1 EL Rapsöl"
-        },
-        {
-          "text": "Salz, Pfeffer",
-          "notForBaby": true
-        }
-      ],
-      "steps": [
-        "Pastinaken schälen, in Stücke schneiden und in Wasser 15 Min. weich kochen. Mit Butter und warmer Milch stampfen. Ein Viertel für Tag 5 abfüllen und kühl stellen.",
-        "Hähnchen trocken tupfen und in Öl je Seite 5–6 Min. bei mittlerer Hitze braten, bis es durchgegart ist. Auf einem Teller ruhen lassen.",
-        "Orangensaft in die heiße Pfanne gießen und den Bratsatz lösen. 100 ml Wasser und Schmand zugeben und 2 Min. sämig einkochen.",
-        "Vom Herd nehmen, Senf und Brühe einrühren, salzen und pfeffern. Den Stampf salzen. Hähnchen in Scheiben schneiden und mit der Sauce nappieren (überziehen)."
-      ],
-      "babyAfterStep": 3,
-      "baby": "Ungesalzenen Pastinakenstampf und fein geschnittenes Hähnchen mit etwas Sauce vor Senf und Brühe abnehmen.",
-      "kniff": "Pan Sauce (Pfannensauce): Der braune Bratsatz enthält konzentrierten Geschmack. Er wird mit Flüssigkeit gelöst, mit etwas Fett gebunden und zum Schluss gewürzt. „Nappieren“ heißt, das Fleisch mit der Sauce zu überziehen, statt es darin zu ertränken.",
-      "allergens": [
-        "milch",
-        "senf"
-      ]
-    },
-    {
-      "id": "jan_w3_5",
-      "day": 5,
-      "label": "Reste-Fest",
-      "type": "veggie",
-      "time": 35,
-      "title": "Toskanischer Grünkohl-Bohnen-Topf mit Pastinake & Schmand",
-      "ingredients": [
-        {
-          "text": "1 Dose weiße Bohnen (400 g)",
-          "use": "weissebohnen",
+          "text": "1 Baguette (die Hälfte für Tag 4)",
+          "use": "baguette",
           "amount": 1
         },
         {
-          "text": "80 g Grünkohl",
-          "use": "gruenkohl",
-          "amount": 80
-        },
-        {
-          "text": "Pastinaken-Stampf von Tag 4"
-        },
-        {
-          "text": "100 g Bandnudeln, in Stücke gebrochen",
-          "use": "nudeln",
-          "amount": 100
-        },
-        {
           "text": "100 g Schmand",
+          "notForBaby": true,
           "use": "schmand",
           "amount": 100
         },
@@ -415,16 +295,16 @@
           "text": "1 Zwiebel"
         },
         {
-          "text": "2 Knoblauchzehen"
+          "text": "3 Knoblauchzehen"
         },
         {
-          "text": "1 EL Tomatenmark"
+          "text": "1 TL Paprikapulver"
         },
         {
-          "text": "½ TL getrockneter Thymian"
+          "text": "1 Lorbeerblatt"
         },
         {
-          "text": "2 EL Olivenöl"
+          "text": "3 EL Olivenöl"
         },
         {
           "text": "1 TL Gemüsebrühe",
@@ -436,18 +316,90 @@
         }
       ],
       "steps": [
-        "Zwiebel und Knoblauch fein würfeln und in Olivenöl 5 Min. glasig dünsten. Tomatenmark und Thymian 1 Min. mitrösten.",
-        "Bohnen abgießen und abspülen. Mit dem Pastinaken-Stampf und 900 ml Wasser in den Topf geben und aufkochen.",
-        "Grünkohl fein hacken und mit den Nudelstücken zugeben. 10 Min. leise köcheln, bis die Nudeln weich sind. Ein Drittel der Bohnen am Topfrand zerdrücken und unterrühren.",
-        "Brühe einrühren, 3 Min. weiterköcheln, salzen und pfeffern.",
-        "In tiefe Teller füllen und je einen Klecks Schmand und ein paar Tropfen Olivenöl daraufgeben."
+        "Zwiebel und Fenchel in feine Streifen schneiden (das Grün aufheben), Pastinaken schälen und würfeln, 2 Knoblauchzehen fein hacken. Von der Orange 3 breite Schalenstreifen abschälen.",
+        "Alles in 2 EL Olivenöl 6 Min. dünsten, bis der Fenchel glasig ist. Paprikapulver kurz mitrösten, dann Tomaten, Orangenschale, Lorbeer und 800 ml Wasser zugeben und 18 Min. köcheln, bis das Gemüse weich ist.",
+        "Für die Rouille den Schmand mit der dritten, fein geriebenen Knoblauchzehe, 1 EL Olivenöl und einer Prise Paprika verrühren. Die Hälfte des Baguettes in Scheiben schneiden und in einer trockenen Pfanne rösten.",
+        "Orangenschale und Lorbeer herausnehmen, Orangensaft und Brühe einrühren und mit Salz und Pfeffer abschmecken. Mit Fenchelgrün bestreuen. Brot mit Rouille bestreichen und auf die Suppe legen."
       ],
       "babyAfterStep": 3,
-      "baby": "Vor Brühe und Salz eine kleine Kelle abnehmen und mit der Gabel zerdrücken – Bohnen immer zerquetschen. Einen Löffel Schmand unterrühren, dann wird es mild und cremig.",
-      "kniff": "Ribollita heißt „wieder aufgekocht“: Toskanische Familien strecken Reste mit Bohnen und Kohl. Ein Teil der Bohnen am Topfrand zerdrückt macht den Eintopf ohne Sahne oder Mehl sämig – der Pastinaken-Stampf vom Vortag bindet zusätzlich.",
+      "baby": "Vor Brühe und Salz eine Portion abnehmen und das weiche Gemüse grob zerdrücken. Dazu ein Stück weiches Baguette ohne Rinde zum Tunken – ohne die Knoblauch-Rouille.",
+      "kniff": "Aromen ziehen lassen: In der Bouillabaisse aus Marseille geben Fenchel, Orangenschale und Lorbeer den Duft. Die Schale in breiten Streifen mitkochen und dann herausfischen – so kommt das Aroma ohne Bitterstoffe in die Suppe. Ganz im Sinne von Ruhlmans Grundtechnik „Suppe“: gutes Fundament, Wasser statt Brühe.",
       "allergens": [
         "gluten",
         "milch"
+      ]
+    },
+    {
+      "id": "jan_w3_2",
+      "day": 4,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
+      "title": "Ofen-Fenchel & Pastinake mit weißen Bohnen, Orangen-Dressing & Ei",
+      "ingredients": [
+        {
+          "text": "Baguette-Rest von Tag 3"
+        },
+        {
+          "text": "1 Fenchelknolle",
+          "use": "fenchel",
+          "amount": 1
+        },
+        {
+          "text": "500 g Pastinaken",
+          "use": "pastinaken",
+          "amount": 500
+        },
+        {
+          "text": "1 Dose weiße Bohnen",
+          "use": "weissebohnen",
+          "amount": 1
+        },
+        {
+          "text": "1 Orange",
+          "use": "orangen",
+          "amount": 1
+        },
+        {
+          "text": "100 g Schmand",
+          "use": "schmand",
+          "amount": 100
+        },
+        {
+          "text": "40 g Walnüsse",
+          "notForBaby": true,
+          "use": "walnuss",
+          "amount": 40
+        },
+        {
+          "text": "3 Eier"
+        },
+        {
+          "text": "1 TL Honig",
+          "notForBaby": true
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C vorheizen. Fenchel in Spalten schneiden (das Grün aufheben), Pastinaken schälen und in Stifte schneiden. Mit 2 EL Öl mischen und auf einem Blech 25 Min. rösten. Bohnen abgießen, abspülen und die letzten 5 Min. mit aufs Blech geben.",
+        "Eier 10 Min. hart kochen und abschrecken. Baguette-Rest in Würfel schneiden und die letzten 8 Min. mit aufs Blech legen.",
+        "Orangensaft, Honig und 2 EL Öl zu einem Dressing verrühren, salzen und pfeffern. Walnüsse grob hacken und trocken rösten.",
+        "Gemüse und Bohnen mit dem Dressing mischen, mit Brotwürfeln, Walnüssen, Fenchelgrün, halbierten Eiern und einem Klecks Schmand servieren."
+      ],
+      "babyAfterStep": 2,
+      "baby": "Weiche Fenchel- und Pastinakenstifte, zerdrückte Bohnen und ein klein geschnittenes hart gekochtes Ei, ohne Dressing. Fenchel nur, wenn er sich leicht zerdrücken lässt. Walnüsse nur gemahlen.",
+      "kniff": "Fenchel schmeckt roh stark nach Anis. Gebraten wird er süß und mild. Orangensaft verstärkt diese Süße und rundet die Anisnote ab. Das Fenchelgrün ist ein kostenloses Kraut.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "ei",
+        "nuesse"
       ]
     }
   ]
