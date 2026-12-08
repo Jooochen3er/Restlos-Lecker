@@ -385,3 +385,23 @@ details.base[open] summary .chev { transform: rotate(180deg); }
 }
 
 .prose a { color: var(--heading); text-decoration: underline; }
+
+/* Notizen */
+.notes-box { margin-top: 14px; padding: 14px; border-radius: 14px; border: 1.5px dashed var(--border); background: var(--card); }
+.notes-title { font-weight: 700; font-size: 0.92rem; color: var(--heading); }
+.note-flags { justify-content: flex-start; }
+.note-input { width: 100%; margin-top: 10px; padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--border); background: var(--cream); color: var(--text); font: inherit; font-size: 0.95rem; line-height: 1.45; resize: vertical; min-height: 76px; }
+.note-saved { margin-top: 4px; }
+.badge-note { background: var(--green-100); color: var(--heading); }
+.fav-section { margin: 22px 4px 8px; }
+.fav-section:first-child { margin-top: 4px; }
+.notes-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.notes-head .h2 { margin: 0; }
+.note-excerpt { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin-top: 6px; font-size: 0.9rem; color: var(--text); white-space: pre-line; }
+
+/* Umbau-Kennzeichnung */
+.note-wip { background: var(--chip-bg); border: 1.5px dashed var(--border); color: var(--text); }
+.note-wip strong { display: block; color: var(--heading); }
+.wk.wip { opacity: 0.6; }
+.wk.wip.active, .wk.wip.now { opacity: 1; }
+.sheet-legend { margin: 10px 4px 0; }

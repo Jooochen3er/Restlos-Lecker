@@ -234,5 +234,107 @@
       "title": "Die Pfanne richtig heiß",
       "text": "Röstaromen entstehen erst ab etwa 140 °C. Fleisch, Pilze und Gemüse darum in eine richtig heiße Pfanne geben, nicht zu voll machen und in Ruhe lassen. Wer zu früh rührt oder zu viel auf einmal brät, kocht statt zu braten."
     }
+  ],
+  "ruhlman": [
+    {
+      "id": "denken",
+      "title": "1 · Erst denken, dann kochen",
+      "text": "Bevor der Herd angeht: Rezept einmal ganz lesen, alles bereitstellen, überlegen, was zuerst garen muss. Wer vorher denkt, kocht ruhiger und schneller – und vergisst nicht, die Babyportion rechtzeitig abzunehmen."
+    },
+    {
+      "id": "salz",
+      "title": "2 · Salz",
+      "text": "Salz ist das wichtigste Würzmittel: Es macht Aromen deutlicher, nicht nur salzig. Lieber früh und in kleinen Schritten salzen als am Ende viel. Am Familientisch heißt das: erst die Babyportion abnehmen, dann würzen."
+    },
+    {
+      "id": "wasser",
+      "title": "3 · Wasser",
+      "text": "Wasser ist eine Zutat, kein Notbehelf. Gemüsesuppen schmecken mit Wasser oft klarer als mit Brühe, Nudelwasser bindet Saucen, und Dämpfen gart schonender als Kochen. Wer weiß, wie viel Wasser er braucht, braucht weniger Brühwürfel."
+    },
+    {
+      "id": "zwiebel",
+      "title": "4 · Zwiebel",
+      "text": "Die Zwiebel ist die Grundlage fast jedes herzhaften Gerichts. Glasig gedünstet bringt sie milde Süße, braun gebraten kräftige Röstaromen. Darum lohnt es sich, ihr Zeit zu geben – und immer eine im Haus zu haben."
+    },
+    {
+      "id": "saeure",
+      "title": "5 · Säure",
+      "text": "Säure ist das unterschätzteste Würzmittel. Ein Spritzer Zitrone, Essig oder Joghurt weckt ein flaches Gericht auf. Schmeckt etwas fad, fehlt oft Säure statt Salz – gerade, wenn fürs Baby wenig gesalzen wird."
+    },
+    {
+      "id": "ei",
+      "title": "6 · Ei",
+      "text": "Das Ei kann binden, lockern, stocken und emulgieren. Langsam erwärmt (temperiert) bindet es Suppen und Saucen seidig, zu heiß stockt es zu Flocken. Fürs Baby gilt: Ei immer ganz durchgaren."
+    },
+    {
+      "id": "butter",
+      "title": "7 · Butter",
+      "text": "Butter ist Fett, Wasser und Milcheiweiß zugleich. Kalt in eine heiße Sauce geschwenkt bindet sie cremig, gebräunt wird sie zur nussigen Nussbutter. Wenig Butter, richtig eingesetzt, ersetzt oft Sahne."
+    },
+    {
+      "id": "teig",
+      "title": "8 · Teig",
+      "text": "Teig ist eine Frage des Verhältnisses von Mehl, Flüssigkeit und Fett. Wer die Verhältnisse kennt, braucht kein Rezept mehr – Nudelteig, Pierogi und Brot sind nur Varianten desselben Prinzips."
+    },
+    {
+      "id": "backteig",
+      "title": "9 · Flüssiger Teig",
+      "text": "Pfannkuchen, Waffeln und Ausbackteig sind flüssige Teige aus Mehl, Ei und Milch. Kurz ruhen lassen macht sie geschmeidig. Wer sich ein Verhältnis merkt, kann sie jederzeit ohne Rezept anrühren."
+    },
+    {
+      "id": "zucker",
+      "title": "10 · Zucker",
+      "text": "Zucker ist nicht nur süß, sondern ein Würzmittel: Eine Prise rundet Säure in Tomatensaucen oder scharfe Currys ab. Beim Karamellisieren entstehen neue Aromen – wie bei gebratenen Birnen oder glasierten Möhren."
+    },
+    {
+      "id": "sauce",
+      "title": "11 · Sauce",
+      "text": "Eine Sauce verbindet die Teile eines Gerichts. Am einfachsten entsteht sie aus dem, was ohnehin in der Pfanne ist: Bratensatz mit etwas Wasser lösen, einkochen, mit Butter oder Nudelwasser binden."
+    },
+    {
+      "id": "vinaigrette",
+      "title": "12 · Vinaigrette",
+      "text": "Die einfachste Sauce der Welt: etwa 3 Teile Öl auf 1 Teil Säure, dazu Salz und etwas Senf als Emulgator. Im Schraubglas geschüttelt ist sie in Sekunden fertig und passt zu Salat, Ofengemüse und Getreide."
+    },
+    {
+      "id": "suppe",
+      "title": "13 · Suppe",
+      "text": "Suppe macht aus wenig viel – aus Resten, Knochen und Gemüse. Ein Teil püriert macht sie sämig ohne Sahne, Einlagen wie Nudeln, Pfannkuchenstreifen oder Knusperkichererbsen machen sie zur Mahlzeit."
+    },
+    {
+      "id": "sautieren",
+      "title": "14 · Sautieren",
+      "text": "Sautieren heißt, in heißer Pfanne mit wenig Fett schnell zu braten. Die Pfanne nicht überfüllen und nicht ständig rühren: Erst wenn etwas Farbe hat, wenden. Zu voll gepackt dünstet das Gemüse nur."
+    },
+    {
+      "id": "braten",
+      "title": "15 · Im Ofen braten",
+      "text": "Trockene, heiße Ofenluft bräunt und konzentriert Geschmack. Gemüse in gleich große Stücke schneiden, mit Platz aufs Blech legen und nicht abdecken. Fleisch vorher trocken tupfen, dann wird die Haut knusprig."
+    },
+    {
+      "id": "schmoren",
+      "title": "16 · Schmoren",
+      "text": "Schmoren heißt: erst anbraten, dann mit wenig Flüssigkeit zugedeckt langsam garen. So werden günstige Stücke und festes Gemüse weich und die Sauce entsteht von selbst. Ein Gericht, das man fast allein lassen kann."
+    },
+    {
+      "id": "pochieren",
+      "title": "17 · Pochieren",
+      "text": "Pochieren heißt, sanft in heißer, aber nicht kochender Flüssigkeit zu garen. Hähnchenbrust, Fisch und Eier bleiben so saftig. Das Wasser soll sich nur leicht bewegen, nicht sprudeln."
+    },
+    {
+      "id": "grillen",
+      "title": "18 · Grillen",
+      "text": "Grillen ist starke, direkte Hitze von einer Seite. Im Winter übernimmt das der Ofengrill oder eine sehr heiße Grillpfanne. Wichtig: Grillgut trocken tupfen und nicht zu früh wenden, damit sich eine Kruste bildet."
+    },
+    {
+      "id": "frittieren",
+      "title": "19 · Ausbacken",
+      "text": "Ausbacken in reichlich heißem Fett gart schnell und macht knusprig, ohne fettig zu werden – wenn das Fett heiß genug ist. Für zu Hause reicht oft wenig Fett in der Pfanne, etwa beim Schnitzel, das dabei leicht geschwenkt wird."
+    },
+    {
+      "id": "kuehlen",
+      "title": "20 · Kühlen",
+      "text": "Kühlen ist ein Kochschritt: Gekochtes schnell abkühlen lassen und kalt stellen hält es sicher und frisch – besonders wichtig bei Resten fürs Kind. Manche Gerichte wie Eintöpfe schmecken am nächsten Tag sogar besser."
+    }
   ]
 }

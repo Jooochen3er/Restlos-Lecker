@@ -5,16 +5,18 @@
 'use strict';
 
 const STORE_KEY = 'wochentopf.v2';
-const APP_VERSION = '5.1.1';
+const APP_VERSION = '6.0.0';
 const BASE_PERSONS = 2;
 const TAGS = ['😋 Geschmacks-Hit', '🧘 Entspannt gekocht', '⚡ Ruckzuck fertig', '👶 Baby-Liebling'];
+const NOTE_FLAGS = ['👶 Fürs Baby zu hart', '👶 Fürs Baby zu groß', '🍽️ Menge zu knapp', '🍽️ Menge zu viel', '⏱️ Dauert länger', '🧂 Zu fad', '🌶️ Zu kräftig', '❓ Schritt unklar'];
 const MONTH_LONG = { 1: 'Januar', 2: 'Februar', 3: 'März', 4: 'April', 5: 'Mai', 6: 'Juni', 7: 'Juli', 8: 'August', 9: 'September', 10: 'Oktober', 11: 'November', 12: 'Dezember' };
 const TYPE = { veggie: ['🥕', 'Veggie'], fleisch: ['🥩', 'Fleisch'], fisch: ['🐟', 'Fisch'] };
 const STAGES = {
   'none': { short: 'Baby aus', label: 'Aus' },
   '6-9': { short: 'Baby 6–9 M.', label: 'Baby 6–9 Monate', branch: 'Jetzt die Baby-Portion abnehmen. Ab hier wird gewürzt.', avoid: 'nicht fürs Baby',
     note: 'Für 6–9 Monate: alles sehr weich garen und fein pürieren oder mit der Gabel zerdrücken. Fingerfood nur in weichen, fingerlangen Stücken, die sich zwischen zwei Fingern zerdrücken lassen. Neue Lebensmittel einzeln und nach und nach einführen.' },
-  '10-12': { short: 'Baby 10–12 M.', label: 'Baby 10–12 Monate', branch: 'Jetzt die Baby-Portion abnehmen. Ab hier wird gewürzt.', avoid: 'nicht fürs Baby', note: '' },
+  '10-12': { short: 'Baby 10–12 M.', label: 'Baby 10–12 Monate', branch: 'Jetzt die Baby-Portion abnehmen. Ab hier wird gewürzt.', avoid: 'nicht fürs Baby',
+    note: 'Faustregel: Gemüse fürs Baby so weich garen, dass es sich zwischen Daumen und Zeigefinger zerdrücken lässt. Gemüse „mit Biss“ aus Pfanne oder Wok ist meist noch zu hart – lieber länger garen, klein schneiden oder zerdrücken.' },
   '1-3': { short: 'Kind 1–3 J.', label: 'Kleinkind 1–3 Jahre', branch: 'Jetzt die Kinderportion abnehmen, bevor nachgesalzen wird.', avoid: 'sparsam fürs Kind',
     note: 'Ab 1 Jahr isst das Kind mit – aber wenig gesalzen: die Kinderportion vor dem Nachwürzen abnehmen. Honig ist jetzt erlaubt. Ganze Nüsse sowie harte, runde Stücke (Trauben, Kirschtomaten) bis etwa 4 Jahre klein schneiden oder meiden.' }
 };
@@ -42,7 +44,7 @@ function vibe(p) { try { if (navigator.vibrate) navigator.vibrate(p); } catch (e
 function defaultSettings() { return { persons: 2, babyStage: '10-12', lastStage: '10-12', veggie: false, allergies: [], theme: 'system' }; }
 function defaultState() {
   return { v: 2, selectedWeek: null, selectedFor: null, ratings: {}, cooked: {}, order: {}, steps: {}, checked: {}, pantry: {}, base: {},
-    reminders: {}, learned: {}, settings: defaultSettings() };
+    reminders: {}, learned: {}, notes: {}, settings: defaultSettings() };
 }
 
 function migrateLegacy(s) {
@@ -131,6 +133,8 @@ function weekForDate(d = new Date()) {
 }
 const week = () => weekById[state.selectedWeek] || weeks[0];
 
+const isNewWeek = w => w && w.format === 2;
+function dayLabel(m, w) { return isNewWeek(w) && m.label === 'Reste-Fest' ? '♻️ Reste-Tag' : `Tag ${m.day} · ${m.label}`; }
 function orderedMeals(w) {
   const ids = (state.order[w.id] || []).filter(id => w.meals.some(m => m.id === id));
   w.meals.forEach(m => { if (!ids.includes(m.id)) ids.push(m.id); });
@@ -264,9 +268,10 @@ function renderWeekSheet() {
         const done = w.meals.filter(x => state.cooked[x.id]).length;
         const active = w.id === state.selectedWeek;
         const isNow = nowWeek && w.id === nowWeek.id;
-        return `<button class="wk ${active ? 'active' : ''} ${isNow ? 'now' : ''}" data-week="${w.id}" aria-pressed="${active}"
-          aria-label="${MONTH_LONG[m.num]} Woche ${w.week}: ${esc(w.title)}${isNow ? ' (diese Woche)' : ''}${done ? `, ${done} von 5 gekocht` : ''}">
-          <span class="wk-num">${w.week}</span><span class="wk-dots" aria-hidden="true">${done === 5 ? '✓' : '•'.repeat(done)}</span>
+        const wip = !isNewWeek(w);
+        return `<button class="wk ${active ? 'active' : ''} ${isNow ? 'now' : ''} ${wip ? 'wip' : ''}" data-week="${w.id}" aria-pressed="${active}"
+          aria-label="${MONTH_LONG[m.num]} Woche ${w.week}: ${esc(w.title)}${wip ? ' (im Umbau)' : ''}${isNow ? ' (diese Woche)' : ''}${done ? `, ${done} von ${w.meals.length} gekocht` : ''}">
+          <span class="wk-num">${w.week}</span><span class="wk-dots" aria-hidden="true">${done === w.meals.length ? '✓' : wip && !done ? '🚧' : '•'.repeat(done)}</span>
         </button>`;
       }).join('')}</div>
     </div>`).join('');
@@ -348,6 +353,7 @@ function renderWeekHead() {
     <div class="eyebrow">${esc(w.month)} · Woche ${w.week}${nowWeek && nowWeek.id === w.id ? ' · diese Woche' : ''}</div>
     <h1 class="h1" id="weekTitle">${esc(w.title)}</h1>
     <p class="lead">${esc(w.intro)}</p>
+    ${isNewWeek(w) ? '' : `<div class="note note-wip"><strong>🚧 Diese Woche wird gerade umgebaut</strong>Bald gibt es hier drei neue, schnelle Alltagsrezepte und einen Reste-Tag. Bis dahin könnt ihr die bisherigen Rezepte weiter nutzen.</div>`}
     <div class="week-stats">
       <span class="stat persons" role="group" aria-label="Personen">
         <button data-persons="-1" aria-label="Eine Person weniger">−</button>
@@ -358,7 +364,7 @@ function renderWeekHead() {
       <span class="stat">🌱 mit Bio ca. ${priceSpan(weekCostBio(w))}</span>
       <span class="stat">✓ ${cookedCount} von ${w.meals.length} gekocht</span>
       ${S().veggie ? '<span class="stat stat-veggie">🌱 vegetarisch</span>' : ''}
-      ${affected ? `<span class="stat stat-warn">⚠️ ${affected} von 5 mit euren Allergenen</span>` : ''}
+      ${affected ? `<span class="stat stat-warn">⚠️ ${affected} von ${w.meals.length} mit euren Allergenen</span>` : ''}
     </div>
     ${remindersHTML(w)}`;
 }
@@ -369,6 +375,26 @@ function minutesIn(text) {
   let m;
   while ((m = re.exec(text))) { const v = +(m[2] || m[1]); if (v >= 2 && !out.includes(v)) out.push(v); }
   return out;
+}
+
+/* ---------- Notizen ---------- */
+function noteOf(id) { return state.notes[id] || { text: '', flags: [], at: null }; }
+function hasNote(id) { const n = state.notes[id]; return !!(n && ((n.text || '').trim() || (n.flags || []).length)); }
+function noteDate(iso) { try { return new Date(iso).toLocaleDateString('de-DE', { day: 'numeric', month: 'short', year: 'numeric' }); } catch (e) { return ''; } }
+function setNote(id, patch) {
+  const n = Object.assign(noteOf(id), patch, { at: new Date().toISOString() });
+  if (!(n.text || '').trim() && !(n.flags || []).length) delete state.notes[id]; else state.notes[id] = n;
+}
+function notesHTML(m) {
+  const n = noteOf(m.id);
+  return `
+    <div class="notes-box">
+      <div class="notes-title">📝 Eure Notizen <span class="small">– was würdet ihr beim nächsten Mal anders machen?</span></div>
+      <div class="tags note-flags">${NOTE_FLAGS.map(f => `<button class="tag" data-action="noteflag" data-flag="${esc(f)}" aria-pressed="${(n.flags || []).includes(f)}">${esc(f)}</button>`).join('')}</div>
+      <label class="sr-only" for="note-${m.id}">Notiz zu ${esc(m.title)}</label>
+      <textarea id="note-${m.id}" class="note-input" data-note="${m.id}" rows="3" placeholder="z. B. Möhren fürs Baby 5 Min. länger garen, Sauce war etwas wenig …">${esc(n.text || '')}</textarea>
+      <div class="small note-saved" data-note-saved="${m.id}">${n.at ? 'Gespeichert am ' + noteDate(n.at) : 'Wird automatisch gespeichert – nur auf diesem Gerät.'}</div>
+    </div>`;
 }
 
 function mealCardHTML(m) {
@@ -382,17 +408,17 @@ function mealCardHTML(m) {
   const badges = [
     `<span class="badge badge-${veg ? 'veggie' : m.type}">${emo} ${typeLabel}</span>`,
     `<span class="badge badge-time">${icon('timer')} ${m.time} Min.</span>`,
-    m.label === 'Highlight' ? '<span class="badge badge-highlight">✨ Highlight</span>' : '',
-    m.label === 'Reste-Fest' ? '<span class="badge badge-highlight">♻️ Reste-Fest</span>' : '',
+    m.label === 'Reste-Fest' && !isNewWeek(w) ? '<span class="badge badge-highlight">♻️ Reste-Fest</span>' : '',
     warn.length ? `<span class="badge badge-warn">⚠️ ${warn.map(a => ALLERGENS[a][0]).join(', ')}</span>` : '',
-    r && r.stars ? `<span class="badge badge-rated">${'★'.repeat(r.stars)}</span>` : ''
+    r && r.stars ? `<span class="badge badge-rated">${'★'.repeat(r.stars)}</span>` : '',
+    hasNote(m.id) ? '<span class="badge badge-note">📝 Notiz</span>' : ''
   ].join('');
   return `
   <article class="card ${cooked ? 'is-cooked' : ''}" data-meal="${m.id}">
     <div class="meal-head">
       <button class="meal-toggle" data-action="toggle" aria-expanded="${open}" aria-controls="body-${m.id}">
         <span class="meal-toggle-text">
-          <span class="day-label">Tag ${m.day} · ${esc(m.label)}</span>
+          <span class="day-label">${esc(dayLabel(m, w))}</span>
           <span class="meal-title" style="display:block">${esc(m.title)}</span>
           <span class="badges">${badges}</span>
         </span>
@@ -456,6 +482,7 @@ function mealBodyHTML(m) {
     <ol class="steps">${steps}</ol>
     <div class="note note-kniff"><strong>💡 Küchen-Kniff</strong>${esc(m.kniff)}</div>
     ${baby ? `<div class="note note-baby"><strong>👶 ${esc(st.label)} am Familientisch</strong>${esc(m.baby)}${st.note ? `<br><br>${esc(st.note)}` : ''}</div>` : ''}
+    ${notesHTML(m)}
     <div class="cook-tools">
       <button class="tool-btn" data-action="wake" aria-pressed="${!!wakeLock}">${icon('sun')} Bildschirm anlassen</button>
       ${done.size ? `<button class="tool-btn" data-action="reset-steps">${icon('undo')} Schritte zurücksetzen</button>` : ''}
@@ -586,6 +613,14 @@ function onMealsClick(e) {
       const n = +btn.dataset.stars;
       r.stars = r.stars === n ? 0 : n;
       state.ratings[id] = r;
+      save();
+      vibe(10);
+      rerenderMeal(id);
+      break;
+    }
+    case 'noteflag': {
+      const f = btn.dataset.flag, flags = noteOf(id).flags || [];
+      setNote(id, { flags: flags.includes(f) ? flags.filter(x => x !== f) : [...flags, f] });
       save();
       vibe(10);
       rerenderMeal(id);
@@ -866,7 +901,8 @@ document.addEventListener('touchend', () => {
 let lexFilter = 'alle';
 let lexQuery = '';
 function allKniffs() {
-  const list = (plan.basics || []).map(b => ({ id: 'b:' + b.id, title: b.title, text: b.text, kind: 'basis' }));
+  const list = [...(plan.ruhlman || []).map(b => ({ id: 'r:' + b.id, title: b.title, text: b.text, kind: 'ruhlman' })),
+    ...(plan.basics || []).map(b => ({ id: 'b:' + b.id, title: b.title, text: b.text, kind: 'basis' }))];
   weeks.forEach(w => w.meals.forEach(m => {
     const i = m.kniff.indexOf(':');
     const title = i > 3 && i < 60 ? m.kniff.slice(0, i) : m.title;
@@ -880,17 +916,18 @@ function renderLexikon() {
   const learned = state.learned;
   const q = lexQuery.trim().toLowerCase();
   const list = all.filter(k =>
-    (lexFilter === 'alle' || (lexFilter === 'basis' && k.kind === 'basis') || (lexFilter === 'rezept' && k.kind === 'rezept') || (lexFilter === 'offen' && !learned[k.id])) &&
+    (lexFilter === 'alle' || (lexFilter === 'basis' && k.kind === 'basis') || (lexFilter === 'ruhlman' && k.kind === 'ruhlman') || (lexFilter === 'rezept' && k.kind === 'rezept') || (lexFilter === 'offen' && !learned[k.id])) &&
     (!q || (k.title + ' ' + k.text).toLowerCase().includes(q)));
   const count = all.filter(k => learned[k.id]).length;
   const chip = (id, label) => `<button class="tag" data-lexfilter="${id}" aria-pressed="${lexFilter === id}">${label}</button>`;
   $('#lexList').innerHTML = `
     <div class="lex-progress"><div class="progress"><span style="width:${(count / all.length) * 100}%"></span></div>
       <p class="small">${count} von ${all.length} Kniffen gelernt</p></div>
-    <div class="tags" style="justify-content:flex-start;margin:6px 0 12px">${chip('alle', 'Alle')}${chip('basis', 'Grundlagen')}${chip('rezept', 'Aus Rezepten')}${chip('offen', 'Noch offen')}</div>
+    <div class="tags" style="justify-content:flex-start;margin:6px 0 12px">${chip('alle', 'Alle')}${chip('ruhlman', '🧑‍🍳 Ruhlman')}${chip('basis', 'Grundlagen')}${chip('rezept', 'Aus Rezepten')}${chip('offen', 'Noch offen')}</div>
+    ${lexFilter === 'ruhlman' ? `<div class="note note-kniff"><strong>🧑‍🍳 Kochen wie Michael Ruhlman</strong>Der US-Kochbuchautor (u. a. „Ratio“ und „Ruhlman’s Twenty“) setzt auf wenige Grundtechniken statt auf auswendig gelernte Rezepte. Wer sie versteht, kann fast alles kochen – auch ohne Rezept. Die Rezepte der App zeigen sie nach und nach.</div>` : ''}
     ${list.length ? list.slice(0, 200).map(k => `
       <div class="card lex ${learned[k.id] ? 'is-learned' : ''}">
-        <div class="lex-kind">${k.kind === 'basis' ? '📘 Grundlage' : `🍲 ${esc(k.week.month)} · Woche ${k.week.week}`}</div>
+        <div class="lex-kind">${k.kind === 'basis' ? '📘 Grundlage' : k.kind === 'ruhlman' ? '🧑‍🍳 Ruhlmans Grundtechnik' : `🍲 ${esc(k.week.month)} · Woche ${k.week.week}`}</div>
         <h3 class="lex-title">${esc(k.title)}</h3>
         <p>${esc(k.text)}</p>
         <div class="row-btns">
@@ -917,15 +954,66 @@ function onLexClick(e) {
   if (g) openMeal(g.dataset.gomeal);
 }
 
+let noteTimer = null;
+function onNoteInput(e) {
+  const ta = e.target.closest('[data-note]');
+  if (!ta) return;
+  const id = ta.dataset.note;
+  setNote(id, { text: ta.value });
+  clearTimeout(noteTimer);
+  noteTimer = setTimeout(save, 400);
+  const card = ta.closest('.card');
+  const badges = card && card.querySelector('.badges');
+  const badge = badges && badges.querySelector('.badge-note');
+  if (badges && hasNote(id) && !badge) badges.insertAdjacentHTML('beforeend', '<span class="badge badge-note">📝 Notiz</span>');
+  if (badge && !hasNote(id)) badge.remove();
+  const info = card && card.querySelector(`[data-note-saved="${id}"]`);
+  if (info) info.textContent = hasNote(id) ? 'Gespeichert am ' + noteDate(new Date().toISOString()) : 'Wird automatisch gespeichert – nur auf diesem Gerät.';
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && noteTimer) { clearTimeout(noteTimer); save(); } });
+
+/* ---------- Feedback teilen ---------- */
+async function shareText(title, text, okMsg) {
+  if (navigator.share) {
+    try { await navigator.share({ title, text }); return; }
+    catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  try { await navigator.clipboard.writeText(text); toast(okMsg); }
+  catch (e) {
+    const ta = document.createElement('textarea');
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); toast(okMsg); } catch (err) { toast('Kopieren hat leider nicht geklappt'); }
+    ta.remove();
+  }
+}
+function feedbackEntries() {
+  const ids = new Set([...Object.keys(state.notes), ...Object.keys(state.ratings).filter(id => { const r = state.ratings[id]; return r && (r.stars || (r.tags || []).length); })]);
+  return [...ids].filter(id => mealIndex[id]).map(id => ({ id, meal: mealIndex[id].meal, week: mealIndex[id].week, note: state.notes[id], rating: state.ratings[id] }))
+    .sort((a, b) => plan.weeks.indexOf(a.week.id) - plan.weeks.indexOf(b.week.id) || a.meal.day - b.meal.day);
+}
+function shareFeedback() {
+  const list = feedbackEntries();
+  if (!list.length) { toast('Noch keine Notizen oder Bewertungen'); return; }
+  const st = STAGES[S().babyStage];
+  let text = `📝 Restlos Lecker – Rezept-Feedback (Stand ${noteDate(new Date().toISOString())})\n`;
+  text += `Für ${S().persons} ${S().persons === 1 ? 'Erwachsenen' : 'Erwachsene'}${babyOn() ? ' + ' + st.label : ''}${S().veggie ? ' · vegetarisch' : ''}\n`;
+  list.forEach(({ id, meal, week: w, note, rating }) => {
+    text += `\n[${id}] ${w.month}, Woche ${w.week}, Tag ${meal.day}: ${meal.title}\n`;
+    if (rating && rating.stars) text += `Bewertung: ${'★'.repeat(rating.stars)}${'☆'.repeat(5 - rating.stars)}\n`;
+    if (rating && (rating.tags || []).length) text += `Gut: ${rating.tags.join(', ')}\n`;
+    if (note && (note.flags || []).length) text += `Hinweise: ${note.flags.join(', ')}\n`;
+    if (note && (note.text || '').trim()) text += `Notiz: ${note.text.trim()}\n`;
+  });
+  shareText('Rezept-Feedback', text, 'Feedback kopiert – jetzt z. B. in eine Nachricht einfügen');
+}
+
 /* ---------- Favoriten ---------- */
 function renderFavorites() {
   const favs = Object.entries(state.ratings).filter(([id, r]) => r.stars >= 4 && mealIndex[id]).sort((a, b) => b[1].stars - a[1].stars);
+  const notes = Object.keys(state.notes).filter(id => mealIndex[id] && hasNote(id))
+    .sort((a, b) => String(state.notes[b].at).localeCompare(String(state.notes[a].at)));
   const el = $('#favorites');
-  if (!favs.length) {
-    el.innerHTML = `<div class="card empty"><div style="font-size:2.2rem">⭐</div><p>Noch keine Favoriten.</p><p class="small">Bewerte gekochte Gerichte mit 4 oder 5 Sternen, dann tauchen sie hier auf.</p></div>`;
-    return;
-  }
-  el.innerHTML = favs.map(([id, r]) => {
+  const favHTML = favs.length ? favs.map(([id, r]) => {
     const { meal, week: w } = mealIndex[id];
     return `<div class="card"><button class="fav" data-fav="${id}">
       <span style="flex:1;min-width:0">
@@ -935,7 +1023,24 @@ function renderFavorites() {
         ${(r.tags || []).length ? `<span class="tags" style="justify-content:flex-start">${r.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</span>` : ''}
       </span>${icon('chev', 'icon rot-90')}
     </button></div>`;
-  }).join('');
+  }).join('') : `<div class="card empty"><div style="font-size:2.2rem">⭐</div><p>Noch keine Favoriten.</p><p class="small">Bewerte gekochte Gerichte mit 4 oder 5 Sternen, dann tauchen sie hier auf.</p></div>`;
+  const notesHTMLList = notes.length ? notes.map(id => {
+    const { meal, week: w } = mealIndex[id];
+    const n = state.notes[id];
+    return `<div class="card"><button class="fav" data-fav="${id}">
+      <span style="flex:1;min-width:0">
+        <span class="day-label">${esc(w.month)} · Woche ${w.week} · Tag ${meal.day}</span>
+        <span class="meal-title" style="display:block">${esc(meal.title)}</span>
+        ${(n.flags || []).length ? `<span class="tags" style="justify-content:flex-start">${n.flags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</span>` : ''}
+        ${(n.text || '').trim() ? `<span class="note-excerpt">${esc(n.text.trim())}</span>` : ''}
+        <span class="small">${noteDate(n.at)}</span>
+      </span>${icon('chev', 'icon rot-90')}
+    </button></div>`;
+  }).join('') : `<div class="card empty"><div style="font-size:2.2rem">📝</div><p>Noch keine Notizen.</p><p class="small">Unten in jedem Rezept könnt ihr festhalten, was ihr beim nächsten Mal anders machen würdet – zum Beispiel „Möhren fürs Baby länger garen“.</p></div>`;
+  el.innerHTML = `
+    <h2 class="h2 fav-section">⭐ Favoriten</h2>${favHTML}
+    <div class="fav-section notes-head"><h2 class="h2">📝 Notizen</h2>${feedbackEntries().length ? `<button class="share-btn" data-action="share-feedback">${icon('share')} Feedback teilen</button>` : ''}</div>
+    ${notesHTMLList}`;
 }
 function openMeal(id) {
   const { week: w } = mealIndex[id];
@@ -949,13 +1054,13 @@ function openMeal(id) {
 
 /* ---------- Einführung ---------- */
 const INTRO = [
-  ['🍲', 'Willkommen bei Restlos Lecker', 'Einmal einkaufen, fünf Abende kochen: Für jede Woche im Jahr gibt es einen saisonalen Plan für die ganze Familie – günstig und so geplant, dass kaum etwas übrig bleibt.'],
+  ['🍲', 'Willkommen bei Restlos Lecker', 'Einmal einkaufen, drei schnelle Rezepte und ein Reste-Tag: Für jede Woche im Jahr gibt es einen saisonalen Plan für die ganze Familie – günstig, überraschend und so geplant, dass nichts übrig bleibt.'],
   ['📅', 'Deine Woche', 'Die App öffnet automatisch die aktuelle Woche. Mit den Pfeilen oben blätterst du, ein Tipp auf die Mitte zeigt alle Monate auf einen Blick.'],
   ['🛒', 'Einmal einkaufen', 'Unter „Einkaufen“ steht alles für die Woche, sortiert nach Abteilung. Im Vorrat markierst du, was schon da ist. Mit „Teilen“ geht die Liste z. B. per WhatsApp an den Partner. Erinnerungen sagen dir, wann etwas eingefroren oder aufgetaut werden muss.'],
   ['👩‍🍳', 'Kochen mit Kniff', 'Schritte abhaken, Zeitangaben starten einen Timer, „Bildschirm anlassen“ hält das Handy wach. Unter jedem Rezept steht ein Küchen-Kniff – alle gesammelt im Tab „Kniffe“.'],
   ['👶', 'Baby am Familientisch', 'Ein blauer Hinweis zeigt, wann die Portion fürs Kind abgenommen wird – bevor gewürzt wird. Das Alter stellst du unter „Info“ ein, ein- und ausschalten oben rechts.'],
   ['⚙️', 'Passend für euch', 'Unter „Info“ stellst du ein, für wie viele Personen gekocht wird, ob vegetarisch und welche Allergien zu beachten sind. Mengen, Einkaufsliste und Hinweise passen sich an.'],
-  ['⭐', 'Gekocht? Bewerten!', 'Nach dem Essen auf „Gericht gekocht“ tippen und Sterne vergeben. Lieblingsgerichte landen unter „Favoriten“. Diese Einführung findest du jederzeit wieder unter „Info“.']
+  ['⭐', 'Gekocht? Bewerten & notieren!', 'Nach dem Essen auf „Gericht gekocht“ tippen und Sterne vergeben. Unten in jedem Rezept könnt ihr Notizen festhalten, etwa „fürs Baby länger garen“. Favoriten und Notizen sammeln sich im Tab „Favoriten“. Diese Einführung findest du jederzeit wieder unter „Info“.']
 ];
 let introStep = 0;
 let introReturnFocus = null;
@@ -1015,7 +1120,7 @@ async function renderInfo() {
     <div class="week-head">
       <div class="eyebrow">Einstellungen & Info</div>
       <h1 class="h1">Restlos Lecker</h1>
-      <p class="lead">Einmal einkaufen, fünf Abende kochen – günstig, saisonal und familientauglich.</p>
+      <p class="lead">Einmal einkaufen, drei Rezepte plus Reste-Tag – schnell, saisonal und familientauglich.</p>
     </div>
     <div class="card panel settings">
       <h2 class="h2">Einstellungen</h2>
@@ -1038,6 +1143,7 @@ async function renderInfo() {
         <li><b>Frische-Reihenfolge:</b> Kocht möglichst von Tag 1 bis 5. Fleisch und Fisch für später werden eingefroren – Erinnerungen sagen euch, wann ihr etwas auftauen müsst.</li>
         <li><b>Kochmodus:</b> Schritte antippen zum Abhaken, Zeitangaben starten einen Timer, „Bildschirm anlassen“ hält das Handy wach.</li>
         <li><b>Gekocht:</b> Nach dem Essen „Gericht gekocht“ tippen und bewerten. „Nochmal kochen“ setzt ein Rezept zurück, die Bewertung bleibt.</li>
+        <li><b>Notizen:</b> Unten in jedem Rezept festhalten, was ihr ändern würdet – mit schnellen Hinweisen wie „Fürs Baby zu hart“. Alle Notizen stehen im Tab „Favoriten“ und lassen sich dort über „Feedback teilen“ als Text verschicken.</li>
         <li><b>Kniffe:</b> Alle Küchen-Kniffe und Grundtechniken findest du im Tab „Kniffe“ – zum Nachlesen und Abhaken.</li>
         <li><b>Reihenfolge ändern:</b> Rezept am Griff ⋮⋮ gedrückt halten und verschieben.</li>
       </ul>
@@ -1183,11 +1289,13 @@ async function init() {
   });
   $('#weekHead').addEventListener('click', onWeekHeadClick);
   $('#meals').addEventListener('click', onMealsClick);
+  $('#meals').addEventListener('input', onNoteInput);
+  $('#meals').addEventListener('change', e => { if (e.target.matches('[data-note]')) { clearTimeout(noteTimer); save(); } });
   $('#shopping').addEventListener('click', onShoppingClick);
   $('#shopping').addEventListener('toggle', e => { if (e.target.matches('details.base')) baseOpen = e.target.open; }, true);
   $('#lexSearch').addEventListener('input', e => { lexQuery = e.target.value; renderLexikon(); });
   $('#lexList').addEventListener('click', onLexClick);
-  $('#favorites').addEventListener('click', e => { const b = e.target.closest('[data-fav]'); if (b) openMeal(b.dataset.fav); });
+  $('#favorites').addEventListener('click', e => { if (e.target.closest('[data-action="share-feedback"]')) { shareFeedback(); return; } const b = e.target.closest('[data-fav]'); if (b) openMeal(b.dataset.fav); });
   $('#info').addEventListener('click', onInfoClick);
   $('#info').addEventListener('change', e => { if (e.target.id === 'importFile' && e.target.files[0]) importData(e.target.files[0]); });
   $('#intro').addEventListener('click', onIntroClick);

@@ -3,78 +3,154 @@
   "month": "Dezember",
   "monthNum": 12,
   "week": 1,
-  "title": "Rotkohl, Kartoffeln & Bratwurst",
-  "intro": "Ein Rotkohl, zwei Kilo Kartoffeln und ein Kilo Äpfel – mehr braucht der Winter nicht. Vier Bratwürste reichen für zwei Abende, weil sie Würze bringen statt Hauptdarsteller zu sein.",
+  "format": 2,
+  "title": "Orange, Möhre & Fenchel",
+  "intro": "Zitruszeit: Orangen bringen Frische in Suppe, Pasta und Ofenfisch. Am Reste-Tag wird aus dem übrigen Ofengemüse eine bunte Winter-Bowl.",
   "shopping": [
     {
-      "id": "rotkohl",
-      "name": "Rotkohl",
-      "qty": "1 Kopf (ca. 1 kg)",
-      "amount": 1,
+      "id": "orangen",
+      "name": "Orangen (unbehandelt)",
+      "qty": "5 Stück (ca. 1 kg)",
+      "amount": 5,
       "unit": "Stück",
+      "price": 2.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "moehren",
+      "name": "Möhren",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
       "price": 1.29,
       "section": "Obst & Gemüse"
     },
     {
-      "id": "kartoffeln",
-      "name": "Kartoffeln, vorwiegend festkochend",
-      "qty": "2 kg",
-      "amount": 2000,
-      "unit": "g",
-      "price": 2.49,
-      "section": "Obst & Gemüse"
-    },
-    {
-      "id": "aepfel",
-      "name": "Äpfel (z. B. Boskoop, Elstar)",
-      "qty": "1 kg (ca. 6 Stück)",
-      "amount": 6,
+      "id": "fenchel",
+      "name": "Fenchel",
+      "qty": "2 Knollen",
+      "amount": 2,
       "unit": "Stück",
-      "price": 2.49,
+      "price": 2.58,
       "section": "Obst & Gemüse"
     },
     {
-      "id": "sahne",
-      "name": "Schlagsahne",
+      "id": "kartoffeln",
+      "name": "Kartoffeln, festkochend",
+      "qty": "1 kg",
+      "amount": 1000,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "ingwer",
+      "name": "Ingwer",
+      "qty": "1 kleines Stück (ca. 20 g)",
+      "amount": 20,
+      "unit": "g",
+      "price": 0.39,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "qty": "1 Bund",
+      "amount": 1,
+      "unit": "Bund",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "rotebete",
+      "name": "Rote Bete, vorgegart (vakuumverpackt)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
       "qty": "200 g",
       "amount": 200,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "joghurt",
+      "name": "Naturjoghurt 3,5 %",
+      "qty": "500 g",
+      "amount": 500,
       "unit": "g",
       "price": 0.99,
       "section": "Kühlregal"
     },
     {
-      "id": "bratwurst",
-      "name": "Grobe Bratwurst",
-      "qty": "4 Stück (400 g)",
-      "amount": 4,
-      "unit": "Stück",
+      "id": "kichererbsen",
+      "name": "Kichererbsen",
+      "qty": "2 Dosen (je 400 g)",
+      "amount": 2,
+      "unit": "Dosen",
+      "price": 1.58,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "seelachs",
+      "name": "Seelachsfilet (TK)",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
       "price": 3.49,
-      "section": "Fleisch & Fisch",
+      "section": "Tiefkühl",
+      "store": "Tiefgekühlt lagern, an Tag 2 abends in den Kühlschrank legen.",
       "veggie": {
-        "name": "Vegetarische Bratwürste",
-        "qty": "4 Stück",
-        "price": 2.99,
+        "name": "Natur-Tofu",
+        "qty": "400 g",
+        "price": 1.99,
         "section": "Kühlregal",
-        "notForBaby": true,
-        "hint": "Vegetarische Bratwurst wie die Wurst verwenden, aber nur kurz braten (3–4 Min.), sie wird sonst trocken."
+        "allergens": [
+          "soja"
+        ],
+        "hint": "Tofu 10 Min. pressen, in fingerdicke Scheiben schneiden, leicht mehlieren und genau wie den Fisch braten. Zitrone, Butter und Kräuter passen genauso."
       }
     }
   ],
   "pantry": [
     {
-      "id": "linsen",
-      "name": "Rote Linsen",
+      "id": "spaghetti",
+      "name": "Spaghetti",
       "qty": "500 g",
       "amount": 500,
       "unit": "g",
-      "price": 1.79,
+      "price": 0.99,
       "section": "Trockenware & Konserven"
     },
     {
-      "id": "preiselbeeren",
-      "name": "Preiselbeeren (Glas)",
-      "qty": "220 g",
-      "amount": 220,
+      "id": "couscous",
+      "name": "Couscous",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "kokosmilch",
+      "name": "Kokosmilch",
+      "qty": "1 Dose (400 ml)",
+      "amount": 400,
+      "unit": "ml",
+      "price": 1.19,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "mohn",
+      "name": "Backmohn, gemahlen",
+      "qty": "250 g",
+      "amount": 250,
       "unit": "g",
       "price": 1.79,
       "section": "Trockenware & Konserven"
@@ -82,307 +158,54 @@
   ],
   "meals": [
     {
-      "id": "dez_w1_1",
+      "id": "dez_w1_n1",
       "day": 1,
       "label": "Alltag",
       "type": "veggie",
-      "time": 35,
-      "title": "Rotkohl-Linsen-Topf mit Apfel & Preiselbeeren",
+      "time": 30,
+      "title": "Orangen-Möhren-Ingwer-Suppe mit Kokos & Knusper-Kichererbsen",
       "ingredients": [
         {
-          "text": "350 g Rotkohl (gut ⅓)",
-          "use": "rotkohl",
-          "amount": 0.35
-        },
-        {
-          "text": "200 g rote Linsen",
-          "use": "linsen",
-          "amount": 200
-        },
-        {
-          "text": "300 g Kartoffeln",
-          "use": "kartoffeln",
-          "amount": 300
-        },
-        {
-          "text": "1 Apfel",
-          "use": "aepfel",
-          "amount": 1
-        },
-        {
-          "text": "2 EL Preiselbeeren",
-          "use": "preiselbeeren",
-          "amount": 40,
-          "notForBaby": true
-        },
-        {
-          "text": "1 Zwiebel"
-        },
-        {
-          "text": "2 Lorbeerblätter"
-        },
-        {
-          "text": "2 EL Rapsöl"
-        },
-        {
-          "text": "1 TL Gemüsebrühe",
-          "notForBaby": true
-        },
-        {
-          "text": "1–2 EL Balsamico",
-          "notForBaby": true
-        },
-        {
-          "text": "Salz, Pfeffer",
-          "notForBaby": true
-        }
-      ],
-      "steps": [
-        "Rotkohl vierteln, den Strunk herausschneiden und ein gutes Drittel fein hobeln. Den Rest in Folie gewickelt kühl lagern. Zwiebel würfeln, Apfel und geschälte Kartoffeln in 1 cm große Würfel schneiden.",
-        "Öl in einem großen Topf erhitzen, Zwiebel und Rotkohl 5 Min. anschwitzen, dann Apfel und Kartoffeln zugeben.",
-        "Linsen abspülen, mit 700 ml Wasser und den Lorbeerblättern zugeben und 15–18 Min. köcheln, bis Linsen und Kartoffeln weich sind.",
-        "Lorbeer entfernen. Mit Brühe, Salz, Pfeffer, Balsamico und Preiselbeeren süß-sauer abschmecken."
-      ],
-      "babyAfterStep": 3,
-      "baby": "Eine Portion ohne Lorbeer abnehmen und grob zerdrücken. Weiche Kartoffel- und Apfelwürfel kann das Baby selbst greifen.",
-      "kniff": "Rotkohl ist ein natürlicher Farbindikator: Säure (Balsamico, Apfel) hält ihn leuchtend rot, ohne Säure wird er blaugrau. Darum heißt er im Süden „Blaukraut“. Die Süße der Preiselbeeren gleicht die Säure aus – das ist das klassische Süß-Sauer.",
-      "allergens": []
-    },
-    {
-      "id": "dez_w1_2",
-      "day": 2,
-      "label": "Alltag",
-      "type": "fleisch",
-      "time": 40,
-      "title": "Kartoffel-Bratwurst-Gulasch mit Paprika & Senf",
-      "ingredients": [
-        {
-          "text": "600 g Kartoffeln",
-          "use": "kartoffeln",
+          "text": "600 g Möhren",
+          "use": "moehren",
           "amount": 600
         },
         {
-          "text": "2 grobe Bratwürste",
-          "use": "bratwurst",
-          "amount": 2,
-          "notForBaby": true
-        },
-        {
-          "text": "2 Zwiebeln"
-        },
-        {
-          "text": "1 EL Tomatenmark"
-        },
-        {
-          "text": "2 TL Paprikapulver"
-        },
-        {
-          "text": "1 TL getrockneter Majoran oder Thymian"
-        },
-        {
-          "text": "1 EL Senf",
-          "notForBaby": true
-        },
-        {
-          "text": "1 TL Gemüsebrühe",
-          "notForBaby": true
-        },
-        {
-          "text": "Salz, Pfeffer",
-          "notForBaby": true
-        }
-      ],
-      "steps": [
-        "Zwiebeln würfeln, Kartoffeln schälen und in 2 cm große Würfel schneiden. Bratwürste in Scheiben schneiden.",
-        "Wurstscheiben in einem Topf ohne Fett 4–5 Min. kräftig anbraten und herausnehmen.",
-        "Zwiebeln im Bratfett 5 Min. goldbraun braten. Tomatenmark und Paprika 1 Min. mitrösten, dann Kartoffeln, Kräuter und 700 ml Wasser zugeben und 20 Min. köcheln, bis einige Kartoffeln zerfallen.",
-        "Brühe und Senf einrühren, die Wurst zurück in den Topf geben und 5 Min. ziehen lassen. Mit Salz und Pfeffer abschmecken."
-      ],
-      "babyAfterStep": 3,
-      "baby": "Kartoffeln mit Sauce abnehmen, bevor Brühe, Senf und Wurst dazukommen. Bratwurst ist stark gesalzen und für Babys nicht geeignet.",
-      "kniff": "Der Bratsatz ist Geschmack: Die braunen Reste der Wurst am Topfboden lösen sich, wenn Zwiebeln und Wasser dazukommen. Zerfallende Kartoffeln geben Stärke ab und binden das Gulasch ganz ohne Mehl.",
-      "allergens": [
-        "senf"
-      ]
-    },
-    {
-      "id": "dez_w1_3",
-      "day": 3,
-      "label": "Highlight",
-      "type": "fleisch",
-      "time": 50,
-      "title": "Himmel un Ääd: Nussbutter-Püree mit Bratwurst, Apfel & Balsamico-Rotkohl",
-      "ingredients": [
-        {
-          "text": "700 g Kartoffeln",
-          "use": "kartoffeln",
-          "amount": 700
-        },
-        {
-          "text": "2 grobe Bratwürste",
-          "use": "bratwurst",
-          "amount": 2,
-          "notForBaby": true
-        },
-        {
-          "text": "350 g Rotkohl",
-          "use": "rotkohl",
-          "amount": 0.35
-        },
-        {
-          "text": "2 Äpfel",
-          "use": "aepfel",
+          "text": "2 Orangen (Saft und Schale)",
+          "use": "orangen",
           "amount": 2
         },
         {
-          "text": "100 g Sahne",
-          "use": "sahne",
-          "amount": 100
+          "text": "1 Stück Ingwer (ca. 20 g)",
+          "use": "ingwer",
+          "amount": 20
         },
         {
-          "text": "3 EL Preiselbeeren",
-          "use": "preiselbeeren",
-          "amount": 60,
-          "notForBaby": true
-        },
-        {
-          "text": "4 EL Butter"
-        },
-        {
-          "text": "1 Zwiebel"
-        },
-        {
-          "text": "1 EL Mehl"
-        },
-        {
-          "text": "1 Prise Muskat"
-        },
-        {
-          "text": "1 EL Balsamico",
-          "notForBaby": true
-        },
-        {
-          "text": "1 Prise Zucker",
-          "notForBaby": true
-        },
-        {
-          "text": "Salz",
-          "notForBaby": true
-        }
-      ],
-      "steps": [
-        "Kartoffeln schälen und in Wasser 20 Min. weich kochen. Rotkohl fein hobeln, 1 Apfel in Spalten schneiden. Beides mit 1 EL Butter und 100 ml Wasser zugedeckt 20 Min. schmoren.",
-        "2 EL Butter in einem kleinen Topf hellbraun bräunen, Sahne zugießen und erwärmen. Kartoffeln abgießen, ausdampfen lassen und mit der Nussbutter-Sahne und Muskat stampfen.",
-        "Rotkohl mit Balsamico, Preiselbeeren und Salz abschmecken, das Püree salzen.",
-        "Zwiebel in feine Ringe schneiden, in Mehl wenden und in 3 EL Öl knusprig braten. Bratwürste braten. Den zweiten Apfel in Spalten in 1 EL Butter mit einer Prise Zucker karamellisieren.",
-        "Püree mit einer Mulde auf die Teller geben, Rotkohl, Apfelspalten und Bratwurst anlegen und mit den Röstzwiebeln krönen."
-      ],
-      "babyAfterStep": 2,
-      "baby": "Ungesalzenes Püree mit weichem, ungewürztem Apfel-Rotkohl geben. Keine Bratwurst und keine Röstzwiebeln.",
-      "kniff": "„Himmel un Ääd“ ist ein rheinischer Klassiker: Äpfel vom Baum (Himmel) und Kartoffeln aus der Erde. Fürs Püree die Kartoffeln nur stampfen, nie mixen – der Pürierstab macht Kleister. Warme Nussbutter-Sahne zieht besser ein als kalte.",
-      "allergens": [
-        "gluten",
-        "milch"
-      ]
-    },
-    {
-      "id": "dez_w1_4",
-      "day": 4,
-      "label": "Alltag",
-      "type": "veggie",
-      "time": 35,
-      "title": "Rotkohl-Apfel-Suppe mit roten Linsen & Sahnehaube",
-      "ingredients": [
-        {
-          "text": "Rotkohl-Rest (ca. 300 g)",
-          "use": "rotkohl",
-          "amount": 0.3
-        },
-        {
-          "text": "100 g rote Linsen",
-          "use": "linsen",
-          "amount": 100
-        },
-        {
-          "text": "1 Apfel",
-          "use": "aepfel",
-          "amount": 1
-        },
-        {
-          "text": "100 g Sahne",
-          "use": "sahne",
-          "amount": 100
-        },
-        {
-          "text": "1 Zwiebel"
-        },
-        {
-          "text": "1 Lorbeerblatt"
-        },
-        {
-          "text": "1 EL Butter"
-        },
-        {
-          "text": "1 TL Gemüsebrühe",
-          "notForBaby": true
-        },
-        {
-          "text": "1 EL Balsamico",
-          "notForBaby": true
-        },
-        {
-          "text": "Salz, Pfeffer",
-          "notForBaby": true
-        }
-      ],
-      "steps": [
-        "Zwiebel würfeln, Rotkohl grob schneiden, Apfel schälen und würfeln.",
-        "In Butter 3 Min. anschwitzen. Linsen, 900 ml Wasser und Lorbeer zugeben und 20 Min. köcheln.",
-        "Lorbeer entfernen, die Suppe fein pürieren und zwei Drittel der Sahne einrühren.",
-        "Mit Brühe, Salz, Pfeffer und Balsamico abschmecken. Die restliche Sahne halbsteif schlagen und als Haube auf die Suppe geben."
-      ],
-      "babyAfterStep": 3,
-      "baby": "Die ungewürzte, pürierte Suppe ist ein idealer Brei. Etwas dicker lassen, damit sie gut am Löffel hält.",
-      "kniff": "Ein Spritzer Säure ganz am Ende lässt die Suppe leuchtend pink statt violett-grau werden. Die Linsen machen sie sämig und sättigend, ohne dass Mehl nötig ist.",
-      "allergens": [
-        "milch"
-      ]
-    },
-    {
-      "id": "dez_w1_5",
-      "day": 5,
-      "label": "Reste-Fest",
-      "type": "veggie",
-      "time": 35,
-      "title": "Knusprige Reibekuchen mit schnellem Apfelkompott",
-      "ingredients": [
-        {
-          "text": "400 g Kartoffeln",
-          "use": "kartoffeln",
+          "text": "1 Dose Kokosmilch (400 ml)",
+          "use": "kokosmilch",
           "amount": 400
         },
         {
-          "text": "2 Äpfel",
-          "use": "aepfel",
-          "amount": 2
+          "text": "1 Dose Kichererbsen",
+          "use": "kichererbsen",
+          "amount": 1
         },
         {
-          "text": "120 g Preiselbeeren (Rest, optional)",
-          "use": "preiselbeeren",
-          "amount": 120,
-          "notForBaby": true
+          "text": "150 g Joghurt",
+          "use": "joghurt",
+          "amount": 150
         },
         {
           "text": "1 Zwiebel"
         },
         {
-          "text": "2 Eier"
+          "text": "3 EL Rapsöl"
         },
         {
-          "text": "2 EL Mehl"
+          "text": "1 TL Kreuzkümmel"
         },
         {
-          "text": "Rapsöl zum Braten"
+          "text": "1 TL Paprikapulver"
         },
         {
           "text": "Salz",
@@ -390,17 +213,216 @@
         }
       ],
       "steps": [
-        "Äpfel schälen, würfeln und mit 3 EL Wasser 10 Min. zu einem stückigen Kompott köcheln – ohne Zucker.",
-        "Kartoffeln und Zwiebel fein reiben und in einem sauberen Geschirrtuch kräftig auspressen. Das Wasser in einer Schüssel auffangen, 5 Min. stehen lassen und abgießen – die Stärke am Boden zurück zu den Kartoffeln geben.",
-        "Mit Eiern und Mehl vermischen.",
-        "Die übrige Masse salzen. In reichlich Öl flache Puffer bei mittlerer bis starker Hitze je Seite 3–4 Min. goldbraun und knusprig braten. Mit Kompott und Preiselbeeren servieren."
+        "Möhren schälen und in Scheiben schneiden, Zwiebel würfeln, Ingwer schälen und fein reiben. Von einer Orange die Schale fein abreiben.",
+        "Zwiebel in 1 EL Öl 5 Min. glasig dünsten, ohne dass sie Farbe nimmt. Möhren und Ingwer zugeben, 800 ml Wasser angießen und zugedeckt 18 Min. kochen, bis die Möhren sehr weich sind.",
+        "Inzwischen Kichererbsen abgießen und gut trocken tupfen. 2 EL davon fürs Baby beiseitelegen, den Rest in 2 EL Öl bei mittlerer Hitze 10 Min. knusprig braten und mit Kreuzkümmel und Paprika würzen.",
+        "Kokosmilch und den Saft beider Orangen zur Suppe geben und alles fein pürieren.",
+        "Mit Salz abschmecken und mit einem Klecks Joghurt, Orangenschale und den Knusper-Kichererbsen servieren."
+      ],
+      "babyAfterStep": 4,
+      "baby": "Vor dem Salzen eine Portion abnehmen und mit Joghurt verrühren – sämig zum Löffeln. Die beiseitegelegten weichen Kichererbsen zerdrücken und untermischen, die knusprigen sind zu hart.",
+      "kniff": "Wasser statt Brühe: Eine Gemüsesuppe braucht keinen Brühwürfel – genau das ist eine von Michael Ruhlmans Grundregeln. Mit Wasser gekocht schmeckt sie nach Möhre, Ingwer und Orange, Brühe würde alles gleich machen. Salz kommt erst zum Schluss, so bleibt die Babyportion ungesalzen.",
+      "allergens": [
+        "milch"
+      ]
+    },
+    {
+      "id": "dez_w1_n2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "veggie",
+      "time": 25,
+      "title": "Pinke Pasta: Rote-Bete-Spaghetti mit Mohnbutter, Orange & Feta",
+      "ingredients": [
+        {
+          "text": "300 g Spaghetti",
+          "use": "spaghetti",
+          "amount": 300
+        },
+        {
+          "text": "300 g Rote Bete (vorgegart)",
+          "use": "rotebete",
+          "amount": 300
+        },
+        {
+          "text": "1 Orange (Schale und Saft)",
+          "use": "orangen",
+          "amount": 1
+        },
+        {
+          "text": "100 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 100
+        },
+        {
+          "text": "40 g Backmohn",
+          "notForBaby": true,
+          "use": "mohn",
+          "amount": 40
+        },
+        {
+          "text": "3 EL Butter"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Spaghetti in Wasser ohne Salz bissfest kochen, fürs Baby ein paar Nudeln 2 Min. länger. Vor dem Abgießen eine Tasse Nudelwasser abnehmen.",
+        "Rote Bete grob reiben. Die Hälfte mit dem Orangensaft und 4 EL Nudelwasser fein pürieren.",
+        "In einer großen Pfanne 2 EL Butter schmelzen, Knoblauch hineinreiben und 1 Min. ziehen lassen. Rote-Bete-Püree und Nudeln zugeben und mit Nudelwasser schwenken, bis die Sauce glänzt und an den Nudeln haftet.",
+        "Mohn in der restlichen Butter 1 Min. rösten, mit Orangenschale und der geriebenen Rote Bete unter die Nudeln heben, salzen und pfeffern. Mit zerbröseltem Feta servieren."
       ],
       "babyAfterStep": 3,
-      "baby": "Vor dem Salzen ein paar kleine, dünne Puffer braten, bis sie ganz durch sind, und auf Küchenpapier abtropfen lassen. Mit ungesüßtem Apfelkompott servieren.",
-      "kniff": "Trocken ist knusprig: Das Kartoffelwasser muss raus, sonst dämpfen die Puffer. Die abgesetzte Stärke kommt aber zurück – sie bindet und sorgt für die Kruste. Erst ins Öl geben, wenn es richtig heiß ist.",
+      "baby": "Pinke Nudeln vor Mohn, Salz und Feta abnehmen und klein schneiden. Rote Bete fürs Baby frisch essen und nicht aufwärmen – sie enthält viel Nitrat. Mohn lieber erst später, er kann Spuren von Morphin enthalten.",
+      "kniff": "Nudelwasser bindet: Das stärkehaltige Kochwasser verbindet Butter und Gemüsepüree zu einer glänzenden Sauce, die an den Nudeln haftet. Erst in der Pfanne schwenken, dann servieren – so wird aus wenig Butter eine cremige Sauce ohne Sahne. Mohn ist in Österreich ein klassisches Nudelaroma.",
       "allergens": [
         "gluten",
-        "ei"
+        "milch"
+      ]
+    },
+    {
+      "id": "dez_w1_n3",
+      "day": 3,
+      "label": "Alltag",
+      "type": "fisch",
+      "time": 40,
+      "title": "Ofen-Seelachs auf Fenchel & Möhren mit Orangen-Dill-Butter",
+      "ingredients": [
+        {
+          "text": "400 g Seelachsfilet (TK, aufgetaut)",
+          "use": "seelachs",
+          "amount": 400
+        },
+        {
+          "text": "1½ Fenchelknollen",
+          "use": "fenchel",
+          "amount": 1.5
+        },
+        {
+          "text": "400 g Möhren",
+          "use": "moehren",
+          "amount": 400
+        },
+        {
+          "text": "800 g Kartoffeln",
+          "use": "kartoffeln",
+          "amount": 800
+        },
+        {
+          "text": "1 Orange",
+          "use": "orangen",
+          "amount": 1
+        },
+        {
+          "text": "½ Bund Dill",
+          "use": "dill",
+          "amount": 0.5
+        },
+        {
+          "text": "4 EL Olivenöl"
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C vorheizen. Kartoffeln in Spalten, Möhren in dicke Stifte und Fenchel in schmale Spalten schneiden, das Fenchelgrün aufheben. Alles mit 3 EL Öl auf einem großen Blech mischen und 20 Min. rösten.",
+        "Seelachs trocken tupfen, in 4 Stücke schneiden, auf das Gemüse legen, mit 1 EL Öl beträufeln und 12 Min. weitergaren, bis er sich mit der Gabel zerteilen lässt.",
+        "Für den Reste-Tag etwa ein Drittel von Fenchel und Möhren in eine Dose geben und kühl stellen.",
+        "Butter schmelzen und Orangenschale, Orangensaft, gehackten Dill und Fenchelgrün einrühren. Kartoffeln, Gemüse und Fisch salzen, pfeffern und mit der Orangen-Dill-Butter beträufeln."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Fisch vor Salz und Orangenbutter abnehmen, zerpflücken und mit den Fingern sorgfältig auf Gräten abtasten. Dazu weiche Kartoffeln und Möhren, mit der Gabel zerdrückt. Fenchel nur, wenn er sich leicht zerdrücken lässt.",
+      "kniff": "Säure zum Schluss: Orangensaft und -schale kommen erst auf den fertigen Teller. Mitgegart würde die Säure verkochen; frisch darübergeträufelt macht sie Fisch und Röstgemüse lebendig. Ruhlman nennt Säure das am meisten unterschätzte Würzmittel – gleich nach Salz.",
+      "allergens": [
+        "milch",
+        "fisch"
+      ]
+    },
+    {
+      "id": "dez_w1_n4",
+      "day": 4,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 20,
+      "title": "Winter-Bowl mit Couscous, Ofengemüse, Fenchel-Orangen-Salat & Rote Bete",
+      "ingredients": [
+        {
+          "text": "Ofengemüse-Rest von Tag 3"
+        },
+        {
+          "text": "200 g Couscous",
+          "use": "couscous",
+          "amount": 200
+        },
+        {
+          "text": "½ Fenchelknolle",
+          "use": "fenchel",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Orange",
+          "use": "orangen",
+          "amount": 1
+        },
+        {
+          "text": "200 g Rote Bete (vorgegart)",
+          "use": "rotebete",
+          "amount": 200
+        },
+        {
+          "text": "1 Dose Kichererbsen",
+          "use": "kichererbsen",
+          "amount": 1
+        },
+        {
+          "text": "100 g Feta",
+          "notForBaby": true,
+          "use": "feta",
+          "amount": 100
+        },
+        {
+          "text": "250 g Joghurt",
+          "use": "joghurt",
+          "amount": 250
+        },
+        {
+          "text": "½ Bund Dill",
+          "use": "dill",
+          "amount": 0.5
+        },
+        {
+          "text": "3 EL Olivenöl, 1 EL Balsamico, 1 TL Senf, 1 TL Honig für die Vinaigrette",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz, Pfeffer",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Couscous mit 250 ml kochendem Wasser übergießen, zudecken und 5 Min. quellen lassen. Ofengemüse in einer Pfanne erwärmen.",
+        "Kichererbsen abgießen und abspülen. Fenchel hauchdünn hobeln, Orange schälen und in Scheiben schneiden, Rote Bete würfeln.",
+        "Joghurt mit gehacktem Dill verrühren.",
+        "Für die Vinaigrette Öl, Balsamico, Senf, Honig, Salz und Pfeffer in einem Schraubglas kräftig schütteln. Fenchel und Orange darin wenden. Alles in Schalen anrichten und Feta darüberbröseln."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Couscous mit zerdrückten Kichererbsen, weichem Ofengemüse und Dill-Joghurt – ohne Vinaigrette und Feta. Rohen Fenchel weglassen, Orange ohne Häutchen klein schneiden.",
+      "kniff": "Vinaigrette nach Verhältnis: 3 Teile Öl auf 1 Teil Säure – das merkt man sich besser als jedes Rezept. Ein Teelöffel Senf hält die Emulsion zusammen. Im Schraubglas geschüttelt ist sie in 30 Sekunden fertig und hält sich eine Woche im Kühlschrank.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "senf"
       ]
     }
   ]

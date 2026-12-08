@@ -3,18 +3,10 @@
   "month": "Dezember",
   "monthNum": 12,
   "week": 4,
-  "title": "Festtage: Ofenhähnchen, Rosenkohl & Orange",
-  "intro": "Feiertagswoche mit einem ganzen Ofenhähnchen als Festessen. Es kommt tiefgekühlt nach Hause und taut ab Tag 2 im Kühlschrank auf. Die anderen Tage sind entspannt und günstig.",
+  "format": 2,
+  "title": "Rosenkohl, Kürbis & Clementine",
+  "intro": "Leichte Tage zum Jahresende: eine römische Pastasuppe, Clementinen-Rosenkohl und eine duftende Kürbis-Laksa. Das doppelte Süßkartoffelpüree wird am Reste-Tag zur Wrap-Füllung.",
   "shopping": [
-    {
-      "id": "pilze",
-      "name": "Braune Champignons",
-      "qty": "400 g",
-      "amount": 400,
-      "unit": "g",
-      "price": 2.49,
-      "section": "Obst & Gemüse"
-    },
     {
       "id": "rosenkohl",
       "name": "Rosenkohl",
@@ -34,67 +26,131 @@
       "section": "Obst & Gemüse"
     },
     {
-      "id": "kartoffeln",
-      "name": "Kartoffeln, festkochend",
-      "qty": "2 kg",
-      "amount": 2000,
-      "unit": "g",
-      "price": 2.49,
+      "id": "kuerbis",
+      "name": "Hokkaido-Kürbis",
+      "qty": "1 Stück (ca. 1 kg)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 1.99,
       "section": "Obst & Gemüse"
     },
     {
-      "id": "orangen",
-      "name": "Orangen (unbehandelt)",
-      "qty": "3 Stück",
-      "amount": 3,
+      "id": "clementinen",
+      "name": "Clementinen",
+      "qty": "6 Stück (ca. 500 g)",
+      "amount": 6,
       "unit": "Stück",
       "price": 1.49,
       "section": "Obst & Gemüse"
     },
     {
-      "id": "schmand",
-      "name": "Schmand",
-      "qty": "200 g",
-      "amount": 200,
+      "id": "zitrone",
+      "name": "Bio-Zitrone",
+      "qty": "1 Stück",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 0.69,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "limetten",
+      "name": "Limetten",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "ingwer",
+      "name": "Ingwer",
+      "qty": "1 kleines Stück (ca. 20 g)",
+      "amount": 20,
       "unit": "g",
-      "price": 0.89,
+      "price": 0.39,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "rosmarin",
+      "name": "Rosmarin, frisch",
+      "qty": "1 Bund",
+      "amount": 1,
+      "unit": "Bund",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "joghurt",
+      "name": "Naturjoghurt 3,5 %",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 0.59,
       "section": "Kühlregal"
     },
     {
-      "id": "haehnchen",
-      "name": "Ganzes Hähnchen (TK)",
-      "qty": "1 Stück (ca. 1,2 kg)",
-      "amount": 1,
+      "id": "kichererbsen",
+      "name": "Kichererbsen",
+      "qty": "3 Dosen (je 400 g)",
+      "amount": 3,
+      "unit": "Dosen",
+      "price": 2.37,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "reisnudeln",
+      "name": "Reis-Bandnudeln",
+      "qty": "200 g",
+      "amount": 200,
+      "unit": "g",
+      "price": 1.49,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "wraps",
+      "name": "Weizen-Tortillas (Wraps)",
+      "qty": "8 Stück",
+      "amount": 8,
       "unit": "Stück",
-      "price": 5.49,
-      "section": "Tiefkühl",
-      "store": "Tiefgekühlt lassen. An Tag 2 abends in einer Schale in den Kühlschrank legen – es braucht gut 36 Stunden zum Auftauen.",
-      "veggie": {
-        "name": "Blumenkohl",
-        "qty": "1 großer Kopf",
-        "price": 2.49,
-        "section": "Obst & Gemüse",
-        "hint": "Statt des Hähnchens einen ganzen Blumenkohl 8 Min. in Wasser vorgaren, mit der Orangenbutter bestreichen und 45 Min. im Ofen goldbraun rösten. Die Reste kommen an Tag 5 in den Hash."
-      }
+      "price": 1.49,
+      "section": "Brot & Backwaren"
     }
   ],
   "pantry": [
     {
-      "id": "nudeln",
-      "name": "Bandnudeln",
+      "id": "ditalini",
+      "name": "Kleine Suppennudeln (Ditalini oder Hörnchen)",
       "qty": "500 g",
       "amount": 500,
       "unit": "g",
-      "price": 1.29,
+      "price": 0.99,
       "section": "Trockenware & Konserven"
     },
     {
-      "id": "gurken",
-      "name": "Gewürzgurken (Glas)",
-      "qty": "1 Glas (360 g)",
-      "amount": 360,
+      "id": "kokosmilch",
+      "name": "Kokosmilch",
+      "qty": "1 Dose (400 ml)",
+      "amount": 400,
+      "unit": "ml",
+      "price": 1.19,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "currypaste",
+      "name": "Rote Currypaste",
+      "qty": "1 Glas (ca. 110 g)",
+      "amount": 110,
       "unit": "g",
-      "price": 1.29,
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "paniermehl",
+      "name": "Paniermehl",
+      "qty": "400 g",
+      "amount": 400,
+      "unit": "g",
+      "price": 0.79,
       "section": "Trockenware & Konserven"
     },
     {
@@ -105,57 +161,72 @@
       "unit": "g",
       "price": 1.99,
       "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "grana",
+      "name": "Grana Padano (Stück)",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.69,
+      "section": "Kühlregal"
     }
   ],
   "meals": [
     {
-      "id": "dez_w4_1",
+      "id": "dez_w4_n1",
       "day": 1,
       "label": "Alltag",
       "type": "veggie",
-      "time": 25,
-      "title": "Pilz-Stroganoff mit Paprika, Gewürzgurke & Bandnudeln",
+      "time": 30,
+      "title": "Pasta e ceci mit Rosmarin, Zitrone & Knusperbröseln",
       "ingredients": [
         {
-          "text": "400 g braune Champignons",
-          "use": "pilze",
-          "amount": 400
+          "text": "2 Dosen Kichererbsen",
+          "use": "kichererbsen",
+          "amount": 2
         },
         {
-          "text": "300 g Bandnudeln",
-          "use": "nudeln",
-          "amount": 300
+          "text": "200 g kleine Nudeln (Ditalini oder Hörnchen)",
+          "use": "ditalini",
+          "amount": 200
         },
         {
-          "text": "100 g Schmand",
-          "use": "schmand",
-          "amount": 100
+          "text": "1 Bund Rosmarin",
+          "use": "rosmarin",
+          "amount": 1
         },
         {
-          "text": "2 Gewürzgurken (60 g)",
-          "use": "gurken",
-          "amount": 60,
-          "notForBaby": true
+          "text": "1 Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 1
+        },
+        {
+          "text": "40 g Grana Padano",
+          "notForBaby": true,
+          "use": "grana",
+          "amount": 40
+        },
+        {
+          "text": "40 g Paniermehl",
+          "use": "paniermehl",
+          "amount": 40
         },
         {
           "text": "1 Zwiebel"
         },
         {
-          "text": "1 EL Tomatenmark"
+          "text": "2 Knoblauchzehen"
         },
         {
-          "text": "2 TL Paprikapulver"
+          "text": "2 EL Tomatenmark"
         },
         {
-          "text": "1 TL Senf",
-          "notForBaby": true
+          "text": "4 EL Olivenöl"
         },
         {
           "text": "1 TL Gemüsebrühe",
           "notForBaby": true
-        },
-        {
-          "text": "2 EL Rapsöl"
         },
         {
           "text": "Salz, Pfeffer",
@@ -163,18 +234,18 @@
         }
       ],
       "steps": [
-        "Nudeln in ungesalzenem Wasser kochen. Pilze in dicke Scheiben schneiden, Zwiebel in Streifen, Gurken in feine Stifte.",
-        "Öl in einer großen Pfanne sehr heiß werden lassen. Die Pilze in zwei Portionen je 4 Min. braten, bis sie gebräunt sind und kein Wasser mehr ziehen. Zwiebel zugeben und 2 Min. mitbraten.",
-        "Tomatenmark und Paprika 1 Min. mitrösten, mit 200 ml Wasser ablöschen und 3 Min. köcheln. Schmand einrühren.",
-        "Senf, Brühe und Gurken zugeben, salzen und pfeffern. Mit den Nudeln servieren."
+        "Zwiebel und Knoblauch fein würfeln, die Nadeln von 2 Rosmarinzweigen fein hacken. In 2 EL Olivenöl 5 Min. dünsten, Tomatenmark 1 Min. mitrösten.",
+        "Kichererbsen abgießen und abspülen, mit 1 l Wasser zugeben und 10 Min. köcheln. Ein Drittel herausnehmen, mit etwas Flüssigkeit fein pürieren und zurückgeben.",
+        "Nudeln zugeben und unter gelegentlichem Rühren 10 Min. garen, bis sie weich sind, bei Bedarf Wasser nachgießen. Es soll dicklich werden – zwischen Suppe und Pasta.",
+        "Paniermehl mit dem restlichen Rosmarin und Zitronenabrieb in 2 EL Öl goldbraun rösten.",
+        "Brühe einrühren und mit Zitronensaft, Salz und Pfeffer abschmecken. In Teller füllen, mit Grana, Knusperbröseln und einem Faden Olivenöl servieren."
       ],
       "babyAfterStep": 3,
-      "baby": "Nudeln mit der Pilzsauce abnehmen, bevor Senf, Brühe und Gurken kommen. Pilze klein schneiden.",
-      "kniff": "Pilze in Portionen braten: In einer vollen Pfanne lassen sie Wasser und kochen grau. Bei wenig Pilzen und viel Hitze verdampft das Wasser sofort, und sie bräunen. Die Gewürzgurke bringt die typische säuerliche Frische eines Stroganoffs.",
+      "baby": "Vor Brühe und Salz eine Portion abnehmen – die pürierten Kichererbsen machen sie sämig, ganze Kichererbsen zerdrücken. Ohne Brösel und Käse.",
+      "kniff": "Pürieren bindet: Ein Drittel der Kichererbsen wird püriert und macht die Suppe cremig, ohne Sahne oder Mehl. Die Nudeln garen direkt im Topf und geben ihre Stärke ab – so entsteht die römische Konsistenz zwischen Suppe und Pasta. Für Ruhlman ist Suppe die ehrlichste Art, aus wenig viel zu machen.",
       "allergens": [
         "gluten",
-        "milch",
-        "senf"
+        "milch"
       ]
     },
     {
@@ -183,28 +254,28 @@
       "label": "Alltag",
       "type": "veggie",
       "time": 35,
-      "title": "Orangen-Rosenkohl auf Süßkartoffelpüree mit Walnussbutter",
+      "title": "Clementinen-Rosenkohl auf Süßkartoffelpüree mit Walnussbutter",
       "ingredients": [
         {
-          "text": "700 g Süßkartoffeln",
+          "text": "1 kg Süßkartoffeln",
           "use": "suesskartoffel",
-          "amount": 700
+          "amount": 1000
         },
         {
-          "text": "400 g Rosenkohl",
+          "text": "600 g Rosenkohl",
           "use": "rosenkohl",
-          "amount": 400
+          "amount": 600
         },
         {
-          "text": "1 Orange",
-          "use": "orangen",
-          "amount": 1
+          "text": "2 Clementinen",
+          "use": "clementinen",
+          "amount": 2
         },
         {
           "text": "40 g Walnüsse",
+          "notForBaby": true,
           "use": "walnuss",
-          "amount": 40,
-          "notForBaby": true
+          "amount": 40
         },
         {
           "text": "3 EL Butter"
@@ -213,106 +284,116 @@
           "text": "1 Prise Muskat"
         },
         {
-          "text": "3 Eier (optional als Spiegelei)"
-        },
-        {
           "text": "Salz, Pfeffer",
           "notForBaby": true
         }
       ],
       "steps": [
-        "Süßkartoffeln schälen, würfeln und in Wasser 12–15 Min. weich kochen. Abgießen und mit 1 EL Butter und Muskat fein stampfen.",
-        "Rosenkohl putzen und halbieren. In einer Pfanne mit 1 EL Butter auf den Schnittflächen 5 Min. braun braten, 4 EL Wasser zugeben und zugedeckt 4 Min. garen.",
-        "Orangenschale abreiben, Saft auspressen. Saft zum Rosenkohl geben und einkochen, bis er glänzt.",
-        "Walnüsse hacken und in der restlichen Butter 2 Min. rösten. Püree und Rosenkohl salzen, anrichten und mit Walnussbutter und Orangenabrieb beträufeln. Wer mag, legt ein Spiegelei dazu."
+        "Süßkartoffeln schälen, würfeln und in Wasser 12–15 Min. weich kochen. Abgießen und mit 1 EL Butter und Muskat fein stampfen. Ein Drittel des Pürees für Tag 4 in eine Dose füllen.",
+        "Rosenkohl putzen und halbieren. In einer Pfanne mit 1 EL Butter auf den Schnittflächen 5 Min. braun braten, 5 EL Wasser zugeben und zugedeckt 6–7 Min. garen, bis er weich ist.",
+        "Clementinenschale abreiben, Saft auspressen und zum Rosenkohl geben. Einkochen, bis er glänzt.",
+        "Walnüsse hacken und in der restlichen Butter 2 Min. rösten. Püree und Rosenkohl salzen, anrichten und mit Walnussbutter und Clementinenabrieb beträufeln."
       ],
       "babyAfterStep": 3,
-      "baby": "Ungesalzenes Süßkartoffelpüree mit weichen, klein geschnittenen Rosenkohlhälften geben. Walnüsse nur fein gemahlen.",
-      "kniff": "Rosenkohl auf der Schnittfläche bräunen: Dabei entstehen süße Röstaromen, die das Bittere ausgleichen. Erst danach mit Deckel weich dünsten. Der Orangensaft kocht zu einer Glasur ein und passt perfekt zur Süßkartoffel.",
+      "baby": "Ungesalzenes Süßkartoffelpüree mit klein geschnittenem Rosenkohl. Vorher prüfen, ob er sich zwischen den Fingern zerdrücken lässt – sonst die Babyportion 2 Min. länger zugedeckt garen. Walnüsse nur fein gemahlen.",
+      "kniff": "Rosenkohl auf der Schnittfläche bräunen: Dabei entstehen süße Röstaromen, die das Bittere ausgleichen. Erst danach mit Deckel weich dünsten. Der Clementinensaft kocht zu einer Glasur ein und passt perfekt zur Süßkartoffel.",
       "allergens": [
         "milch",
-        "ei",
         "nuesse"
       ]
     },
     {
-      "id": "dez_w4_3",
+      "id": "dez_w4_n3",
       "day": 3,
       "label": "Alltag",
       "type": "veggie",
       "time": 35,
-      "title": "Warmer Kartoffelsalat mit Gurke, Schmand-Senf & Ei",
+      "title": "Kürbis-Kokos-Suppe mit Reisnudeln, Limette & Ingwer (Laksa-Art)",
       "ingredients": [
         {
-          "text": "800 g Kartoffeln",
-          "use": "kartoffeln",
-          "amount": 800
+          "text": "1 Hokkaido-Kürbis (ca. 1 kg)",
+          "use": "kuerbis",
+          "amount": 1
         },
         {
-          "text": "4 Gewürzgurken (150 g) + 4 EL Gurkenwasser",
-          "use": "gurken",
-          "amount": 150,
-          "notForBaby": true
+          "text": "1 Dose Kokosmilch (400 ml)",
+          "use": "kokosmilch",
+          "amount": 400
         },
         {
-          "text": "100 g Schmand",
-          "use": "schmand",
-          "amount": 100
+          "text": "200 g Reis-Bandnudeln",
+          "use": "reisnudeln",
+          "amount": 200
         },
         {
-          "text": "4 Eier"
+          "text": "2 Limetten",
+          "use": "limetten",
+          "amount": 2
+        },
+        {
+          "text": "1 Stück Ingwer (ca. 20 g)",
+          "use": "ingwer",
+          "amount": 20
+        },
+        {
+          "text": "2 EL rote Currypaste",
+          "notForBaby": true,
+          "use": "currypaste",
+          "amount": 30
         },
         {
           "text": "1 Zwiebel"
         },
         {
-          "text": "1 EL Senf",
+          "text": "2 Knoblauchzehen"
+        },
+        {
+          "text": "1 EL Rapsöl"
+        },
+        {
+          "text": "1 EL Sojasauce",
           "notForBaby": true
         },
         {
-          "text": "1 TL Gemüsebrühe",
-          "notForBaby": true
-        },
-        {
-          "text": "2 EL Rapsöl"
-        },
-        {
-          "text": "Salz, Pfeffer",
+          "text": "1 TL Zucker",
           "notForBaby": true
         }
       ],
       "steps": [
-        "Kartoffeln mit Schale in Wasser 20 Min. kochen. Eier in 10 Min. hart kochen und abschrecken.",
-        "Kartoffeln pellen, solange sie warm sind, und in Scheiben schneiden.",
-        "Zwiebel sehr fein würfeln und in 150 ml Wasser mit Brühe 2 Min. aufkochen. Heiß über die Kartoffeln gießen, Gurkenwasser zugeben und 10 Min. ziehen lassen.",
-        "Gurken würfeln. Schmand mit Senf, Öl, Salz und Pfeffer verrühren und mit den Gurken unterheben. Eier vierteln und dazu servieren."
+        "Kürbis waschen, entkernen und mit Schale in 2 cm Würfel schneiden. Zwiebel, Knoblauch und Ingwer fein würfeln.",
+        "Zwiebel, Knoblauch und Ingwer in Öl 4 Min. dünsten. Kürbis, Kokosmilch und 700 ml Wasser zugeben und zugedeckt 15 Min. köcheln, bis der Kürbis weich ist.",
+        "Ein Drittel der Kürbiswürfel herausnehmen, den Rest fein pürieren und die Würfel zurückgeben.",
+        "Currypaste in einer kleinen Pfanne 1 Min. anrösten und einrühren. Mit Sojasauce, Zucker und dem Saft von 1½ Limetten abschmecken.",
+        "Reisnudeln nach Packungsangabe in heißem Wasser ziehen lassen, abgießen und in Schalen verteilen. Suppe darübergeben und mit Limettenspalten servieren."
       ],
-      "babyAfterStep": 2,
-      "baby": "Ein paar warme, ungewürzte Kartoffelscheiben mit einem Klecks Schmand und fein gehacktem, hart gekochtem Ei abnehmen.",
-      "kniff": "Kartoffeln warm marinieren: Warme Kartoffeln saugen die heiße Brühe auf und werden „schlotzig“, so heißt das in Schwaben. Kalte Kartoffeln nehmen kaum noch Flüssigkeit auf, und der Salat wird trocken.",
+      "babyAfterStep": 3,
+      "baby": "Vor der Currypaste eine Portion abnehmen – mild, süßlich und cremig. Dazu weiche, klein geschnittene Reisnudeln.",
+      "kniff": "Süß, sauer, salzig, scharf: Die südostasiatische Küche balanciert vier Geschmäcker. Erst pürieren, dann mit Limette, Sojasauce und einer Prise Zucker abschmecken, bis keiner vorsticht. Ruhlman nennt Zucker ein Würzmittel wie Salz. Currypaste kurz anrösten – dann duftet sie, statt staubig zu schmecken.",
       "allergens": [
-        "milch",
-        "ei",
-        "senf"
+        "gluten",
+        "soja"
       ]
     },
     {
-      "id": "dez_w4_4",
+      "id": "dez_w4_n4",
       "day": 4,
-      "label": "Highlight",
-      "type": "fleisch",
-      "time": 100,
-      "title": "Festtags-Ofenhähnchen mit Orangenbutter, Rosenkohl & Röstkartoffeln",
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 20,
+      "title": "Wraps mit Süßkartoffel-Creme, Knusper-Kichererbsen & Rosenkohl-Clementinen-Slaw",
       "ingredients": [
         {
-          "text": "1 ganzes Hähnchen (ca. 1,2 kg, aufgetaut)",
-          "use": "haehnchen",
-          "amount": 1
+          "text": "Süßkartoffelpüree-Rest von Tag 2"
         },
         {
-          "text": "800 g Kartoffeln",
-          "use": "kartoffeln",
-          "amount": 800
+          "text": "8 Weizen-Wraps",
+          "use": "wraps",
+          "amount": 8
+        },
+        {
+          "text": "1 Dose Kichererbsen",
+          "use": "kichererbsen",
+          "amount": 1
         },
         {
           "text": "400 g Rosenkohl",
@@ -320,24 +401,28 @@
           "amount": 400
         },
         {
-          "text": "1½ Orangen",
-          "use": "orangen",
-          "amount": 1.5
+          "text": "4 Clementinen",
+          "use": "clementinen",
+          "amount": 4
         },
         {
-          "text": "4 EL weiche Butter"
+          "text": "250 g Joghurt",
+          "use": "joghurt",
+          "amount": 250
         },
         {
-          "text": "2 Knoblauchzehen"
+          "text": "1 TL Kreuzkümmel, 1 TL Paprikapulver"
         },
         {
-          "text": "1 TL getrockneter Thymian"
+          "text": "3 EL Olivenöl"
         },
         {
-          "text": "3 EL Rapsöl"
+          "text": "1 EL Balsamico",
+          "notForBaby": true
         },
         {
-          "text": "1 TL Mehl"
+          "text": "1 TL Honig",
+          "notForBaby": true
         },
         {
           "text": "Salz, Pfeffer",
@@ -345,85 +430,17 @@
         }
       ],
       "steps": [
-        "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Hähnchen innen und außen trocken tupfen. Butter mit Orangenabrieb, gehacktem Knoblauch und Thymian verkneten und vorsichtig unter die Brusthaut schieben. Die ausgepresste Orangenhälfte in den Bauch legen.",
-        "Kartoffeln schälen, halbieren und mit Öl auf einem Blech verteilen. Das Hähnchen in eine Form daneben setzen und 60–70 Min. braten, bis beim Einstechen in die Keule klarer Saft austritt. Nach 30 Min. den halbierten Rosenkohl zu den Kartoffeln geben.",
-        "Hähnchen 10 Min. ruhen lassen. In dieser Zeit den Bratensaft aus der Form mit dem Saft einer Orange und 100 ml Wasser aufkochen, mit Mehl (in etwas kaltem Wasser angerührt) binden und salzen.",
-        "Hähnchenhaut, Kartoffeln und Rosenkohl der Erwachsenen salzen und pfeffern. Das Hähnchen zerlegen und mit der Orangensauce servieren.",
-        "Übriges Fleisch noch heute von den Knochen lösen und für Tag 5 kühl stellen."
+        "Rosenkohl putzen und in hauchdünne Scheiben hobeln oder schneiden. 3 Clementinen schälen und in Stücke teilen, die vierte auspressen.",
+        "Kichererbsen abgießen und trocken tupfen. 2 EL fürs Baby beiseitelegen, den Rest in 1 EL Öl mit Kreuzkümmel und Paprika 6 Min. knusprig braten.",
+        "Süßkartoffelpüree erwärmen und den Joghurt glatt rühren.",
+        "Clementinensaft mit 2 EL Öl, Balsamico, Honig, Salz und Pfeffer verrühren und mit Rosenkohl und Clementinen mischen, 5 Min. ziehen lassen. Wraps in einer trockenen Pfanne kurz erwärmen, mit Süßkartoffelcreme bestreichen, mit Kichererbsen, Slaw und Joghurt füllen und aufrollen."
       ],
-      "babyAfterStep": 2,
-      "baby": "Ungesalzene Kartoffel- und Rosenkohlstücke abnehmen. Brustfleisch ohne Haut fein zupfen und mit etwas ungesalzenem Bratensaft befeuchten.",
-      "kniff": "Butter unter die Haut: So würzt sie das Brustfleisch direkt von oben und hält es saftig, während die Haut außen knusprig wird. Das Hähnchen nach dem Braten ruhen lassen, damit sich der Fleischsaft verteilt. Den Bratensaft zur Sauce einkochen – das ist Restaurantküche.",
+      "babyAfterStep": 3,
+      "baby": "Ein Stück Wrap mit Süßkartoffelcreme bestreichen und in Streifen schneiden. Dazu die beiseitegelegten weichen Kichererbsen zerdrückt und Joghurt. Roher Rosenkohl ist fürs Baby zu hart.",
+      "kniff": "Rohkost kurz salzen: Hauchdünner Rosenkohl wird mit Salz und Säure in wenigen Minuten zart, ohne seine Frische zu verlieren – Krautsalat im Schnelldurchgang. Ruhlman beginnt sein Buch nicht zufällig mit Salz: Es verändert, wie Gemüse schmeckt und sich anfühlt. Fünf Minuten im Dressing reichen.",
       "allergens": [
         "gluten",
         "milch"
-      ]
-    },
-    {
-      "id": "dez_w4_5",
-      "day": 5,
-      "label": "Reste-Fest",
-      "type": "fleisch",
-      "time": 30,
-      "title": "Festtags-Hash: Hähnchen, Süßkartoffel, Rosenkohl & Spiegelei",
-      "ingredients": [
-        {
-          "text": "Hähnchenreste von Tag 4"
-        },
-        {
-          "text": "400 g Kartoffeln",
-          "use": "kartoffeln",
-          "amount": 400
-        },
-        {
-          "text": "300 g Süßkartoffeln",
-          "use": "suesskartoffel",
-          "amount": 300
-        },
-        {
-          "text": "200 g Rosenkohl",
-          "use": "rosenkohl",
-          "amount": 200
-        },
-        {
-          "text": "½ Orange",
-          "use": "orangen",
-          "amount": 0.5
-        },
-        {
-          "text": "150 g Gewürzgurken (Rest)",
-          "use": "gurken",
-          "amount": 150,
-          "notForBaby": true
-        },
-        {
-          "text": "3 Eier"
-        },
-        {
-          "text": "1 Zwiebel"
-        },
-        {
-          "text": "1 TL Paprikapulver"
-        },
-        {
-          "text": "3 EL Rapsöl"
-        },
-        {
-          "text": "Salz, Pfeffer",
-          "notForBaby": true
-        }
-      ],
-      "steps": [
-        "Kartoffeln und Süßkartoffeln schälen, in 1 cm große Würfel schneiden und in einer großen Pfanne mit Öl zugedeckt 10 Min. braten.",
-        "Zwiebel würfeln, Rosenkohl vierteln. Beides mit Paprika zugeben und offen 8 Min. weiterbraten, bis alles gebräunt ist.",
-        "Hähnchenfleisch zupfen und 3 Min. mitbraten, bis es dampfend heiß ist. Mit Orangensaft ablöschen.",
-        "Salzen und pfeffern, Spiegeleier braten und auf den Hash setzen. Gewürzgurken dazu reichen."
-      ],
-      "babyAfterStep": 3,
-      "baby": "Weiche Würfel, Rosenkohl und gezupftes Hähnchen abnehmen, bevor gesalzen wird. Das Spiegelei fürs Baby von beiden Seiten durchbraten.",
-      "kniff": "Hash ist die klassische Resteküche Amerikas: Gewürfelte Kartoffeln braten in einer Schicht, bis sie Kruste haben, dann kommt alles andere dazu. Säure (Orange, Gurke) macht die gehaltvollen Reste wieder frisch.",
-      "allergens": [
-        "ei"
       ]
     }
   ]

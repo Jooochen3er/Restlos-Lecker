@@ -47,10 +47,24 @@ for (const weekId of plan.weeks) {
     }
   }
   const meals = w.meals || [];
-  if (meals.length !== 5) err(weekId, `${meals.length} statt 5 Gerichte`);
+  const v2 = w.format === 2;
+  if (v2) {
+    if (meals.length !== 4) err(weekId, `${meals.length} statt 3 Gerichte + Reste-Tag`);
+    meals.forEach((m, i) => {
+      const where = `${weekId}/${m.id}`;
+      if (!/^[a-z]{3}_w\d_/.test(m.id) || !m.id.startsWith(weekId + '_')) err(where, 'id muss mit der Wochen-id beginnen');
+      if (m.label !== (i < 3 ? 'Alltag' : 'Reste-Fest')) err(where, i < 3 ? 'Gerichte 1–3 sind "Alltag"' : 'Gericht 4 ist der Reste-Tag ("Reste-Fest")');
+      if (m.time > 45) err(where, `${m.time} Min. – höchstens 45 Min.`);
+    });
+    const meat = meals.slice(0, 3).filter(m => m.type !== 'veggie').length;
+    if (meat > 1) err(weekId, `${meat} Gerichte mit Fleisch/Fisch – höchstens 1 pro Woche`);
+    if (!meals.some(m => /suppe|topf|brühe|laksa|pasta|nudel|spaghetti|tagliatelle|linguine|orecchiette|penne|rigatoni|fusilli|gnocchi|e ceci|avgolemono|flädle/i.test(m.title))) warn(weekId, 'keine Suppe und keine Pasta in dieser Woche');
+    const r = meals[3];
+    if (r && !(r.ingredients || []).some(x => /rest|von tag|übrig/i.test(x.text))) err(`${weekId}/${r && r.id}`, 'Reste-Tag nutzt keine Reste (Zutat mit „Rest“ oder „von Tag …“ fehlt)');
+  } else if (meals.length !== 5) err(weekId, `${meals.length} statt 5 Gerichte`);
   meals.forEach((m, i) => {
     const where = `${weekId}/${m.id || 'Gericht ' + (i + 1)}`;
-    if (m.id !== `${weekId}_${i + 1}`) err(where, `id muss "${weekId}_${i + 1}" sein (stabile IDs, Migration)`);
+    if (!v2 && m.id !== `${weekId}_${i + 1}`) err(where, `id muss "${weekId}_${i + 1}" sein (stabile IDs, Migration)`);
     if (mealIds.has(m.id)) err(where, 'doppelte Gericht-id');
     mealIds.add(m.id);
     if (m.day !== i + 1) err(where, `day ${m.day} statt ${i + 1}`);

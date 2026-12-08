@@ -3,8 +3,9 @@
   "month": "Dezember",
   "monthNum": 12,
   "week": 3,
+  "format": 2,
   "title": "Sellerie, Lauch & Hähnchenschenkel",
-  "intro": "Neue Woche. Vier Hähnchenschenkel ergeben ein Ofengericht und aus Knochen und Resten eine echte Hühnersuppe. Knollensellerie und Lauch sind im Winter unschlagbar günstig.",
+  "intro": "Vier Hähnchenschenkel ergeben ein Ofengericht – und Knochen und Reste am Reste-Tag eine schnelle Hühnersuppe. Dazu Sellerie-Schnitzel und Lauch-Zitronen-Spaghetti. Knollensellerie und Lauch sind im Winter unschlagbar günstig.",
   "shopping": [
     {
       "id": "sellerie",
@@ -20,42 +21,33 @@
       "name": "Lauch",
       "qty": "3 Stangen",
       "amount": 3,
-      "unit": "Stangen",
+      "unit": "Stück",
       "price": 2.37,
       "section": "Obst & Gemüse"
     },
     {
       "id": "kartoffeln",
       "name": "Kartoffeln, festkochend",
-      "qty": "2 kg",
-      "amount": 2000,
+      "qty": "1,5 kg",
+      "amount": 1500,
       "unit": "g",
-      "price": 2.49,
+      "price": 1.99,
       "section": "Obst & Gemüse"
     },
     {
       "id": "zitrone",
-      "name": "Bio-Zitrone",
-      "qty": "1 Stück",
-      "amount": 1,
+      "name": "Bio-Zitronen",
+      "qty": "2 Stück",
+      "amount": 2,
       "unit": "Stück",
-      "price": 0.69,
+      "price": 1.29,
       "section": "Obst & Gemüse"
     },
     {
-      "id": "sahne",
-      "name": "Schlagsahne",
-      "qty": "200 g",
-      "amount": 200,
-      "unit": "g",
-      "price": 0.99,
-      "section": "Kühlregal"
-    },
-    {
       "id": "kaese",
-      "name": "Bergkäse oder Emmentaler, gerieben",
-      "qty": "200 g",
-      "amount": 200,
+      "name": "Bergkäse, gerieben",
+      "qty": "150 g",
+      "amount": 150,
       "unit": "g",
       "price": 1.79,
       "section": "Kühlregal"
@@ -75,15 +67,6 @@
         "section": "Trockenware & Konserven",
         "hint": "Tag 1: eine Dose Kichererbsen trocken tupfen und die letzten 25 Min. aufs Blech geben. Tag 3: Brühe aus Zwiebel, Sellerieschalen und Lauchgrün kochen (60 Min.) und die zweite Dose Kichererbsen statt Hähnchen hineingeben."
       }
-    },
-    {
-      "id": "feldsalat",
-      "name": "Feldsalat",
-      "qty": "150 g",
-      "amount": 150,
-      "unit": "g",
-      "price": 1.99,
-      "section": "Obst & Gemüse"
     }
   ],
   "pantry": [
@@ -106,12 +89,12 @@
       "section": "Trockenware & Konserven"
     },
     {
-      "id": "gewuerzgurken",
-      "name": "Gewürzgurken",
-      "qty": "1 Glas (370 g)",
-      "amount": 370,
+      "id": "spaghetti",
+      "name": "Spaghetti",
+      "qty": "500 g",
+      "amount": 500,
       "unit": "g",
-      "price": 1.29,
+      "price": 0.99,
       "section": "Trockenware & Konserven"
     }
   ],
@@ -121,7 +104,7 @@
       "day": 1,
       "label": "Alltag",
       "type": "fleisch",
-      "time": 60,
+      "time": 45,
       "title": "Ofen-Hähnchenschenkel mit Sellerie, Kartoffeln & Zitrone",
       "ingredients": [
         {
@@ -162,10 +145,10 @@
         }
       ],
       "steps": [
-        "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Kartoffeln mit Schale in Spalten schneiden, ein Drittel des Selleries schälen und würfeln (2 cm), Zwiebeln in Spalten schneiden. Mit 2 EL Öl, Thymian und 1 TL Paprika auf einem Blech mischen – ohne Salz.",
-        "Schenkel trocken tupfen, die Haut mit 1 EL Öl, Paprika und Salz einreiben und auf das Gemüse legen. 45–50 Min. backen, bis die Haut knusprig ist und beim Einstechen klarer Saft austritt.",
+        "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Kartoffeln mit Schale in Spalten schneiden, ein Drittel des Selleries schälen und würfeln (2 cm), Zwiebeln in Spalten schneiden. Mit 2 EL Öl, Thymian und 1 TL Paprika auf einem Blech mischen – ohne Salz.",
+        "Schenkel trocken tupfen, die Haut mit 1 EL Öl, Paprika und Salz einreiben und auf das Gemüse legen. 40 Min. backen, bis die Haut knusprig ist und beim Einstechen klarer Saft austritt.",
         "Gemüse und Kartoffeln auf den Tellern der Erwachsenen salzen und mit Zitronensaft beträufeln.",
-        "Von einem Schenkel das Fleisch lösen und für Tag 3 in einer Dose kühl stellen. Alle Knochen sammeln und ebenfalls kühl lagern – daraus wird die Suppe."
+        "Von einem Schenkel das Fleisch lösen und für Tag 4 in einer Dose kühl stellen. Alle Knochen sammeln und ebenfalls kühl lagern – daraus wird die Suppe."
       ],
       "babyAfterStep": 2,
       "baby": "Ungesalzene Kartoffelspalten ohne Schale und weichen Sellerie abnehmen. Fleisch ohne Haut vom Knochen lösen, Knorpel und kleine Knochen sorgfältig entfernen und klein zupfen.",
@@ -232,13 +215,13 @@
       ],
       "steps": [
         "Kartoffeln schälen und in Wasser 20 Min. weich kochen. Lauch in Ringe schneiden und in 1 EL Butter 5 Min. weich dünsten.",
-        "Sellerie schälen, in 1 cm dicke Scheiben schneiden und in ungesalzenem Wasser 8 Min. bissfest vorgaren. Gut abtropfen lassen.",
+        "Sellerie schälen, in 1 cm dicke Scheiben schneiden und in ungesalzenem Wasser 8 Min. bissfest vorgaren. Fürs Baby ein paar Selleriestreifen noch 6 Min. länger im Wasser lassen, bis sie ganz weich sind. Gut abtropfen lassen.",
         "Kartoffeln abgießen und mit Lauch, warmer Milch, restlicher Butter und Muskat stampfen.",
         "Selleriescheiben salzen und pfeffern, in Mehl, verquirltem Ei und Paniermehl wenden und in reichlich Öl je Seite 3 Min. goldbraun braten. Dabei die Pfanne leicht schwenken.",
         "Den Stampf salzen und alles mit Zitronenspalten servieren."
       ],
       "babyAfterStep": 3,
-      "baby": "Ungesalzenen Kartoffel-Lauch-Stampf und vorgegarte, unpanierte Selleriestreifen geben – die Panade ist für Babys zu hart.",
+      "baby": "Ungesalzenen Kartoffel-Lauch-Stampf mit den länger gegarten, unpanierten Selleriestreifen geben – bissfester Sellerie und Panade sind für Babys zu hart.",
       "kniff": "Sellerie vorgaren: Sonst ist die Panade schwarz, bevor die Knolle weich ist. In reichlich Fett und mit leichtem Schwenken der Pfanne wirft die Panade Wellen und löst sich vom Schnitzel – so wie beim Wiener Schnitzel.",
       "allergens": [
         "gluten",
@@ -248,15 +231,73 @@
       ]
     },
     {
-      "id": "dez_w3_3",
+      "id": "dez_w3_n3",
       "day": 3,
       "label": "Alltag",
-      "type": "fleisch",
-      "time": 80,
-      "title": "Hühner-Nudelsuppe mit Lauch aus selbstgekochter Brühe",
+      "type": "veggie",
+      "time": 25,
+      "title": "Spaghetti mit Lauch-Zitronen-Butter, Bergkäse & schwarzem Pfeffer",
       "ingredients": [
         {
-          "text": "Knochen und Fleisch von Tag 1"
+          "text": "300 g Spaghetti",
+          "use": "spaghetti",
+          "amount": 300
+        },
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
+          "amount": 1
+        },
+        {
+          "text": "1 Bio-Zitrone",
+          "use": "zitrone",
+          "amount": 1
+        },
+        {
+          "text": "100 g Bergkäse, gerieben",
+          "notForBaby": true,
+          "use": "kaese",
+          "amount": 100
+        },
+        {
+          "text": "3 EL kalte Butter"
+        },
+        {
+          "text": "1 Knoblauchzehe"
+        },
+        {
+          "text": "Schwarzer Pfeffer, frisch gemahlen",
+          "notForBaby": true
+        },
+        {
+          "text": "Salz",
+          "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Spaghetti in Wasser ohne Salz bissfest kochen und eine große Tasse Nudelwasser aufheben.",
+        "Lauch längs halbieren, gründlich waschen und in feine Halbringe schneiden. In 1 EL Butter mit 3 EL Wasser zugedeckt 8 Min. sehr weich dünsten, Knoblauch hineinreiben und 1 Min. mitgaren.",
+        "Spaghetti mit 100 ml Nudelwasser zum Lauch geben. Die restliche kalte Butter in Stücken unterschwenken, bis eine cremige, glänzende Sauce entsteht.",
+        "Vom Herd nehmen, Käse, Zitronenabrieb und etwas Saft unterrühren, kräftig pfeffern und mit Salz abschmecken."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Spaghetti mit weichem Lauch vor Käse, Zitrone und Pfeffer abnehmen und klein schneiden – der lange gedünstete Lauch ist butterweich.",
+      "kniff": "Kalte Butter bindet: Kalte Butterstücke in heißem, stärkehaltigem Nudelwasser schmelzen langsam und bilden eine Emulsion – eine cremige Sauce ganz ohne Sahne. Ruhlman widmet der Butter ein eigenes Kapitel. Wird es zu heiß, trennt sich die Butter in Fett; darum Pfanne bewegen, nicht kochen lassen.",
+      "allergens": [
+        "gluten",
+        "milch"
+      ]
+    },
+    {
+      "id": "dez_w3_3",
+      "day": 4,
+      "label": "Reste-Fest",
+      "type": "fleisch",
+      "time": 45,
+      "title": "Schnelle Hühnersuppe mit Lauch, Sellerie & Fadennudeln",
+      "ingredients": [
+        {
+          "text": "Knochen und Fleisch-Rest von Tag 1"
         },
         {
           "text": "1 Stange Lauch",
@@ -286,152 +327,31 @@
         {
           "text": "Salz",
           "notForBaby": true
+        },
+        {
+          "text": "20 g Bergkäse zum Bestreuen",
+          "notForBaby": true,
+          "use": "kaese",
+          "amount": 20
+        },
+        {
+          "text": "1 TL Gemüsebrühe",
+          "notForBaby": true
         }
       ],
       "steps": [
-        "Knochen, halbierte Zwiebel mit Schale, Selleriereste und das grüne Lauchende mit Lorbeer und Pfefferkörnern in 1,5 l kaltem Wasser aufsetzen. Langsam aufkochen, Schaum abschöpfen und 60 Min. leise simmern lassen – nicht sprudelnd kochen.",
-        "Die Brühe durch ein Sieb gießen. Den weißen Lauch in Ringe und den Sellerie in kleine Würfel schneiden.",
+        "Knochen, halbierte Zwiebel mit Schale, Selleriereste und das grüne Lauchende mit Lorbeer und Pfefferkörnern in 1,3 l kaltem Wasser aufsetzen. Langsam aufkochen, Schaum abschöpfen und 30 Min. leise simmern lassen – nicht sprudelnd kochen.",
+        "Die Brühe durch ein Sieb gießen. Den weißen Lauch in feine Ringe und den Sellerie in kleine Würfel schneiden.",
         "Lauch, Sellerie und Nudeln in der Brühe 8 Min. garen. Das Fleisch von Tag 1 zupfen und darin erhitzen, bis es dampfend heiß ist.",
-        "Mit Salz abschmecken."
+        "Brühpulver einrühren, mit Salz abschmecken und mit etwas Bergkäse bestreuen."
       ],
       "babyAfterStep": 3,
       "baby": "Die ungesalzene Suppe abnehmen, Nudeln, Gemüse und fein gezupftes Fleisch herausfischen und leicht zerdrücken. Mit etwas Brühe anfeuchten.",
-      "kniff": "Brühe kalt aufsetzen und nur simmern lassen: Dann lösen sich Eiweiß und Gelatine langsam, und die Brühe bleibt klar. Sprudelndes Kochen macht sie trüb. Die Zwiebelschale färbt sie goldgelb.",
+      "kniff": "Kalt aufsetzen und simmern: Knochen in kaltem Wasser langsam erhitzen und nur leise köcheln lassen, dann bleibt die Brühe klar. Schon 30 Minuten holen viel Geschmack aus den gebratenen Knochen – Ruhlman empfiehlt, Brühe öfter selbst zu machen, weil sie aus Resten fast nichts kostet. Die Zwiebelschale färbt sie goldgelb.",
       "allergens": [
         "gluten",
-        "sellerie"
-      ]
-    },
-    {
-      "id": "dez_w3_4",
-      "day": 4,
-      "label": "Highlight",
-      "type": "veggie",
-      "time": 70,
-      "title": "Kartoffel-Lauch-Gratin mit Sellerie & Bergkäse-Kruste",
-      "ingredients": [
-        {
-          "text": "500 g Kartoffeln",
-          "use": "kartoffeln",
-          "amount": 500
-        },
-        {
-          "text": "200 g Knollensellerie",
-          "use": "sellerie",
-          "amount": 0.2
-        },
-        {
-          "text": "1 Stange Lauch",
-          "use": "lauch",
-          "amount": 1
-        },
-        {
-          "text": "200 g Sahne",
-          "use": "sahne",
-          "amount": 200
-        },
-        {
-          "text": "120 g Bergkäse",
-          "use": "kaese",
-          "amount": 120,
-          "notForBaby": true
-        },
-        {
-          "text": "200 ml Milch"
-        },
-        {
-          "text": "1 Knoblauchzehe"
-        },
-        {
-          "text": "1 Prise Muskat"
-        },
-        {
-          "text": "1 EL Butter"
-        },
-        {
-          "text": "Salz, Pfeffer",
-          "notForBaby": true
-        }
-      ],
-      "steps": [
-        "Ofen auf 180 °C Ober-/Unterhitze vorheizen. Kartoffeln und Sellerie schälen und in 3 mm dünne Scheiben hobeln, nicht waschen. Lauch in Ringe schneiden.",
-        "Sahne und Milch mit dem angedrückten Knoblauch und Muskat aufkochen.",
-        "Eine Auflaufform mit Butter einfetten. Kartoffeln, Sellerie und Lauch dachziegelartig einschichten, dabei salzen und pfeffern. Die heiße Sahne-Milch angießen.",
-        "Mit Käse bestreuen und 45 Min. backen, bis die Oberfläche goldbraun ist und ein Messer ohne Widerstand hineingleitet.",
-        "Vor dem Anschneiden 10 Min. ruhen lassen."
-      ],
-      "babyAfterStep": 2,
-      "baby": "Für das Baby eine kleine ofenfeste Tasse mit ein paar Scheiben und etwas Sahne-Milch füllen – ohne Salz und mit nur ein paar Krümeln Käse – und mitbacken.",
-      "kniff": "Die Kartoffeln nach dem Schneiden nicht waschen: Ihre Stärke bindet die Sahne. Heiße Flüssigkeit verkürzt die Backzeit, und die Ruhezeit lässt das Gratin fest werden, damit es sich sauber schneiden lässt.",
-      "allergens": [
         "milch",
         "sellerie"
-      ]
-    },
-    {
-      "id": "dez_w3_5",
-      "day": 5,
-      "label": "Reste-Fest",
-      "type": "veggie",
-      "time": 35,
-      "title": "Ofen-Raclette mit Kartoffeln, Bergkäse, Gewürzgurken & Feldsalat",
-      "ingredients": [
-        {
-          "text": "300 g Kartoffeln",
-          "use": "kartoffeln",
-          "amount": 300
-        },
-        {
-          "text": "Gratin-Reste von Tag 4 (optional)"
-        },
-        {
-          "text": "80 g Bergkäse, gerieben",
-          "notForBaby": true,
-          "use": "kaese",
-          "amount": 80
-        },
-        {
-          "text": "150 g Feldsalat",
-          "notForBaby": true,
-          "use": "feldsalat",
-          "amount": 150
-        },
-        {
-          "text": "4 Gewürzgurken (ca. 150 g)",
-          "notForBaby": true,
-          "use": "gewuerzgurken",
-          "amount": 150
-        },
-        {
-          "text": "1 Zwiebel"
-        },
-        {
-          "text": "1 TL Paprikapulver"
-        },
-        {
-          "text": "1 EL Butter"
-        },
-        {
-          "text": "2 EL Olivenöl, 1 EL Balsamico, 1 TL Senf für den Salat",
-          "notForBaby": true
-        },
-        {
-          "text": "Salz, Pfeffer",
-          "notForBaby": true
-        }
-      ],
-      "steps": [
-        "Kartoffeln mit Schale in Wasser 20 Min. kochen, abgießen und halbieren. Ofen auf 220 °C (Grill, falls vorhanden) vorheizen.",
-        "Kartoffeln mit der Schnittfläche nach oben auf ein Blech setzen, die Gratin-Reste in einer kleinen Form danebenstellen. Zwiebel in feine Ringe schneiden.",
-        "Kartoffeln salzen, mit Zwiebelringen und Käse belegen, mit Paprika bestäuben und 8–10 Min. überbacken, bis der Käse blubbert.",
-        "Feldsalat waschen und mit Öl, Balsamico, Senf, Salz und Pfeffer anmachen. Raclette-Kartoffeln mit Gewürzgurken und Salat servieren."
-      ],
-      "babyAfterStep": 2,
-      "baby": "Ein paar Kartoffelhälften ohne Salz und Käse abnehmen, mit etwas Butter zerdrücken und eine kleine Portion warmes Gratin dazugeben. Geschmolzener Käse ist zu salzig, Feldsalat noch zu schwer zu kauen.",
-      "kniff": "Raclette ohne Gerät: Pellkartoffeln halbieren, Käse darauf und ab unter den heißen Ofengrill. Saure Beilagen wie Gewürzgurken und Zwiebeln gehören dazu – die Säure schneidet durch das Fett des Käses und macht das Essen leichter.",
-      "allergens": [
-        "milch",
-        "senf"
       ]
     }
   ]

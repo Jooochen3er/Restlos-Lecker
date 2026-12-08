@@ -1,6 +1,6 @@
 # Restlos Lecker – Familienküche
 
-Einmal einkaufen, fünf Abende kochen: saisonale Wochenpläne für das ganze Jahr (48 Wochen, 240 Rezepte), gerechnet für 2 Erwachsene plus Kind. Mit Einkaufsliste, Kostenschätzung, Kinderportion, Küchen-Kniffen, Portionsrechner, vegetarischer Variante, Allergie-Hinweisen, Erinnerungen, Druckansicht und dunklem Design. Läuft als installierbare Web-App (PWA) auf GitHub Pages, auch offline.
+Einmal einkaufen, drei schnelle Rezepte plus Reste-Tag: saisonale Wochenpläne für das ganze Jahr (48 Wochen), gerechnet für 2 Erwachsene plus Kind. Mit Einkaufsliste, Kostenschätzung, Kinderportion, Küchen-Kniffen, Portionsrechner, vegetarischer Variante, Allergie-Hinweisen, Erinnerungen und dunklem Design. Läuft als installierbare Web-App (PWA) auf GitHub Pages, auch offline.
 
 ## Ordnerstruktur
 
@@ -73,3 +73,16 @@ Der Service Worker startet die App sofort aus dem Speicher und sieht gleichzeiti
 
 - Roboto Slab: Apache License 2.0 (siehe `fonts/`)
 - SortableJS: MIT
+
+## Umbau auf 3 Rezepte + Reste-Tag (ab Version 6)
+
+Wochen im neuen Format haben in ihrer Datei `"format": 2` und genau vier Gerichte: drei Alltagsrezepte (`label: "Alltag"`) und einen Reste-Tag (`label: "Reste-Fest"`). Regeln, die `scripts/validate.mjs` prüft:
+
+- höchstens 45 Minuten pro Gericht
+- höchstens ein Gericht mit Fleisch oder Fisch pro Woche (Reste-Tag ausgenommen)
+- der Reste-Tag nutzt Reste (eine Zutat mit „Rest“ oder „von Tag …“)
+- Warnung, wenn es weder Suppe noch Pasta gibt
+
+Bleibende Rezepte behalten ihre bisherige id, damit Notizen und Bewertungen daran hängen bleiben. Neue Rezepte bekommen ids wie `dez_w1_n2`. Wochen ohne `format: 2` zeigt die App mit dem Hinweis „Diese Woche wird gerade umgebaut“.
+
+Im Kniff-Lexikon gibt es die Rubrik „Ruhlman“ mit 20 Grundtechniken nach Michael Ruhlmans „Ruhlman’s Twenty“ (in `data/plan.json` unter `ruhlman`).

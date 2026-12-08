@@ -3,70 +3,89 @@
   "month": "Dezember",
   "monthNum": 12,
   "week": 2,
-  "title": "Maronen, Birne & Spätzle",
-  "intro": "Adventswoche mit Maronen und Birnen. Das Hähnchen gibt es an Tag 2, die frischen Spätzle halten im Kühlschrank bis Tag 5.",
+  "format": 2,
+  "title": "Suppen & Pasta: Lauch, Birne & Zitrone",
+  "intro": "Zwei Suppen mit Einlage und eine besondere Pasta. Die Pfannkuchen von Tag 1 werden doppelt gebacken – am Reste-Tag werden sie gefüllt und überbacken.",
   "shopping": [
     {
-      "id": "birnen",
-      "name": "Birnen",
-      "qty": "4 Stück (ca. 800 g)",
-      "amount": 4,
+      "id": "lauch",
+      "name": "Lauch",
+      "qty": "3 Stangen",
+      "amount": 3,
       "unit": "Stück",
-      "price": 2.39,
+      "price": 2.37,
       "section": "Obst & Gemüse"
     },
     {
-      "id": "pastinaken",
-      "name": "Pastinaken",
+      "id": "moehren",
+      "name": "Möhren",
       "qty": "500 g",
       "amount": 500,
       "unit": "g",
+      "price": 0.79,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "birnen",
+      "name": "Birnen",
+      "qty": "3 Stück (ca. 600 g)",
+      "amount": 3,
+      "unit": "Stück",
       "price": 1.99,
       "section": "Obst & Gemüse"
     },
     {
-      "id": "feldsalat",
-      "name": "Feldsalat",
+      "id": "radicchio",
+      "name": "Radicchio",
+      "qty": "1 Kopf (ca. 300 g)",
+      "amount": 1,
+      "unit": "Stück",
+      "price": 1.49,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "zitronen",
+      "name": "Bio-Zitronen",
+      "qty": "2 Stück",
+      "amount": 2,
+      "unit": "Stück",
+      "price": 1.29,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie, glatt",
+      "qty": "1 Bund",
+      "amount": 1,
+      "unit": "Bund",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "qty": "1 Bund",
+      "amount": 1,
+      "unit": "Bund",
+      "price": 0.99,
+      "section": "Obst & Gemüse"
+    },
+    {
+      "id": "ricotta",
+      "name": "Ricotta",
+      "qty": "250 g",
+      "amount": 250,
+      "unit": "g",
+      "price": 1.29,
+      "section": "Kühlregal"
+    },
+    {
+      "id": "gorgonzola",
+      "name": "Gorgonzola",
       "qty": "150 g",
       "amount": 150,
       "unit": "g",
-      "price": 1.99,
-      "section": "Obst & Gemüse"
-    },
-    {
-      "id": "maronen",
-      "name": "Maronen, vorgegart",
-      "qty": "200 g",
-      "amount": 200,
-      "unit": "g",
-      "price": 2.49,
-      "section": "Obst & Gemüse"
-    },
-    {
-      "id": "spaetzle",
-      "name": "Frische Spätzle",
-      "qty": "2 × 500 g",
-      "amount": 1000,
-      "unit": "g",
-      "price": 2.98,
-      "section": "Kühlregal"
-    },
-    {
-      "id": "cremefraiche",
-      "name": "Crème fraîche",
-      "qty": "200 g",
-      "amount": 200,
-      "unit": "g",
-      "price": 1.19,
-      "section": "Kühlregal"
-    },
-    {
-      "id": "grana",
-      "name": "Grana Padano / ital. Hartkäse",
-      "qty": "200 g",
-      "amount": 200,
-      "unit": "g",
-      "price": 3.29,
+      "price": 1.79,
       "section": "Kühlregal"
     },
     {
@@ -75,7 +94,7 @@
       "qty": "400 g",
       "amount": 400,
       "unit": "g",
-      "price": 4.99,
+      "price": 4.49,
       "section": "Fleisch & Fisch",
       "veggie": {
         "name": "Natur-Tofu",
@@ -87,228 +106,97 @@
         ],
         "hint": "Tofu 10 Min. pressen, wie das Hähnchen in Streifen oder Stücke schneiden und rundum knusprig braten (ca. 8 Min.). Bei Ofengerichten die letzten 20 Min. mitbacken."
       }
-    },
-    {
-      "id": "kartoffeln",
-      "name": "Kartoffeln, mehligkochend",
-      "qty": "1 kg",
-      "amount": 1000,
-      "unit": "g",
-      "price": 1.49,
-      "section": "Obst & Gemüse"
     }
   ],
   "pantry": [
     {
-      "id": "risottoreis",
-      "name": "Risottoreis (Arborio)",
+      "id": "nudeln",
+      "name": "Nudeln (z. B. Penne oder Fusilli)",
       "qty": "500 g",
       "amount": 500,
       "unit": "g",
-      "price": 1.49,
+      "price": 0.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "walnuss",
+      "name": "Walnusskerne",
+      "qty": "100 g",
+      "amount": 100,
+      "unit": "g",
+      "price": 1.99,
+      "section": "Trockenware & Konserven"
+    },
+    {
+      "id": "kritharaki",
+      "name": "Kritharaki (griechische Nudeln in Reisform)",
+      "qty": "500 g",
+      "amount": 500,
+      "unit": "g",
+      "price": 1.29,
       "section": "Trockenware & Konserven"
     }
   ],
   "meals": [
     {
-      "id": "dez_w2_1",
+      "id": "dez_w2_n1",
       "day": 1,
       "label": "Alltag",
       "type": "veggie",
-      "time": 20,
-      "title": "Maronen-Spätzle-Pfanne mit karamellisierter Birne & Crème fraîche",
-      "ingredients": [
-        {
-          "text": "400 g frische Spätzle",
-          "use": "spaetzle",
-          "amount": 400
-        },
-        {
-          "text": "60 g Maronen",
-          "use": "maronen",
-          "amount": 60
-        },
-        {
-          "text": "1 Birne",
-          "use": "birnen",
-          "amount": 1
-        },
-        {
-          "text": "70 g Crème fraîche",
-          "use": "cremefraiche",
-          "amount": 70
-        },
-        {
-          "text": "30 g Grana Padano",
-          "use": "grana",
-          "amount": 30,
-          "notForBaby": true
-        },
-        {
-          "text": "1 Zwiebel"
-        },
-        {
-          "text": "2 EL Butter"
-        },
-        {
-          "text": "1 TL getrockneter Thymian"
-        },
-        {
-          "text": "Salz, Pfeffer",
-          "notForBaby": true
-        }
-      ],
-      "steps": [
-        "Zwiebel in Streifen schneiden, Maronen grob hacken, Birne entkernen und in Spalten schneiden.",
-        "1 EL Butter in einer großen Pfanne erhitzen und die Birnenspalten je Seite 2 Min. goldbraun braten. Herausnehmen.",
-        "Restliche Butter zugeben, Zwiebel 3 Min. dünsten, dann Spätzle und Maronen 5–6 Min. goldbraun braten. Thymian zugeben.",
-        "Crème fraîche mit 3 EL Wasser unterrühren und die Birnen obenauf legen.",
-        "Mit Salz und Pfeffer würzen und den Käse darüberhobeln."
-      ],
-      "babyAfterStep": 4,
-      "baby": "Spätzle mit weichen Birnenstücken und zerdrückten Maronen geben, vor dem Salzen und ohne Käse. Maronen immer zerdrücken, nie als ganze Stücke.",
-      "kniff": "Obst getrennt braten: In der vollen Pfanne würde die Birne dämpfen. Allein und in Butter karamellisiert ihr Zucker. Süßes Obst und salziger Käse sind eine klassische Bistro-Kombination.",
-      "allergens": [
-        "gluten",
-        "milch",
-        "ei"
-      ]
-    },
-    {
-      "id": "dez_w2_2",
-      "day": 2,
-      "label": "Alltag",
-      "type": "fleisch",
-      "time": 30,
-      "title": "Hähnchen-Geschnetzeltes in Senf-Rahm mit Kartoffelstampf & Feldsalat",
-      "ingredients": [
-        {
-          "text": "400 g Hähnchenbrust",
-          "use": "haehnchen",
-          "amount": 400
-        },
-        {
-          "text": "800 g Kartoffeln, mehligkochend",
-          "use": "kartoffeln",
-          "amount": 800
-        },
-        {
-          "text": "1 EL Butter"
-        },
-        {
-          "text": "150 ml Milch"
-        },
-        {
-          "text": "100 g Crème fraîche",
-          "use": "cremefraiche",
-          "amount": 100
-        },
-        {
-          "text": "75 g Feldsalat",
-          "use": "feldsalat",
-          "amount": 75,
-          "notForBaby": true
-        },
-        {
-          "text": "1 Zwiebel"
-        },
-        {
-          "text": "1 TL Mehl"
-        },
-        {
-          "text": "1 EL Senf",
-          "notForBaby": true
-        },
-        {
-          "text": "1 TL Gemüsebrühe",
-          "notForBaby": true
-        },
-        {
-          "text": "2 EL Olivenöl, 1 EL Balsamico für den Salat",
-          "notForBaby": true
-        },
-        {
-          "text": "Salz, Pfeffer",
-          "notForBaby": true
-        }
-      ],
-      "steps": [
-        "Kartoffeln schälen, in Stücke schneiden und in Wasser 18 Min. weich kochen. Abgießen, ausdampfen lassen und mit 150 ml warmer Milch und 1 EL Butter stampfen.",
-        "Hähnchen in dünne Streifen schneiden und mit dem Mehl bestäuben. Zwiebel fein würfeln.",
-        "Öl in einer Pfanne sehr heiß werden lassen und das Hähnchen 4 Min. scharf anbraten, bis es durchgegart ist. Zwiebel 2 Min. mitbraten.",
-        "Crème fraîche und 150 ml Wasser zugeben und 3 Min. sämig einkochen lassen.",
-        "Herd ausschalten, Senf und Brühe einrühren, salzen und pfeffern. Feldsalat waschen und mit Öl, Balsamico und einer Prise Salz anmachen."
-      ],
-      "babyAfterStep": 4,
-      "baby": "Hähnchen mit Rahmsauce und ungesalzenem Kartoffelstampf abnehmen, bevor Senf und Brühe dazukommen. Fleisch quer zur Faser fein schneiden. Feldsalat ist fürs Baby noch schwer zu kauen.",
-      "kniff": "Mehl aufs Fleisch: Die dünne Schicht bräunt schneller und bindet später die Sauce. Senf kommt erst bei ausgeschaltetem Herd dazu – kocht er mit, verliert er seine Schärfe und wird bitter.",
-      "allergens": [
-        "gluten",
-        "milch",
-        "senf"
-      ]
-    },
-    {
-      "id": "dez_w2_3",
-      "day": 3,
-      "label": "Alltag",
-      "type": "veggie",
       "time": 35,
-      "title": "Maronen-Pastinaken-Velouté mit Spätzle-Croutons",
+      "title": "Flädlesuppe mit Lauch, Möhre & Kräuter-Pfannkuchenstreifen",
       "ingredients": [
         {
-          "text": "400 g Pastinaken",
-          "use": "pastinaken",
-          "amount": 400
+          "text": "250 g Mehl"
         },
         {
-          "text": "80 g Maronen",
-          "use": "maronen",
-          "amount": 80
+          "text": "4 Eier"
         },
         {
-          "text": "1 Birne",
-          "use": "birnen",
+          "text": "500 ml Milch"
+        },
+        {
+          "text": "½ Bund Petersilie",
+          "use": "petersilie",
+          "amount": 0.5
+        },
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
           "amount": 1
         },
         {
-          "text": "200 g Spätzle",
-          "use": "spaetzle",
-          "amount": 200
-        },
-        {
-          "text": "30 g Crème fraîche",
-          "use": "cremefraiche",
-          "amount": 30
+          "text": "300 g Möhren",
+          "use": "moehren",
+          "amount": 300
         },
         {
           "text": "1 Zwiebel"
         },
         {
           "text": "2 EL Butter"
+        },
+        {
+          "text": "2 TL Gemüsebrühe",
+          "notForBaby": true
         },
         {
           "text": "1 Prise Muskat"
         },
         {
-          "text": "1 TL Gemüsebrühe",
-          "notForBaby": true
-        },
-        {
           "text": "Salz, Pfeffer",
           "notForBaby": true
         }
       ],
       "steps": [
-        "Zwiebel würfeln, Pastinaken schälen und in Scheiben schneiden, Birne schälen und würfeln.",
-        "In 1 EL Butter 3 Min. anschwitzen. Maronen und 900 ml Wasser zugeben und 15 Min. köcheln.",
-        "Sehr fein pürieren und die Crème fraîche einrühren.",
-        "Mit Brühe, Salz, Pfeffer und Muskat abschmecken.",
-        "Spätzle in der restlichen Butter 5 Min. knusprig braten und als Croutons auf die Suppe geben."
+        "Mehl, Eier und Milch glatt verquirlen, Petersilie fein hacken und unterrühren. Den Teig 10 Min. ruhen lassen.",
+        "Lauch in feine Ringe, Möhren in dünne Scheiben schneiden, Zwiebel würfeln. In 1 EL Butter 4 Min. andünsten, 1,2 l Wasser angießen und 12 Min. köcheln, bis das Gemüse weich ist.",
+        "Inzwischen in einer beschichteten Pfanne mit wenig Butter dünne Pfannkuchen backen, je Seite etwa 1 Min. Die Hälfte davon abgedeckt für Tag 4 in den Kühlschrank legen.",
+        "Brühe in die Suppe rühren und mit Muskat, Salz und Pfeffer abschmecken. Die übrigen Pfannkuchen aufrollen, in feine Streifen schneiden, in Teller verteilen und mit der heißen Suppe übergießen."
       ],
       "babyAfterStep": 3,
-      "baby": "Die ungesalzene Suppe ist ein süßlich-milder Brei. Ein paar weiche, nicht knusprige Spätzle dazugeben.",
-      "kniff": "Eine Velouté (französisch „samtig“) bekommt ihre Bindung vom Gemüse selbst: Pastinaken und Maronen bringen so viel Stärke mit, dass kein Mehl nötig ist. Lange pürieren macht sie seidig.",
+      "baby": "Gemüse mit etwas Kochwasser vor der Brühe abnehmen und zerdrücken. Dazu Pfannkuchenstreifen zum Greifen – das Ei ist darin ganz durchgebacken.",
+      "kniff": "Teig nach Verhältnis: Wer sich ein Verhältnis merkt, braucht kein Rezept – das ist der Kern von Michael Ruhlmans Buch „Ratio“. Für dünne Pfannkuchen bewährt: gleich viel Mehl wie Ei (2 Eier wiegen etwa 125 g) und doppelt so viel Milch. 10 Min. Ruhe machen den Teig geschmeidig, dann reißen die Pfannkuchen nicht.",
       "allergens": [
         "gluten",
         "milch",
@@ -316,50 +204,52 @@
       ]
     },
     {
-      "id": "dez_w2_4",
-      "day": 4,
-      "label": "Highlight",
-      "type": "veggie",
-      "time": 45,
-      "title": "Maronen-Risotto mit karamellisierter Birne & Grana-Chip",
+      "id": "dez_w2_n2",
+      "day": 2,
+      "label": "Alltag",
+      "type": "fleisch",
+      "time": 40,
+      "title": "Griechische Zitronen-Hühnersuppe (Avgolemono) mit Kritharaki & Dill",
       "ingredients": [
         {
-          "text": "300 g Risottoreis",
-          "use": "risottoreis",
-          "amount": 300
+          "text": "400 g Hähnchenbrustfilet",
+          "use": "haehnchen",
+          "amount": 400
         },
         {
-          "text": "60 g Maronen",
-          "use": "maronen",
-          "amount": 60
+          "text": "150 g Kritharaki",
+          "use": "kritharaki",
+          "amount": 150
         },
         {
-          "text": "1 Birne",
-          "use": "birnen",
+          "text": "1 Stange Lauch",
+          "use": "lauch",
           "amount": 1
         },
         {
-          "text": "100 g Pastinaken",
-          "use": "pastinaken",
-          "amount": 100
+          "text": "200 g Möhren",
+          "use": "moehren",
+          "amount": 200
         },
         {
-          "text": "60 g Grana Padano",
-          "use": "grana",
-          "amount": 60,
+          "text": "1½ Bio-Zitronen (Saft)",
+          "use": "zitronen",
+          "amount": 1.5
+        },
+        {
+          "text": "2 Eier",
           "notForBaby": true
         },
         {
-          "text": "1 Zwiebel"
+          "text": "1 Bund Dill",
+          "use": "dill",
+          "amount": 1
         },
         {
-          "text": "3 EL Butter"
+          "text": "1 Lorbeerblatt"
         },
         {
-          "text": "1 Prise Zucker"
-        },
-        {
-          "text": "1 EL Gemüsebrühe",
+          "text": "2 TL Gemüsebrühe",
           "notForBaby": true
         },
         {
@@ -368,43 +258,106 @@
         }
       ],
       "steps": [
-        "Für die Chips 20 g Käse fein reiben, in 4 Häufchen in eine beschichtete Pfanne geben und bei mittlerer Hitze schmelzen, bis sie goldbraun sind. Auf Backpapier abkühlen lassen.",
-        "1 l Wasser erhitzen. Zwiebel und Pastinaken sehr fein würfeln und in 1 EL Butter glasig dünsten. Den Reis 2 Min. mitrösten. Dann schöpfkellenweise heißes Wasser angießen und unter häufigem Rühren 18 Min. garen.",
-        "Maronen grob hacken und für die letzten 5 Min. untermischen.",
-        "Die Brühe, 1 EL kalte Butter und den restlichen Käse kräftig einrühren. Zugedeckt 2 Min. ruhen lassen.",
-        "Die Birne in Spalten schneiden und in der restlichen Butter mit Zucker goldbraun karamellisieren. Risotto anrichten, mit Birne und einem Grana-Chip krönen und pfeffern."
+        "Hähnchen mit Lorbeer in 1,3 l kaltem Wasser aufsetzen, aufkochen und bei kleinster Hitze 15 Min. sanft ziehen lassen. Herausnehmen.",
+        "Lauch in Ringe und Möhren in kleine Würfel schneiden und mit den Kritharaki in der Brühe 10 Min. köcheln. Hähnchen in feine Streifen zupfen und zurückgeben.",
+        "Brühpulver einrühren. Eier mit dem Zitronensaft in einer Schüssel schaumig schlagen und unter ständigem Rühren nach und nach 2 Kellen heiße Suppe einrühren.",
+        "Topf vom Herd nehmen, die Ei-Zitronen-Mischung einrühren und 2 Min. unter Rühren ziehen lassen, bis die Suppe leicht sämig wird – nicht mehr kochen. Mit gehacktem Dill, Salz und Pfeffer abschmecken."
       ],
-      "babyAfterStep": 3,
-      "baby": "Risotto vor Brühe und Käse abnehmen. Es ist von sich aus cremig. Weiche Birnenstücke ohne Zucker extra dünsten.",
-      "kniff": "Mantecatura heißt der letzte Schritt im Risotto: Kalte Butter und Käse werden kräftig eingerührt. Dabei verbinden sie sich mit der Reisstärke zu einer cremigen Emulsion. Der Käse-Chip (Frico) ist geschmolzener Käse, sonst nichts.",
+      "babyAfterStep": 2,
+      "baby": "Vor Brühpulver und Ei-Zitrone eine Portion Hähnchen, Kritharaki und Gemüse abnehmen und klein schneiden. Die Ei-Zitronen-Bindung wird nicht durchgekocht und ist deshalb nichts fürs Baby.",
+      "kniff": "Ei temperieren: Kommt rohes Ei direkt in heiße Suppe, stockt es zu Flocken. Rührt man erst etwas heiße Brühe ins Ei, wird es langsam erwärmt und bindet die Suppe seidig – Ruhlman zählt das Ei zu den vielseitigsten Werkzeugen der Küche. Das Hähnchen nur sanft ziehen lassen (pochieren), dann bleibt es saftig.",
       "allergens": [
-        "milch"
+        "gluten",
+        "ei"
       ]
     },
     {
-      "id": "dez_w2_5",
-      "day": 5,
-      "label": "Reste-Fest",
+      "id": "dez_w2_n3",
+      "day": 3,
+      "label": "Alltag",
       "type": "veggie",
       "time": 25,
-      "title": "Kässpätzle mit Röstzwiebeln & Birnen-Feldsalat",
+      "title": "Radicchio-Birnen-Pasta mit Gorgonzola & Walnüssen",
       "ingredients": [
         {
-          "text": "400 g Spätzle",
-          "use": "spaetzle",
-          "amount": 400
+          "text": "300 g Nudeln (Rigatoni oder Penne)",
+          "use": "nudeln",
+          "amount": 300
         },
         {
-          "text": "80 g Grana Padano",
-          "use": "grana",
-          "amount": 80,
+          "text": "1 Kopf Radicchio",
+          "use": "radicchio",
+          "amount": 1
+        },
+        {
+          "text": "2 Birnen",
+          "use": "birnen",
+          "amount": 2
+        },
+        {
+          "text": "120 g Gorgonzola",
+          "notForBaby": true,
+          "use": "gorgonzola",
+          "amount": 120
+        },
+        {
+          "text": "40 g Walnusskerne",
+          "notForBaby": true,
+          "use": "walnuss",
+          "amount": 40
+        },
+        {
+          "text": "½ Bio-Zitrone",
+          "use": "zitronen",
+          "amount": 0.5
+        },
+        {
+          "text": "2 EL Butter"
+        },
+        {
+          "text": "1 TL Honig",
           "notForBaby": true
         },
         {
-          "text": "75 g Feldsalat",
-          "use": "feldsalat",
-          "amount": 75,
+          "text": "Salz, Pfeffer",
           "notForBaby": true
+        }
+      ],
+      "steps": [
+        "Nudeln in Wasser ohne Salz bissfest kochen, eine Tasse Nudelwasser aufheben. Walnüsse in einer trockenen Pfanne rösten und grob hacken.",
+        "Birnen in Spalten schneiden und in 1 EL heißer Butter mit etwas Abstand 4 Min. goldbraun braten, erst dann wenden. Radicchio in Streifen schneiden.",
+        "Nudeln mit der restlichen Butter und einem Schuss Nudelwasser zu den Birnen geben und durchschwenken.",
+        "Radicchio und Gorgonzola in Stücken unterschwenken, bis der Käse schmilzt und der Radicchio gerade zusammenfällt. Mit Zitronenabrieb, etwas Saft, Honig, Salz und Pfeffer abschmecken und mit Walnüssen bestreuen."
+      ],
+      "babyAfterStep": 3,
+      "baby": "Nudeln mit weichen Birnenspalten vor Radicchio, Gorgonzola und Nüssen abnehmen – Birne zerdrücken oder in Streifen zum Greifen. Blauschimmelkäse ist zu salzig, Radicchio für Babys zu bitter.",
+      "kniff": "Sautieren heißt Abstand halten: Birnenspalten in heißer Butter mit Platz in die Pfanne legen und erst wenden, wenn sie gebräunt sind – zu voll gepackt dünsten sie nur. Ihre Süße, das Fett vom Käse und ein Spritzer Zitrone zähmen den bitteren Radicchio, der nur kurz mitgeschwenkt wird.",
+      "allergens": [
+        "gluten",
+        "milch",
+        "nuesse"
+      ]
+    },
+    {
+      "id": "dez_w2_n4",
+      "day": 4,
+      "label": "Reste-Fest",
+      "type": "veggie",
+      "time": 35,
+      "title": "Überbackene Crespelle mit Lauch, Ricotta & Birne",
+      "ingredients": [
+        {
+          "text": "Pfannkuchen-Rest von Tag 1 (ca. 6 Stück)"
+        },
+        {
+          "text": "1 Stange Lauch",
+          "use": "lauch",
+          "amount": 1
+        },
+        {
+          "text": "250 g Ricotta",
+          "use": "ricotta",
+          "amount": 250
         },
         {
           "text": "1 Birne",
@@ -412,37 +365,43 @@
           "amount": 1
         },
         {
-          "text": "2 Zwiebeln"
+          "text": "30 g Gorgonzola",
+          "notForBaby": true,
+          "use": "gorgonzola",
+          "amount": 30
         },
         {
-          "text": "1 EL Mehl"
+          "text": "½ Bund Petersilie",
+          "use": "petersilie",
+          "amount": 0.5
         },
         {
-          "text": "2 EL Butter"
+          "text": "1 Ei"
         },
         {
-          "text": "3 EL Milch"
+          "text": "150 ml Milch"
         },
         {
-          "text": "Olivenöl, Balsamico",
-          "notForBaby": true
+          "text": "1 EL Butter"
         },
         {
-          "text": "Pfeffer",
+          "text": "1 Prise Muskat"
+        },
+        {
+          "text": "Salz, Pfeffer",
           "notForBaby": true
         }
       ],
       "steps": [
-        "Zwiebeln in Ringe schneiden, in Mehl wenden und in 2 EL Öl bei mittlerer Hitze 10 Min. goldbraun und knusprig braten.",
-        "Spätzle in einer zweiten Pfanne in Butter erhitzen.",
-        "Käse reiben und lagenweise mit der Milch unter die Spätzle heben, bis er schmilzt. Kräftig pfeffern.",
-        "Feldsalat mit Birnenwürfeln, Öl und Balsamico anmachen. Spätzle mit Röstzwiebeln servieren."
+        "Ofen auf 200 °C vorheizen. Lauch in feine Ringe schneiden und in Butter mit 2 EL Wasser zugedeckt 6 Min. weich dünsten. Birne klein würfeln.",
+        "Ricotta mit Ei, Lauch, Birne, gehackter Petersilie und Muskat verrühren.",
+        "Füllung salzen und pfeffern. Pfannkuchen damit bestreichen, aufrollen und nebeneinander in eine gefettete Form legen.",
+        "Milch angießen, Gorgonzola darüberzupfen und 20 Min. backen, bis die Röllchen goldbraun sind."
       ],
       "babyAfterStep": 2,
-      "baby": "Spätzle vor dem Käse abnehmen und mit weichen, gedünsteten Birnenstücken servieren. Ein paar Krümel Käse sind in Ordnung, mehr nicht.",
-      "kniff": "Zwiebeln in Mehl wenden: Das Mehl zieht Feuchtigkeit und bräunt mit – so werden Röstzwiebeln knusprig statt weich. Bei mittlerer Hitze bleiben sie süß und verbrennen nicht.",
+      "baby": "Vor dem Salzen 2 EL Füllung abnehmen, in einen Pfannkuchen rollen und ohne Käse mitbacken. In Scheiben schneiden – nach 20 Min. im Ofen ist das Ei in der Füllung durchgegart.",
+      "kniff": "Reste neu verpackt: Italienische Crespelle sind dünne, gefüllte Pfannkuchen aus dem Ofen. Etwas Milch in der Form hält die Unterseite weich, oben werden sie knusprig. Pfannkuchen halten sich abgedeckt drei Tage im Kühlschrank – darum lohnt es sich, gleich doppelt zu backen.",
       "allergens": [
-        "gluten",
         "milch",
         "ei"
       ]
